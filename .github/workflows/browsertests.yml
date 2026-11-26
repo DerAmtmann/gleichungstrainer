@@ -1,0 +1,79 @@
+# Browsertests in der Cloud (GitHub Actions).
+# Kosten: öffentliches Repository kostenlos; privates Repository nutzt das Freikontingent.
+# Ohne hinterlegtes Zahlungsmittel sperrt GitHub die Nutzung beim Erreichen des Kontingents
+# statt zu berechnen. macOS-Minuten sind am teuersten – der macOS-Job läuft daher nur bei
+# Änderungen an Labor/Tests/Abhängigkeiten oder manuell.
+name: Browsertests
+
+on:
+  push:
+    branches: [main]
+    paths: ['labor/**', 'tests/**', 'tools/**', 'package.json', 'package-lock.json', 'playwright.config.js', '.github/workflows/**']
+  workflow_dispatch:
+
+concurrency:
+  group: browsertests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  linux-engines:
+    name: Linux – Chromium/Firefox/WebKit (Playwright)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { OHNE_MARKENBROWSER: '1', LAUF: 'ci-linux', CI: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run test:integritaet
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npx playwright test --project=chromium --project=firefox --project=webkit
+      - if: always()
+        run: node tools/bericht.mjs ci-linux
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: bericht-linux, path: berichte/ci-linux, retention-days: 14 }
+
+  windows-markenbrowser:
+    name: Windows – echtes Edge und Chrome
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env: { LAUF: 'ci-windows', CI: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install chromium firefox webkit
+      - run: npx playwright test --project=edge --project=chrome
+      - if: always()
+        run: node tools/bericht.mjs ci-windows
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: bericht-windows, path: berichte/ci-windows, retention-days: 14 }
+
+  macos-safari:
+    name: macOS – echtes Safari, iPhone-/iPad-Simulator
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: safaridriver aktivieren
+        run: sudo safaridriver --enable
+      - name: Safari (macOS, echt)
+        run: mkdir -p berichte/ci-macos && ZIEL=safari node --test --test-concurrency=1 --test-reporter=spec --test-reporter=junit --test-reporter-destination=stdout --test-reporter-destination=berichte/ci-macos/safari-macos.xml tests/webdriver/
+      - name: Safari im iPhone-Simulator (noch nicht verifiziert)
+        if: always()
+        continue-on-error: true
+        run: ZIEL=safari-iphone-sim node --test --test-concurrency=1 --test-reporter=spec --test-reporter=junit --test-reporter-destination=stdout --test-reporter-destination=berichte/ci-macos/safari-iphone-sim.xml tests/webdriver/
+      - name: Safari im iPad-Simulator (noch nicht verifiziert)
+        if: always()
+        continue-on-error: true
+        run: ZIEL=safari-ipad-sim node --test --test-concurrency=1 --test-reporter=spec --test-reporter=junit --test-reporter-destination=stdout --test-reporter-destination=berichte/ci-macos/safari-ipad-sim.xml tests/webdriver/
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: bericht-macos, path: berichte/ci-macos, retention-days: 14 }
