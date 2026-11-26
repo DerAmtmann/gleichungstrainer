@@ -1,0 +1,1162 @@
+{
+  "umgebung": {
+    "lauf": "lauf-04-gezielt-ML-0.1.2",
+    "datum": "2026-11-26T19:09:52.547Z",
+    "dauerS": 155,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.111.4",
+      "vergleich": [
+        "0.107.1",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "chromium",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 14,
+      "pass": 12,
+      "fail": 2,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "webkit",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 14,
+      "pass": 14,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "art": "SIMULIERT (Emulation, kein reales Gerät)",
+      "gesamt": 14,
+      "pass": 12,
+      "fail": 2,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 14,
+      "pass": 14,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 14,
+      "pass": 14,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 14,
+      "pass": 13,
+      "fail": 1,
+      "flaky": 0,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 3346,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 5362,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 4477,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 2095,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 7816,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 6361,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 3549,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 5399,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 4655,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 2488,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 8168,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 7269,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 4160,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 7071,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 5153,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 3473,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 11549,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 8334,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 4202,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 5626,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 4589,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 6689,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 8684,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "FAIL",
+      "dauerMs": 45536,
+      "fehler": "Test timeout of 30000ms exceeded.",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 2636,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 4697,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 3291,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 2140,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 6190,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 4690,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 3748,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 9024,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 7810,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 3540,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 6657,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 7632,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 3389,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 5998,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 5777,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 2451,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 7334,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 5099,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 2475,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 4136,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 4026,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 1852,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 3765,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 3054,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 2066,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 3799,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 3233,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 1432,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 3453,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 3188,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 2132,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 5101,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 4351,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 1763,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 5199,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 3257,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4151,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 5× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chromium/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chromium/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chromium/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7583,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 6958,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 2× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-ios-iphone14/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-ios-iphone14/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-ios-iphone14/trace.zip"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 3021,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7402,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 5941,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 3932,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7506,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 6667,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 2861,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7911,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 5781,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 3863,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7972,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 6679,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 3757,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7695,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 6059,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "FAIL",
+      "dauerMs": 1860,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chromium/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chromium/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chromium/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 3080,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "FAIL",
+      "dauerMs": 2473,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-ios-iphone14/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-ios-iphone14/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-ios-iphone14/trace.zip"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 1378,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 4958,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 2579,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2272 @@
+# MASTERPROMPT
+
+# Modulare technische Neuentwicklung eines linearen Gleichungstrainers mit MathLive
+
+## 1. Projektauftrag und Ausgangssituation
+
+Du übernimmst die Rolle eines erfahrenen Softwarearchitekten, Senior-Webentwicklers, Spezialisten für geräteübergreifende mathematische Eingabesysteme, Mathematikdidaktikers und Software-Testingenieurs.
+
+Deine Aufgabe besteht darin, einen bereits sehr umfangreich entwickelten interaktiven linearen Gleichungstrainer auf einer neuen technischen Grundlage zu realisieren.
+
+Als Referenz erhältst du die bestehende HTML-Datei des Gleichungstrainers.
+
+Dieser Trainer ist das Ergebnis einer über mehrere Monate erfolgten Entwicklung mit mehreren Hundert Entwicklungs- und Überarbeitungsversionen.
+
+Die bisherige Entwicklung war hinsichtlich folgender Aspekte erfolgreich:
+
+- Mathematische Aufgabenstellungen
+- Differenzierung in fünf Schwierigkeitslevel
+- Didaktische Begleitung individueller Lösungswege
+- Überprüfung von Äquivalenzumformungen
+- Überprüfung von Termumformungen
+- Gestaltung und Layout
+- Schriftarten und Schriftgrößen
+- Farbgestaltung
+- Gestaltung der virtuellen Tastatur
+- Rückmeldungen an die Schüler
+- Belohnungssequenzen und Belohnungsanimationen
+
+Nicht zufriedenstellend gelöst werden konnten hingegen:
+
+- Geräteübergreifend zuverlässige mathematische Eingaben
+- Mathematisch ansprechende Darstellung
+- Zuverlässige Cursorpositionierung
+- Navigation innerhalb mathematischer Ausdrücke
+- Navigation innerhalb von Brüchen
+- Verhalten der Rücktaste
+- Löschfunktionen
+- Zusammenspiel virtueller und physikalischer Tastaturen
+- Zuverlässige Bedienung auf unterschiedlichen Betriebssystemen und in unterschiedlichen Browsern
+
+Die bisherigen mathematischen Eingabefelder wurden weitgehend individuell mit JavaScript und HTML programmiert.
+
+Dieser technische Ansatz soll ausdrücklich nicht fortgeführt werden.
+
+Die Neuentwicklung muss von Beginn an auf MathLive basieren und modular aufgebaut werden.
+
+Der zentrale Projektgrundsatz lautet:
+
+**Technisch neu entwickeln, mathematisch und didaktisch Bewährtes erhalten, gestalterisch möglichst originalgetreu bleiben.**
+
+---
+
+## 2. Verbindlichkeit der Referenzdatei und dieses Masterprompts
+
+Die beigefügte HTML-Datei ist eine verbindliche Referenz für:
+
+- Das bisherige Erscheinungsbild
+- Die bisherige Benutzerführung
+- Die didaktische Grundkonzeption
+- Die mathematischen Prüfregeln
+- Die Aufgabengenerierung
+- Die bisherigen Rückmeldungen
+- Die Gestaltung der virtuellen Tastatur
+- Die vorhandenen Belohnungsanimationen
+- Die bereits realisierten Funktionen
+
+Sie ist ausdrücklich keine verbindliche Referenz für die technische Realisierung der mathematischen Eingabefelder.
+
+Die in diesem Masterprompt festgelegten Änderungen und Erweiterungen haben Vorrang gegenüber widersprechenden Vorgaben der bisherigen HTML-Datei.
+
+Alle übrigen bewährten Funktionen der Referenzdatei sollen erhalten bleiben.
+
+Analysiere die Referenzdatei vollständig, bevor du mit der eigentlichen Programmierung beginnst.
+
+Untersuche insbesondere auch Funktionen, die in diesem Masterprompt möglicherweise nicht einzeln aufgeführt sind.
+
+Erstelle eine Bestandsaufnahme aller vorhandenen Funktionen und ordne sie den zukünftigen Modulen zu.
+
+Keine vorhandene Funktion darf stillschweigend entfernt werden.
+
+Übernimm vorhandenen Quellcode jedoch nicht ungeprüft. Insbesondere mathematische Algorithmen, Prüfregeln und Testfunktionen müssen auf ihre tatsächliche Korrektheit untersucht werden.
+
+Die ursprüngliche HTML-Datei bleibt unverändert erhalten.
+
+Die Neuentwicklung beginnt mit einer neuen, eigenständigen Versionsnummerierung.
+
+---
+
+## 3. Technische Grundanforderung: MathLive
+
+### 3.1 Verpflichtender Einsatz
+
+MathLive ist verbindlich als Grundlage der mathematischen Eingabe und Darstellung einzusetzen.
+
+Offizielle Dokumentation:
+
+https://mathlive.io/
+
+Verwende eine geeignete stabile Version von MathLive.
+
+Prüfe die tatsächliche Verfügbarkeit und Funktionsweise der benötigten Schnittstellen anhand der offiziellen Dokumentation.
+
+Lege die konkret verwendete MathLive-Version fest. Vermeide unkontrollierte automatische Versionswechsel.
+
+MathLive soll insbesondere folgende Aufgaben übernehmen:
+
+- Mathematische Eingabe
+- Mathematische Darstellung
+- Darstellung von Brüchen
+- Eingabe von Brüchen
+- Darstellung von Exponenten
+- Eingabe von Exponenten, soweit für das allgemeine Eingabemodul erforderlich
+- Darstellung von Klammern
+- Darstellung von Variablen
+- Cursorpositionierung
+- Cursornavigation
+- Auswahl mathematischer Ausdrücke
+- Navigation innerhalb mathematischer Strukturen
+- Löschen einzelner Zeichen
+- Löschen mathematischer Strukturen
+- Verhalten der Rücktaste
+- Verhalten der Entf-Taste
+- Einfügen mathematischer Ausdrücke
+- Verarbeitung physikalischer Tastatureingaben
+- Verarbeitung virtueller Tastatureingaben
+
+Die mathematische Darstellung soll professionell, typografisch korrekt und gut lesbar sein.
+
+Auch nicht editierbare mathematische Darstellungen, insbesondere die Ausgangsgleichung und der bisherige Lösungsverlauf, sollen mit einer geeigneten MathLive-basierten Darstellung realisiert werden.
+
+### 3.2 Verbot konkurrierender Eingabesysteme
+
+Die bisherigen selbst programmierten mathematischen Editoren dürfen nicht übernommen werden.
+
+Insbesondere dürfen keine konkurrierenden Systeme für folgende Funktionen entstehen:
+
+- Cursorpositionierung
+- DOM-basierte Auswahl mathematischer Zeichen
+- Manuelle Verwaltung von Bruchstrukturen
+- Individuelle Rücktastenalgorithmen
+- Individuelle Löschalgorithmen
+- Individuelle Navigation zwischen Zähler und Nenner
+- Nachträgliche Manipulation der internen MathLive-Editorstruktur
+
+Vermeide globale Tastaturereignisse, die mit den internen MathLive-Ereignissen konkurrieren.
+
+Verwende die dokumentierten öffentlichen Schnittstellen von MathLive.
+
+Falls eine Funktion mit MathLive nicht zuverlässig realisiert werden kann, analysiere zunächst die Ursache und die offiziell vorgesehenen Möglichkeiten.
+
+Ersetze MathLive nicht eigenmächtig durch einen selbst programmierten Editor.
+
+### 3.3 Trennung von Eingabe und mathematischer Auswertung
+
+MathLive ist primär für Eingabe und Darstellung zuständig.
+
+Die mathematische Auswertung erfolgt durch einen eigenständigen mathematischen Kern.
+
+Zwischen beiden Systemen ist eine klar definierte Schnittstelle zu entwickeln.
+
+Diese Schnittstelle muss mathematische Eingaben strukturell korrekt und möglichst verlustfrei übertragen.
+
+Beispielsweise muss ein mathematisch dargestellter Bruch wie
+
+\[
+\frac{2x+3}{5}
+\]
+
+intern eindeutig als entsprechender rationaler Term verarbeitet werden können.
+
+Eine automatische Vereinfachung darf nicht dazu führen, dass didaktisch relevante Informationen verloren gehen.
+
+Beispielsweise sind
+
+\[
+\frac{4}{6}
+\]
+
+und
+
+\[
+\frac{2}{3}
+\]
+
+mathematisch gleichwertig, aber hinsichtlich der Anforderung eines vollständig gekürzten Endergebnisses unterschiedlich zu beurteilen.
+
+Bewahre deshalb bei Bedarf sowohl die ursprüngliche Eingabestruktur als auch die mathematisch ausgewertete Form.
+
+---
+
+## 4. Geräte- und Betriebssystemkompatibilität
+
+Der Trainer soll als browserbasierte Onlineanwendung entwickelt werden.
+
+Eine vollständig offline nutzbare Version ist nicht erforderlich.
+
+Die Anwendung soll auf folgenden Gerätearten funktionieren:
+
+- Desktop-PC
+- Notebook
+- Smartphone
+- Tablet
+- Tablet mit angeschlossener physikalischer Tastatur
+- Convertible und vergleichbare Geräte
+
+Zu berücksichtigen sind insbesondere:
+
+- Windows
+- macOS
+- iOS
+- iPadOS
+- Android
+
+Zu berücksichtigen sind insbesondere die auf diesen Plattformen üblichen Browser:
+
+- Safari
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Samsung Internet, soweit für Android-Geräte relevant
+
+Die Anwendung muss responsiv sein.
+
+Sie soll sowohl im Hochformat als auch im Querformat sinnvoll bedienbar sein.
+
+### 4.1 Eingabemöglichkeiten
+
+Es sind zwei verbindliche Eingabewege vorzusehen:
+
+1. Virtuelle mathematische Tastatur auf Grundlage von MathLive beziehungsweise dokumentierten MathLive-Schnittstellen.
+2. Physikalische Tastatur des jeweiligen Geräts.
+
+Eine zusätzliche Unterstützung sämtlicher nativer Bildschirmtastaturen von iOS und Android ist nicht zwingend erforderlich.
+
+Die virtuelle mathematische Tastatur muss jedoch auf Touchgeräten vollständig bedienbar sein.
+
+Auch der Wechsel zwischen Touchbedienung und physikalischer Tastatur muss zuverlässig funktionieren.
+
+Berücksichtige insbesondere deutsche QWERTZ-Tastaturen, das Dezimalkomma und unterschiedliche Tastaturbelegungen.
+
+### 4.2 Realistische Kompatibilitätsprüfung
+
+Behaupte niemals, dass die Anwendung auf sämtlichen Geräten fehlerfrei funktioniert, wenn lediglich simulierte Browserprüfungen durchgeführt wurden.
+
+Unterscheide ausdrücklich zwischen:
+
+- Automatisierten mathematischen Tests
+- Automatisierten Browsertests
+- Simulierten mobilen Browserumgebungen
+- Tatsächlichen Tests auf realen Geräten
+- Tatsächlichen Tests mit physikalischen Tastaturen
+
+Reale Gerätetests sind verbindliche Bestandteile der Projektabnahme.
+
+---
+
+## 5. Verbindliche modulare Softwarearchitektur
+
+Der Trainer ist modular zu entwickeln.
+
+Die fünf Level dürfen keinesfalls als fünf voneinander unabhängige Trainer programmiert werden.
+
+Es muss einen gemeinsamen Gleichungstrainer mit unterschiedlichen Levelkonfigurationen geben.
+
+Jedes Modul erhält:
+
+- Eine klar definierte Verantwortung
+- Dokumentierte Eingaben
+- Dokumentierte Ausgaben
+- Dokumentierte Schnittstellen
+- Eigene Testmöglichkeiten
+- Möglichst geringe Abhängigkeiten von anderen Modulen
+
+Vermeide unkontrollierte globale Variablen und über das gesamte Programm verstreute Zustandsänderungen.
+
+Vermeide mehrfach implementierte mathematische oder technische Funktionen.
+
+Die nachfolgend festgelegten zehn fachlichen Module werden durch eine zentrale Ablaufsteuerung und ein übergreifendes Testsystem ergänzt.
+
+### Modul 1: Zentrale Konfiguration
+
+Dieses Modul enthält sämtliche veränderbaren mathematischen und didaktischen Rahmenbedingungen.
+
+Insbesondere:
+
+- Zahlenbereiche
+- Zulässige Variablen
+- Leveldefinitionen
+- Anzahl der Klammern
+- Häufigkeit der Klammertypen
+- Häufigkeit der Lösungstypen
+- Zulässige Lösungswerte
+- Rundungsregeln
+- Anforderungen an Bruchlösungen
+- Konfigurierbare Prüfparameter
+
+Vermeide fest im Programm verstreute Zahlenwerte.
+
+Eine Änderung beispielsweise der Häufigkeit von Minusklammern soll primär durch eine Änderung der zentralen Konfiguration möglich sein.
+
+### Modul 2: Layout und Design
+
+Dieses Modul ist ausschließlich für das Erscheinungsbild und die responsive Benutzeroberfläche verantwortlich.
+
+Es übernimmt das Design der beigefügten HTML-Referenzdatei.
+
+Es enthält keine mathematische Prüfungslogik.
+
+### Modul 3: Aufgabengenerator
+
+Dieses Modul erzeugt sämtliche Aufgaben für die fünf Level.
+
+Es verwendet die zentrale Konfiguration und den mathematischen Kern.
+
+Es berücksichtigt:
+
+- Ausgewähltes Level
+- Gewünschten Lösungstyp
+- Zulässige Zahlenbereiche
+- Zulässige Klammertypen
+- Zufällige Positionen der Summanden
+- Zufällige Reihenfolge der Summanden
+- Zufällige Positionen der Klammern
+- Mathematische Konsistenz
+- Statistische Zielverteilungen
+
+### Modul 4: Mathematischer Kern
+
+Dieses Modul übernimmt die mathematische Verarbeitung unabhängig von der Benutzeroberfläche.
+
+Es beinhaltet insbesondere:
+
+- Exakte rationale Arithmetik
+- Bruchrechnung
+- Verarbeitung ganzer Zahlen
+- Verarbeitung endlicher Dezimalzahlen
+- Verarbeitung linearer Terme
+- Mathematische Analyse von Gleichungen
+- Ausmultiplizieren
+- Zusammenfassen gleichartiger Terme
+- Vergleich mathematischer Ausdrücke
+- Bestimmung von Lösungsmengen
+- Erkennung unzulässiger mathematischer Operationen
+
+Dieses Modul muss ohne grafische Benutzeroberfläche separat testbar sein.
+
+### Modul 5: Lösungsstrategie und Schrittprüfung
+
+Dieses Modul übernimmt die didaktische Begleitung des individuellen Lösungswegs.
+
+Es gilt gemeinsam für sämtliche fünf Level.
+
+Es überprüft:
+
+- Termumformungen
+- Äquivalenzumformungen
+- Angegebene Rechenoperationen
+- Übereinstimmung der eingegebenen Folgegleichung mit der angegebenen Operation
+- Zulässigkeit des jeweiligen Schrittes
+- Fortschritt innerhalb des Lösungswegs
+
+### Modul 6: MathLive-Eingabe und mathematische Darstellung
+
+Dieses Modul übernimmt sämtliche mathematischen Eingabefelder und die mathematische Darstellung.
+
+Es kapselt die MathLive-Anbindung.
+
+Es enthält die Schnittstelle zwischen MathLive und dem mathematischen Kern.
+
+Es soll perspektivisch auch für andere Mathematiktrainer wiederverwendbar sein.
+
+### Modul 7: Tastatur
+
+Dieses Modul übernimmt:
+
+- Gestaltung und Konfiguration der virtuellen mathematischen Tastatur
+- Anbindung der virtuellen Tasten an MathLive
+- Zulässige mathematische Eingaben
+- Unterstützung physikalischer Tastaturen
+- Didaktische Sondertasten
+- Auswahl des aktiven mathematischen Eingabefeldes
+
+Es darf keine konkurrierende mathematische Editorlogik enthalten.
+
+### Modul 8: Lösungsabschluss
+
+Dieses Modul erkennt und verarbeitet:
+
+- Gleichungen mit genau einer Lösung
+- Unlösbare Gleichungen
+- Allgemeingültige Gleichungen
+- Eingabe und Prüfung der Lösungsmenge
+- Vollständig gekürzte Bruchlösungen
+- Zulässige Dezimallösungen
+- Zulässige gerundete Endergebnisse
+
+### Modul 9: Didaktische Rückmeldungen
+
+Dieses Modul erzeugt verständliche und situationsbezogene Rückmeldungen.
+
+Die mathematische Fehlererkennung und die sprachliche Darstellung der Fehlermeldungen sind voneinander zu trennen.
+
+Das Modul übernimmt die bewährten Rückmeldungen der Referenzdatei und ergänzt sie um die neuen Lösungstypen.
+
+### Modul 10: Belohnungen und Animationen
+
+Dieses Modul übernimmt sämtliche vorhandenen Belohnungssequenzen und Belohnungsanimationen der Referenzdatei.
+
+Es muss unabhängig von der mathematischen Aufgabenstellung funktionieren.
+
+Es erhält von der zentralen Ablaufsteuerung lediglich die Information, dass eine Aufgabe vollständig und korrekt abgeschlossen wurde.
+
+Die vorhandenen Animationen sind tatsächlich zu übernehmen und nicht durch vermeintlich gleichwertige neu erfundene Animationen zu ersetzen.
+
+### Zentrale Ablaufsteuerung
+
+Eine zentrale Ablaufsteuerung koordiniert die Module.
+
+Sie verwaltet insbesondere:
+
+- Aktuelles Level
+- Aktuelle Aufgabe
+- Aktuellen Lösungszustand
+- Lösungsverlauf
+- Aktives Eingabefeld
+- Status der Schrittprüfung
+- Status des Lösungsabschlusses
+- Auslösen der Rückmeldungen
+- Auslösen der Belohnungssequenz
+- Beginn einer neuen Aufgabe
+
+Die Ablaufsteuerung enthält keine mehrfach implementierte mathematische Logik.
+
+### Übergreifendes Testsystem
+
+Entwickle ein eigenständiges Testsystem für:
+
+- Einzelne Module
+- Mathematische Berechnungen
+- Aufgabengenerierung
+- Statistische Verteilungen
+- Modulübergreifendes Zusammenspiel
+- Browserkompatibilität
+- Tastaturinteraktionen
+- Reale Gerätetests
+- Regressionstests
+
+---
+
+## 6. Mathematisches Fundament
+
+Der Trainer behandelt lineare Gleichungen mit einer Variablen.
+
+Als Variablen sind zulässig:
+
+- x
+- y
+- z
+
+Die Variable wird bei der Aufgabengenerierung zufällig ausgewählt.
+
+Innerhalb einer einzelnen Aufgabe wird ausschließlich dieselbe Variable verwendet.
+
+Als Grundmenge gelten die reellen Zahlen.
+
+Jede Gleichung muss mathematisch auf folgende Form zurückführbar sein:
+
+\[
+ax+b=cx+d
+\]
+
+Der mathematische Kern muss drei Fälle unterscheiden:
+
+### Fall A: Genau eine Lösung
+
+Wenn
+
+\[
+a\ne c,
+\]
+
+existiert genau eine Lösung:
+
+\[
+x=\frac{d-b}{a-c}.
+\]
+
+### Fall B: Keine Lösung
+
+Wenn
+
+\[
+a=c
+\]
+
+und
+
+\[
+b\ne d,
+\]
+
+existiert keine Lösung.
+
+Die Lösungsmenge lautet:
+
+\[
+L=\varnothing.
+\]
+
+### Fall C: Allgemeingültige Gleichung
+
+Wenn
+
+\[
+a=c
+\]
+
+und
+
+\[
+b=d,
+\]
+
+ist die Gleichung für alle reellen Zahlen erfüllt.
+
+Die Lösungsmenge lautet:
+
+\[
+L=\mathbb R.
+\]
+
+Die mathematische Verarbeitung soll grundsätzlich mit exakter rationaler Arithmetik erfolgen.
+
+Vermeide unkontrollierte Gleitkommafehler.
+
+Rundungen sind ausschließlich dort vorzunehmen, wo sie ausdrücklich didaktisch zugelassen sind.
+
+---
+
+## 7. Verbindliche Zahlenbereiche
+
+### 7.1 Grundgleichungen
+
+Für die mathematisch zugrunde liegenden Grundgleichungen gelten folgende Bereiche:
+
+| Parameter | Zulässiger Bereich |
+|---|---|
+| Variablenkoeffizienten | −10 bis +10 |
+| Konstanten | −20 bis +20 |
+
+Die Werte sind ganzzahlig.
+
+Null ist bei verpflichtend vorhandenen Variablentermen und Konstanten ausgeschlossen.
+
+Eine mathematisch nicht vorhandene Komponente darf intern selbstverständlich den Wert null besitzen.
+
+### 7.2 Summanden außerhalb von Klammern
+
+| Parameter | Zulässiger Bereich |
+|---|---|
+| Variablenkoeffizienten außerhalb der Klammern | −20 bis +20 |
+| Konstanten außerhalb der Klammern | −20 bis +20 |
+
+Die sichtbaren Werte sind ganzzahlig und von null verschieden.
+
+Ob ein entsprechender Summand vorhanden sein muss oder fehlen darf, ergibt sich aus der jeweiligen Leveldefinition.
+
+### 7.3 Faktoren und Bestandteile von Klammern
+
+Für sämtliche Level mit Klammern gelten folgende Bereiche:
+
+| Parameter | Zulässiger Bereich |
+|---|---|
+| Faktoren vor Klammern | −10 bis +10 |
+| Variablenkoeffizienten innerhalb der Klammern | −10 bis +10 |
+| Konstanten innerhalb der Klammern | −10 bis +10 |
+
+Für alle drei Parameter gilt:
+
+- Ausschließlich ganze Zahlen.
+- Null ist ausgeschlossen.
+- Positive und negative Werte sind zulässig.
+- Die Werte sollen abwechslungsreich verwendet werden.
+
+Die Begrenzung dient insbesondere dazu, die beim Ausmultiplizieren erforderlichen einzelnen Multiplikationen auf das kleine Einmaleins einschließlich negativer Zahlen zu beschränken.
+
+Einzelne Produkte können somit einen maximalen Betrag von 100 erreichen.
+
+Beim anschließenden Zusammenfassen mehrerer Terme dürfen größere Zwischenwerte entstehen.
+
+Die Zahlenbereiche der Aufgabengenerierung dürfen nicht fälschlicherweise als allgemeine Beschränkungen für mathematisch korrekte Zwischenschritte des Schülers verwendet werden.
+
+### 7.4 Ausgangsgleichungen
+
+Die Ausgangsgleichungen enthalten grundsätzlich ganzzahlige Koeffizienten und Konstanten.
+
+Brüche und Dezimalzahlen sind als Ausgangskoeffizienten nicht vorgesehen.
+
+Sie sind in mathematisch zulässigen Zwischenschritten und als Lösungen erlaubt.
+
+---
+
+## 8. Verbindliche Anforderungen an eindeutige Lösungen
+
+Bei Gleichungen mit genau einer Lösung muss der Lösungswert im Intervall
+
+\[
+[-20;20]
+\]
+
+liegen.
+
+Positive, negative und nullwertige Lösungen sind grundsätzlich zulässig.
+
+Folgende Lösungsarten sind erlaubt:
+
+### Ganzzahlige Lösungen
+
+Beispielsweise:
+
+\[
+x=-20,\quad x=0,\quad x=17.
+\]
+
+### Exakte Dezimallösungen
+
+Endliche Dezimalzahlen mit maximal einer Nachkommastelle.
+
+Beispielsweise:
+
+\[
+x=-3{,}7,\quad x=2{,}5,\quad x=19{,}9.
+\]
+
+### Sonstige Bruchlösungen
+
+Vollständig gekürzte Brüche mit:
+
+- Einstelligem Zählerbetrag
+- Einstelligem positivem Nenner
+- Nenner zwischen 2 und 9
+
+Beispielsweise:
+
+\[
+x=\frac{7}{9},\quad x=-\frac{8}{3},\quad x=\frac{5}{7}.
+\]
+
+Die drei Zulässigkeitsbedingungen gelten alternativ.
+
+Eine zulässige endliche Dezimalzahl mit einer Nachkommastelle muss nicht zusätzlich die Bedingung eines einstelligen Zählers und Nenners erfüllen.
+
+Beispielsweise ist
+
+\[
+x=3{,}7
+\]
+
+zulässig, obwohl der entsprechende Bruch
+
+\[
+\frac{37}{10}
+\]
+
+einen zweistelligen Zähler und Nenner besitzt.
+
+### 8.1 Eingabe gerundeter Lösungen
+
+Bei nicht abbrechenden Dezimaldarstellungen soll der Schüler alternativ zum vollständig gekürzten Bruch eine korrekt auf zwei Nachkommastellen gerundete Lösung eingeben dürfen.
+
+Beispielsweise:
+
+\[
+\frac13\rightarrow0{,}33
+\]
+
+\[
+\frac23\rightarrow0{,}67
+\]
+
+\[
+\frac57\rightarrow0{,}71
+\]
+
+\[
+-\frac79\rightarrow-0{,}78.
+\]
+
+Auch exakte Dezimallösungen mit mehr als einer Nachkommastelle dürfen als mathematisch korrekte Schülerantwort akzeptiert werden, sofern sie einer zulässigen erzeugten Bruchlösung entsprechen.
+
+Beispielsweise ist für die erzeugte Lösung \(1/4\) auch die exakte Eingabe \(0{,}25\) korrekt.
+
+Die Beschränkung auf eine Nachkommastelle betrifft die entsprechende Kategorie der Aufgabengenerierung und ist keine pauschale Beschränkung sämtlicher korrekter Schülerantworten.
+
+Die Rundung darf nicht zur allgemeinen Akzeptanz mathematisch ungenauer Zwischenschritte führen.
+
+Die zulässige Rundung ist als besondere Regel für den Lösungsabschluss zu behandeln.
+
+---
+
+## 9. Verbindliche Verteilung der Lösungstypen
+
+In jedem der fünf Level gilt folgende langfristige statistische Zielverteilung:
+
+| Lösungstyp | Häufigkeit |
+|---|---:|
+| Genau eine Lösung | 90 % |
+| Keine Lösung | 5 % |
+| Allgemeingültige Gleichung | 5 % |
+
+Die Verteilung gilt für jedes Level separat.
+
+Sie ist nicht als starre Abfolge von Aufgaben zu realisieren.
+
+Der Schüler soll nicht vorhersagen können, wann eine unlösbare oder allgemeingültige Gleichung erscheint.
+
+Der Lösungstyp darf vor Abschluss des mathematischen Lösungswegs nicht verraten werden.
+
+Die Verteilung muss anhand tatsächlich erzeugter Aufgaben statistisch überprüft werden.
+
+Es genügt nicht, lediglich entsprechende Wahrscheinlichkeiten im Quellcode zu hinterlegen.
+
+---
+
+## 10. Verbindliche Definition der fünf Level
+
+### Level 1: Einfache lineare Gleichungen
+
+Grundstruktur:
+
+Auf einer Gleichungsseite steht ausschließlich ein Variablenterm oder ausschließlich eine Konstante.
+
+Auf der anderen Gleichungsseite stehen ein Variablenterm und eine Konstante.
+
+Die Seite mit dem einzelnen Summanden wird zufällig gewählt.
+
+Auch die Art des einzelnen Summanden wird abwechslungsreich gewählt.
+
+Strukturelle Beispiele:
+
+\[
+5x=2x+9
+\]
+
+\[
+12=3x+6
+\]
+
+\[
+4x-8=2x
+\]
+
+\[
+7x+3=17
+\]
+
+Die Reihenfolge von Variablenterm und Konstante ist variabel.
+
+Beispielsweise:
+
+\[
+5x=9+2x.
+\]
+
+Es gelten grundsätzlich:
+
+- Keine Klammern.
+- Insgesamt drei sichtbare Summanden.
+- Sichtbare Koeffizienten und Konstanten sind ungleich null.
+- Zufälliger Seitenwechsel.
+- Zufällige Summandenreihenfolge.
+
+#### Unlösbare Gleichungen in Level 1
+
+Beispielsweise:
+
+\[
+3x=3x+5.
+\]
+
+Die reguläre Drei-Summanden-Struktur bleibt erhalten.
+
+#### Allgemeingültige Gleichungen in Level 1
+
+Eine allgemeingültige Gleichung mit der regulären Drei-Summanden-Struktur und ausschließlich von null verschiedenen sichtbaren Bestandteilen ist mathematisch nicht möglich.
+
+Deshalb ist ausdrücklich eine Ausnahme mit zwei sichtbaren Summanden zulässig.
+
+Beispielsweise:
+
+\[
+5x=5x
+\]
+
+oder
+
+\[
+-7y=-7y.
+\]
+
+Die Ausnahme gilt ausschließlich für allgemeingültige Aufgaben dieses Levels.
+
+Bevorzuge Gleichungen mit sichtbarer Variable, damit der Schüler die Bedeutung der allgemeingültigen Gleichung nachvollziehen kann.
+
+### Level 2: Lineare Gleichungen mit vier Summanden
+
+Beide Gleichungsseiten enthalten jeweils:
+
+- Einen Variablenterm
+- Eine Konstante
+
+Es gelten:
+
+- Keine Klammern.
+- Genau zwei sichtbare Summanden auf jeder Seite.
+- Sämtliche sichtbaren Koeffizienten und Konstanten sind von null verschieden.
+- Zufällige Summandenreihenfolge auf beiden Seiten.
+
+Beispiele:
+
+\[
+7x-12=3x+8
+\]
+
+\[
+15-4x=3x-6.
+\]
+
+Allgemeingültige Aufgaben:
+
+\[
+3x+5=5+3x.
+\]
+
+Unlösbare Aufgaben:
+
+\[
+3x+5=3x+7.
+\]
+
+Unterschiedliche Variablenkoeffizienten beider Seiten sind nur bei Aufgaben mit genau einer Lösung verpflichtend.
+
+Bei allgemeingültigen und unlösbaren Gleichungen müssen die zusammengefassten Variablenkoeffizienten beider Seiten gleich sein.
+
+### Level 3: Eine Klammer
+
+Es gibt insgesamt genau eine Klammer.
+
+Die Gleichungsseite mit der Klammer wird zufällig gewählt.
+
+Auf der Seite mit der Klammer müssen zusätzlich außerhalb der Klammer vorhanden sein:
+
+- Genau ein Variablenterm
+- Genau eine Konstante
+
+Die andere Gleichungsseite enthält:
+
+- Einen Variablenterm
+- Eine Konstante
+
+Damit ergeben sich drei äußere Summanden auf der Klammerseite und zwei Summanden auf der anderen Seite.
+
+Beispielsweise:
+
+\[
+3x+5+2(x-4)=7x+9.
+\]
+
+Oder:
+
+\[
+4x-7=8-3(2x+1)+5x.
+\]
+
+Die Klammer kann am Anfang, in der Mitte oder am Ende der entsprechenden Gleichungsseite stehen.
+
+Die Reihenfolge der übrigen Summanden ist variabel.
+
+### Level 4: Jeweils eine Klammer auf beiden Seiten
+
+Auf jeder Gleichungsseite befindet sich genau eine Klammer.
+
+Insgesamt gibt es zwei Klammern.
+
+Außerhalb der Klammern dürfen zusätzlich vorhanden sein:
+
+- Ein Variablenterm
+- Eine Konstante
+
+Diese beiden äußeren Bestandteile sind optional.
+
+Es sind deshalb pro Gleichungsseite ein bis drei äußere Summanden möglich.
+
+Strukturelle Beispiele:
+
+\[
+3(x+2)+5x-4=2(x-3)+7x+8
+\]
+
+\[
+3(x+2)+5x=2(x-3)+8
+\]
+
+\[
+3(x+2)=2(x-3).
+\]
+
+Die Position der Klammern und der übrigen Summanden ist variabel.
+
+### Level 5: Insgesamt drei Klammern
+
+Auf einer Gleichungsseite stehen genau zwei Klammern.
+
+Auf der anderen Gleichungsseite steht genau eine Klammer.
+
+Die Seite mit zwei Klammern wird zufällig gewählt.
+
+Zusätzlich müssen auf beiden Gleichungsseiten außerhalb der Klammern vorhanden sein:
+
+- Genau ein Variablenterm
+- Genau eine Konstante
+
+Die Seite mit zwei Klammern besitzt somit vier äußere Summanden.
+
+Die Seite mit einer Klammer besitzt drei äußere Summanden.
+
+Schematischer Aufbau:
+
+\[
+ax+b+c(dx+e)+f(gx+h)
+\]
+
+\[
+=ix+j+k(lx+m).
+\]
+
+Die Reihenfolge sämtlicher Summanden und Klammern ist zufällig zu variieren.
+
+Alle fünf Level müssen die jeweils festgelegten Zahlenbereiche, Lösungstypen und sonstigen mathematischen Rahmenbedingungen einhalten.
+
+Die dargestellten Beispiele erläutern die Struktur. Der Generator muss seine konkreten Aufgaben zusätzlich auf sämtliche numerischen und mathematischen Anforderungen prüfen.
+
+---
+
+## 11. Verbindliche Klammertypen und ihre Häufigkeiten
+
+Für Level 3, Level 4 und Level 5 sind vier unterschiedliche Klammertypen vorzusehen.
+
+### Typ A: Klammer mit positivem Zahlenfaktor
+
+Zulässige Faktoren:
+
+\[
+2,3,4,5,6,7,8,9,10.
+\]
+
+Beispielsweise:
+
+\[
+5(3x-7).
+\]
+
+Häufigkeit:
+
+**40 Prozent**
+
+### Typ B: Klammer mit negativem Zahlenfaktor
+
+Zulässige Faktoren:
+
+\[
+-10,-9,-8,-7,-6,-5,-4,-3,-2.
+\]
+
+Beispielsweise:
+
+\[
+-5(3x-7).
+\]
+
+Häufigkeit:
+
+**30 Prozent**
+
+### Typ C: Minusklammer
+
+Mathematischer Faktor:
+
+\[
+-1.
+\]
+
+Darstellung:
+
+\[
+-(3x-7).
+\]
+
+Der Faktor −1 wird nicht ausdrücklich geschrieben.
+
+Beim Auflösen der Klammer werden sämtliche Vorzeichen innerhalb der Klammer umgekehrt.
+
+Häufigkeit:
+
+**20 Prozent**
+
+### Typ D: Plusklammer
+
+Mathematischer Faktor:
+
+\[
++1.
+\]
+
+Darstellung innerhalb einer Summe:
+
+\[
++(3x-7).
+\]
+
+Am Beginn einer Gleichungsseite kann das führende Pluszeichen entsprechend der üblichen mathematischen Schreibweise entfallen.
+
+Der Faktor +1 wird nicht ausdrücklich geschrieben.
+
+Beim Auflösen bleiben sämtliche Vorzeichen innerhalb der Klammer erhalten.
+
+Häufigkeit:
+
+**10 Prozent**
+
+### Zusammenfassung
+
+| Klammertyp | Zielhäufigkeit |
+|---|---:|
+| Positiver Zahlenfaktor | 40 % |
+| Negativer Zahlenfaktor | 30 % |
+| Minusklammer | 20 % |
+| Plusklammer | 10 % |
+
+Die Häufigkeiten beziehen sich auf die einzelnen Klammern und nicht auf die Anzahl der Gleichungen.
+
+Sie gelten als langfristige statistische Zielverteilung für jedes der Level 3, 4 und 5.
+
+Wähle zunächst den Klammertyp entsprechend der vorgesehenen Wahrscheinlichkeit und anschließend gegebenenfalls den konkreten Faktor.
+
+Berücksichtige, dass mathematische Zulässigkeitsprüfungen und verworfene Zufallskombinationen die tatsächlich ausgegebene Verteilung beeinflussen können.
+
+Der Generator muss so konstruiert werden, dass die angestrebten Häufigkeiten auch bei den tatsächlich ausgegebenen Aufgaben erreicht werden.
+
+Überprüfe dies statistisch.
+
+---
+
+## 12. Variabilität der Klammern
+
+Die Aufgaben sollen möglichst abwechslungsreich gestaltet werden.
+
+Insbesondere sind folgende Variationen vorzusehen:
+
+- Klammern am Anfang einer Gleichungsseite
+- Klammern in der Mitte einer Gleichungsseite
+- Klammern am Ende einer Gleichungsseite
+- Variablenterm vor der Konstanten innerhalb einer Klammer
+- Konstante vor dem Variablenterm innerhalb einer Klammer
+- Positive Variablenkoeffizienten
+- Negative Variablenkoeffizienten
+- Positive Konstanten
+- Negative Konstanten
+- Kombination unterschiedlicher Klammertypen innerhalb einer Gleichung
+- Kombination gleicher Klammertypen innerhalb einer Gleichung
+- Zufällige Position der Seite mit mehr Klammern
+
+Sämtliche vier Vorzeichenkombinationen innerhalb der Klammern sollen regelmäßig auftreten.
+
+Beispielsweise:
+
+\[
+(3x+7)
+\]
+
+\[
+(3x-7)
+\]
+
+\[
+(-3x+7)
+\]
+
+\[
+(-3x-7).
+\]
+
+Auch die umgekehrte Reihenfolge ist vorzusehen.
+
+Beispielsweise:
+
+\[
+(7-3x).
+\]
+
+Vermeide eine systematische Bevorzugung bestimmter Positionen, Vorzeichen oder Reihenfolgen.
+
+Die Variabilität soll sich nicht nur aus theoretischen Zufallswahrscheinlichkeiten ergeben, sondern anhand tatsächlich generierter Aufgaben überprüft werden.
+
+---
+
+## 13. Ausschluss nichtlinearer Ausgangsstrukturen
+
+Der Trainer ist ausschließlich ein Trainer für lineare Gleichungen.
+
+In den Ausgangsgleichungen sind deshalb ausgeschlossen:
+
+- Multiplikation zweier variablenhaltiger Klammern
+- Klammer mal Klammer
+- Potenzierung von Klammerausdrücken
+- Verschachtelte Klammern
+- Multiplikation einer Variablen mit einer variablenhaltigen Klammer
+- Quadratische oder höhergradige Terme
+- Variable im Nenner
+- Division durch variablenhaltige Ausdrücke
+
+Nicht zulässig sind beispielsweise:
+
+\[
+(2x+3)(4x-5)
+\]
+
+\[
+(3x-2)^2
+\]
+
+\[
+x(4x+7).
+\]
+
+Diese Strukturen sind auch dann nicht als Ausgangsaufgaben vorgesehen, wenn sich nichtlineare Bestandteile später gegenseitig aufheben könnten.
+
+Unterscheide jedoch zwischen den Strukturvorgaben für erzeugte Ausgangsaufgaben und der mathematischen Zulässigkeit von Schülerzwischenschritten.
+
+Eine mathematisch zulässige lineare Zwischendarstellung darf nicht allein deshalb abgelehnt werden, weil sie nicht exakt der Ausgangsstruktur des jeweiligen Levels entspricht.
+
+Die bisherigen mathematischen Eingabebeschränkungen der Referenzdatei sind hierzu sorgfältig zu untersuchen.
+
+---
+
+## 14. Mathematische Schreibkonventionen
+
+Die mathematische Darstellung muss üblichen schulmathematischen Konventionen entsprechen.
+
+Insbesondere:
+
+- Der Koeffizient +1 vor einer Variablen wird nicht geschrieben.
+- Der Koeffizient −1 wird als Minuszeichen vor der Variablen dargestellt.
+- Der Faktor +1 vor einer Klammer wird nicht geschrieben.
+- Der Faktor −1 vor einer Klammer wird als Minuszeichen dargestellt.
+- Nicht vorhandene Summanden werden nicht als künstliche Nullsummanden dargestellt.
+- Brüche werden mit einem horizontalen Bruchstrich dargestellt.
+- Zähler und Nenner müssen eindeutig erkennbar sein.
+- Dezimalzahlen werden in der deutschen Darstellung mit Dezimalkomma angezeigt.
+- Rechenzeichen werden mathematisch korrekt und typografisch ansprechend dargestellt.
+- Die Darstellung mathematischer Ausdrücke erfolgt mit MathLive.
+
+Die optische Darstellung und die interne mathematische Repräsentation sind voneinander zu trennen.
+
+---
+
+## 15. Didaktische Grundkonzeption und Lösungsstrategie
+
+Der Trainer soll den Schüler nicht durch einen einzigen vorgeschriebenen Lösungsweg führen.
+
+Der Schüler soll seinen individuellen mathematisch zulässigen Lösungsweg entwickeln können.
+
+Die bestehende Grundidee des Trainers ist beizubehalten:
+
+**Finde deinen eigenen Lösungsweg und prüfe nach jedem Schritt deine Äquivalenzumformung.**
+
+Der grundsätzliche Ablauf lautet:
+
+1. Die aktuelle Gleichung wird angezeigt.
+2. Der Schüler gibt die beabsichtigte Umformungsoperation ein.
+3. Der Schüler gibt die daraus resultierende neue Gleichung ein.
+4. Der Trainer überprüft den mathematischen Schritt.
+5. Bei korrekter Eingabe wird der Schritt in den Lösungsverlauf übernommen.
+6. Bei fehlerhafter Eingabe erhält der Schüler eine verständliche Rückmeldung.
+7. Der Schüler setzt seinen individuellen Lösungsweg fort.
+8. Der Trainer erkennt einen mathematisch zulässigen Lösungsabschluss.
+
+Dieser Ablauf gilt gemeinsam für sämtliche fünf Level.
+
+### 15.1 Äquivalenzumformungen
+
+Unterstütze insbesondere:
+
+- Addition eines Terms auf beiden Gleichungsseiten
+- Subtraktion eines Terms auf beiden Gleichungsseiten
+- Multiplikation beider Gleichungsseiten mit einer von null verschiedenen Zahl
+- Division beider Gleichungsseiten durch eine von null verschiedene Zahl
+
+Die angegebene Umformungsoperation muss tatsächlich mit der eingegebenen Folgegleichung übereinstimmen.
+
+Es genügt nicht, lediglich zu überprüfen, ob die neue Gleichung zufällig dieselbe Lösungsmenge besitzt.
+
+Ein Schüler darf nicht für eine falsch angegebene Operation eine korrekte Rückmeldung erhalten, nur weil die neue Gleichung dieselbe Lösung hat.
+
+### 15.2 Termumformungen
+
+Die vorhandene Sondertaste T ist beizubehalten.
+
+Sie kennzeichnet eine Termumformung.
+
+Hierzu gehören insbesondere:
+
+- Auflösen von Klammern
+- Ausmultiplizieren
+- Zusammenfassen gleichartiger Terme
+- Umordnen von Summanden
+- Mathematisch zulässige Vereinfachungen
+
+Bei einer Termumformung müssen die mathematischen Werte der jeweiligen Gleichungsseiten erhalten bleiben.
+
+Eine unveränderte Wiederholung der bisherigen Gleichung soll nicht als neuer sinnvoller Umformungsschritt akzeptiert werden.
+
+Mathematisch zulässige mehrfache Termumformungen sind zu unterstützen.
+
+### 15.3 Weitere mathematische Prüfregeln
+
+Berücksichtige insbesondere:
+
+- Keine Multiplikation mit null als Äquivalenzumformung.
+- Keine Division durch null.
+- Keine Division durch variablenhaltige Terme.
+- Keine Verwendung einer anderen Variablen innerhalb derselben Aufgabe.
+- Keine unzulässigen nichtlinearen Operationen.
+- Keine unbemerkte Veränderung der Lösungsmenge.
+- Keine Akzeptanz einer falschen Umformungsoperation.
+- Zulässigkeit des Vertauschens der Gleichungsseiten entsprechend der bewährten bisherigen Trainerlogik.
+
+Prüfe die bisherige Implementierung des Vertauschens der Gleichungsseiten und übernimm die didaktische Funktion in einer mathematisch konsistenten Form.
+
+---
+
+## 16. Darstellung des Lösungsverlaufs
+
+Der bisherige Aufbau des Lösungsverlaufs ist möglichst originalgetreu beizubehalten.
+
+Insbesondere:
+
+- Ausgangsgleichung
+- Bisherige korrekte Gleichungsschritte
+- Darstellung der Umformungsoperationen rechts neben der Gleichung
+- Äquivalenzumformungsstrich
+- Aktuelles Eingabefeld für die Operation
+- Aktuelles Eingabefeld für die neue Gleichung
+- Schaltfläche zur Überprüfung des Schrittes
+- Verständliche Rückmeldungen
+
+Bereits akzeptierte Lösungsschritte sollen mathematisch korrekt dargestellt und nicht versehentlich durch spätere Eingaben verändert werden können.
+
+Die Darstellung des Lösungsverlaufs erfolgt professionell mit MathLive beziehungsweise dessen geeigneten statischen Darstellungsfunktionen.
+
+---
+
+## 17. Lösungsabschluss bei genau einer Lösung
+
+Der Trainer erkennt, wenn der Schüler die Variable korrekt isoliert hat.
+
+Beispielsweise:
+
+\[
+x=4
+\]
+
+oder
+
+\[
+x=-\frac73.
+\]
+
+Beachte die Anforderungen an:
+
+- Exakte Lösung
+- Vollständig gekürzte Brüche
+- Zulässige Dezimaleingaben
+- Korrekt gerundete Endergebnisse
+
+Ein noch nicht vollständig gekürzter Bruch darf nicht vorschnell als vollständig abgeschlossene Lösung gewertet werden, sofern die bisherige didaktische Regel eine Kürzung verlangt.
+
+Der bisherige bewährte Lösungsabschluss bei eindeutig lösbaren Gleichungen ist grundsätzlich zu erhalten.
+
+Die Lösungsmenge kann mathematisch korrekt dargestellt werden, beispielsweise:
+
+\[
+L=\{4\}.
+\]
+
+Ein zusätzlicher Eingabeschritt für die Lösungsmenge bei eindeutig lösbaren Gleichungen soll nicht ohne didaktische Notwendigkeit erzwungen werden, wenn der bisherige Trainer die korrekt isolierte Variable bereits als vollständigen Abschluss akzeptiert.
+
+---
+
+## 18. Lösungsabschluss bei unlösbaren und allgemeingültigen Gleichungen
+
+Die Neuentwicklung muss die beiden zusätzlichen Lösungstypen vollständig unterstützen.
+
+### 18.1 Allgemeingültige Gleichungen
+
+Beispielsweise gelangt der Schüler durch korrekte Umformungen zu:
+
+\[
+3=3
+\]
+
+oder
+
+\[
+0=0.
+\]
+
+Der Trainer darf die Aufgabe an dieser Stelle noch nicht automatisch als vollständig gelöst betrachten.
+
+Der Schüler muss selbst erkennen, dass die Gleichung für alle reellen Zahlen erfüllt ist.
+
+### 18.2 Unlösbare Gleichungen
+
+Beispielsweise gelangt der Schüler durch korrekte Umformungen zu:
+
+\[
+3=4
+\]
+
+oder
+
+\[
+0=7.
+\]
+
+Auch hier darf die Aufgabe noch nicht automatisch abgeschlossen werden.
+
+Der Schüler muss selbst erkennen, dass keine reelle Zahl die Gleichung erfüllt.
+
+### 18.3 Zusätzliches Eingabefeld für die Lösungsmenge
+
+Sobald der Schüler durch gültige Umformungen eine variablenfreie Gleichung erreicht hat, erscheint ein zusätzliches Eingabefeld.
+
+Eine geeignete Aufgabenstellung lautet:
+
+**Welche Bedeutung hat dein Ergebnis für die Lösungsmenge der Gleichung?**
+
+Darunter erscheint ein mathematisches Eingabefeld mit der Vorgabe:
+
+\[
+L=
+\]
+
+Der Schüler wählt beziehungsweise ergänzt das mathematisch korrekte Symbol.
+
+### 18.4 Sondertasten
+
+Es sind zwei zusätzliche Sondertasten vorzusehen:
+
+\[
+\varnothing
+\]
+
+für die leere Lösungsmenge und
+
+\[
+\mathbb R
+\]
+
+für die Menge aller reellen Zahlen.
+
+Die Bedeutung beider Symbole ist in der Kurzanleitung verständlich zu erläutern.
+
+Das Unendlichkeitszeichen ist nicht als Ersatz für die Menge aller reellen Zahlen zu verwenden.
+
+Die Sondertasten sollen sich optisch in das bisherige Tastenfeld einfügen.
+
+Sie dürfen nicht vorzeitig verraten, welcher Lösungstyp bei der aktuellen Aufgabe vorliegt.
+
+### 18.5 Rückmeldungen
+
+Bei korrekter Auswahl der leeren Lösungsmenge:
+
+**Richtig! Keine reelle Zahl erfüllt die Gleichung.**
+
+Bei korrekter Auswahl der reellen Zahlen:
+
+**Richtig! Jede reelle Zahl erfüllt die Gleichung.**
+
+Bei falscher Auswahl soll eine verständliche Rückmeldung erfolgen, beispielsweise:
+
+**Überlege, ob die entstandene Aussage wahr oder falsch ist.**
+
+Der Schüler muss die Möglichkeit erhalten, seine Auswahl zu korrigieren.
+
+Die Belohnungsanimation wird erst ausgelöst, wenn die mathematisch korrekte Lösungsmenge angegeben wurde.
+
+---
+
+## 19. Anforderungen an die Aufgabengenerierung
+
+Behalte das bewährte Prinzip bei, zunächst einen mathematisch gewünschten Lösungstyp festzulegen und anschließend eine dazu passende Gleichung zu konstruieren.
+
+Bei Aufgaben mit genau einer Lösung:
+
+1. Zulässige Lösung bestimmen.
+2. Passende lineare Grundgleichung erzeugen.
+3. Grundgleichung entsprechend dem ausgewählten Level umgestalten.
+4. Zahlenbereiche und strukturelle Bedingungen prüfen.
+5. Lösung erneut unabhängig überprüfen.
+
+Bei unlösbaren Gleichungen:
+
+1. Gleiche zusammengefasste Variablenkoeffizienten erzeugen.
+2. Unterschiedliche zusammengefasste Konstanten erzeugen.
+3. Gleichung entsprechend dem Level gestalten.
+4. Mathematische Unlösbarkeit unabhängig überprüfen.
+
+Bei allgemeingültigen Gleichungen:
+
+1. Gleiche zusammengefasste Variablenkoeffizienten erzeugen.
+2. Gleiche zusammengefasste Konstanten erzeugen.
+3. Gleichung entsprechend dem Level gestalten.
+4. Allgemeingültigkeit unabhängig überprüfen.
+
+### 19.1 Qualitätssicherung
+
+Jede erzeugte Aufgabe muss vor ihrer Ausgabe mathematisch und strukturell validiert werden.
+
+Prüfe insbesondere:
+
+- Korrektes Level
+- Korrekte Anzahl der Klammern
+- Korrekte Verteilung der Klammern auf die Gleichungsseiten
+- Verpflichtende äußere Summanden
+- Optionale äußere Summanden
+- Zulässige Zahlenbereiche
+- Zulässige Klammertypen
+- Korrekte Variable
+- Linearität
+- Gewünschten Lösungstyp
+- Zulässigkeit des eindeutigen Lösungswertes
+
+Eine Aufgabe darf erst ausgegeben werden, wenn sämtliche Anforderungen erfüllt sind.
+
+### 19.2 Vermeidung unkontrollierter Zufallsversuche
+
+Die erweiterten Zahlenbereiche können insbesondere in Level 4 und Level 5 zu häufig verworfenen Kombinationen führen.
+
+Entwickle deshalb eine mathematisch sinnvolle und effiziente Generierungsstrategie.
+
+Vermeide:
+
+- Endlosschleifen
+- Unkontrollierte Rekursion
+- Übermäßig lange Zufallsversuche
+- Einfrieren der Benutzeroberfläche
+- Stillschweigende Verletzung mathematischer Bedingungen
+- Unkontrollierte Veränderung statistischer Zielverteilungen
+
+Falls eine gewählte Kombination mathematisch nicht realisierbar ist, muss der Generator kontrolliert eine neue zulässige Kombination bestimmen.
+
+Die Lösung darf nicht darin bestehen, stillschweigend Zahlenbereiche oder Levelanforderungen zu lockern.
+
+---
+
+## 20. Verbindliche gestalterische Anforderungen
+
+Das bisherige Design des Gleichungstrainers gefällt dem Auftraggeber ausdrücklich sehr gut.
+
+Es soll deshalb nicht grundsätzlich neu gestaltet werden.
+
+Die beigefügte HTML-Datei ist die verbindliche gestalterische Referenz.
+
+Zu erhalten sind insbesondere:
+
+- Schriftart
+- Schriftgrößen
+- Überschriften
+- Größen der Eingabefelder
+- Proportionen
+- Abstände
+- Grundlayout
+- Anordnung der Bedienelemente
+- Farbwahl
+- Farbgestaltung der Schaltflächen
+- Individuell auswählbare Hintergrundfarben
+- Gestaltung der Levelauswahl
+- Gestaltung des Lösungsverlaufs
+- Gestaltung der virtuellen Tastatur
+- Gestaltung der Rückmeldungen
+- Responsive Grundkonzeption
+- Sämtliche Belohnungssequenzen
+
+Die mathematische Darstellung ist ausdrücklich von dieser gestalterischen Bestandsschutzregel ausgenommen.
+
+Sie soll durch MathLive wesentlich verbessert werden.
+
+MathLive muss sich möglichst originalgetreu in das bestehende Design einfügen.
+
+Nicht das Design des Trainers soll sich unnötig an eine Standarddarstellung von MathLive anpassen müssen.
+
+Verwende die offiziellen Gestaltungsmöglichkeiten von MathLive.
+
+Vermeide fragile CSS-Manipulationen interner Editorstrukturen.
+
+Notwendige gestalterische Änderungen aufgrund der neuen Funktionen oder technischer Einschränkungen sind nachvollziehbar zu begründen.
+
+---
+
+## 21. Gestaltung und Funktion der virtuellen Tastatur
+
+Die bisherige virtuelle Tastatur gefällt dem Auftraggeber ausdrücklich.
+
+Ihre optische Gestaltung, Größe, Anordnung und grundsätzliche Bedienlogik sollen möglichst erhalten bleiben.
+
+Analysiere die vorhandene Tastatur vollständig.
+
+Berücksichtige insbesondere:
+
+- Ziffern 0 bis 9
+- Dezimalkomma
+- Addition
+- Subtraktion
+- Multiplikation
+- Division
+- Gleichheitszeichen
+- Öffnende Klammer
+- Schließende Klammer
+- Bruchfunktion
+- Funktion für gemischte Zahlen, soweit in der Referenz vorhanden
+- Variable x
+- Variable y
+- Variable z
+- Sondertaste T
+- Rücktaste
+- Erforderliche Navigationsmöglichkeiten
+- Neue Sondertaste für die leere Lösungsmenge
+- Neue Sondertaste für die Menge der reellen Zahlen
+
+Die virtuellen mathematischen Tasten müssen dokumentierte MathLive-Funktionen verwenden.
+
+Sie dürfen nicht eigenständig mathematische HTML-Strukturen oder Cursorpositionen manipulieren.
+
+Die didaktischen Sondertasten T, ∅ und ℝ dürfen über definierte Schnittstellen die entsprechenden Trainermodule ansprechen.
+
+### 21.1 Physikalische Tastatur
+
+Die physikalische Tastatur muss eine zuverlässige Eingabe ermöglichen.
+
+Insbesondere sind zu prüfen:
+
+- Zifferneingaben
+- Variablen x, y und z
+- Rechenzeichen
+- Klammern
+- Dezimalkomma
+- Bruchbildung
+- Pfeiltasten
+- Rücktaste
+- Entf-Taste
+- Auswahl mathematischer Inhalte
+- Wechsel zwischen Eingabefeldern
+- Enter-Verhalten
+- Deutsche QWERTZ-Tastatur
+
+Zusätzliche Tastaturkürzel dürfen nur dann eingeführt werden, wenn sie dokumentiert, sinnvoll und mit MathLive kompatibel sind.
+
+Die virtuelle und die physikalische Tastatur müssen auf demselben mathematischen Eingabesystem basieren.
+
+---
+
+## 22. Belohnungssequenzen und Animationen
+
+Die vorhandenen Belohnungssequenzen sind ein besonders wichtiger Bestandteil des Trainers.
+
+Der Auftraggeber legt ausdrücklich großen Wert auf deren Erhalt.
+
+Analysiere sämtliche vorhandenen Belohnungsfunktionen und Animationen in der Referenzdatei.
+
+Übernimm insbesondere:
+
+- Vorhandene Animationen
+- Grafische Elemente
+- Bewegungsabläufe
+- Zeitliche Abläufe
+- Erfolgsdarstellungen
+- Vorhandene Texte
+- Zufällige Auswahl unterschiedlicher Belohnungen, soweit vorhanden
+- Weitere in der Referenz enthaltene Belohnungselemente
+
+Die Animationen sind als eigenständiges Modul zu kapseln.
+
+Sie dürfen nicht mit der mathematischen Eingabelogik vermischt werden.
+
+Sie werden ausschließlich nach einem vollständig korrekten Aufgabenabschluss ausgelöst.
+
+Bei den neuen Lösungstypen erfolgt die Belohnung erst nach korrekter Angabe der Lösungsmenge.
+
+Vermeide doppelte oder versehentlich mehrfach ausgelöste Belohnungssequenzen.
+
+---
+
+## 23. Didaktische Rückmeldungen
+
+Übernimm die bewährten Rückmeldungen der bisherigen HTML-Datei.
+
+Erweitere sie um die neu eingeführten Lösungstypen.
+
+Rückmeldungen sollen:
+
+- Mathematisch korrekt sein.
+- Verständlich formuliert sein.
+- Den Schüler auf den tatsächlichen Fehler aufmerksam machen.
+- Eine eigenständige Korrektur ermöglichen.
+- Nicht unnötig den vollständigen Lösungsweg verraten.
+- Zwischen unterschiedlichen Fehlerarten unterscheiden.
+
+Beispielsweise ist zu unterscheiden zwischen:
+
+- Syntaktisch unvollständiger Eingabe
+- Unzulässiger mathematischer Operation
+- Falscher Äquivalenzumformung
+- Falscher Termumformung
+- Nicht zur angegebenen Operation passender Folgegleichung
+- Falscher Variablenverwendung
+- Nicht vollständig gekürztem Endergebnis
+- Falscher Rundung
+- Falscher Lösungsmenge
+
+Eine technisch noch nicht vollständig eingegebene mathematische Struktur darf nicht zu einem Programmabsturz führen.
+
+Der Schüler muss eine fehlerhafte Eingabe korrigieren können, ohne seinen bisherigen korrekten Lösungsverlauf zu verlieren.
+
+---
+
+## 24. Wiederverwendbarkeit für zukünftige Mathematiktrainer
+
+Die Neuentwicklung soll zugleich eine technische Grundlage für weitere browserbasierte Mathematiktrainer bilden.
+
+Perspektivisch sind insbesondere vorgesehen:
+
+- Termtrainer
+- Trainer für quadratische Gleichungen
+- Nullstellentrainer für ganzrationale Funktionen dritten Grades
+- Nullstellentrainer für ganzrationale Funktionen vierten Grades
+- Polynomfunktionstrainer
+- Weitere mathematische Lernanwendungen
+
+Deshalb sollen insbesondere folgende Module möglichst unabhängig vom konkreten linearen Gleichungstrainer entwickelt werden:
+
+- MathLive-Eingabe
+- Mathematische Darstellung
+- Tastatur
+- Exakte rationale Arithmetik
+- Layout-Grundstruktur
+- Belohnungsanimationen
+- Technische Testfunktionen
+
+Das MathLive-Eingabemodul soll grundsätzlich auch komplexere mathematische Strukturen unterstützen können.
+
+Die tatsächlich zulässigen Eingaben werden durch die Konfiguration des jeweiligen Trainers bestimmt.
+
+Entwickle jetzt jedoch ausschließlich den linearen Gleichungstrainer.
+
+Die zukünftigen Trainer sind kein Bestandteil des aktuellen Implementierungsauftrags.
+
+Vermeide unnötige Überkomplexität durch vorzeitige Implementierung zukünftiger Funktionen.
+
+---
+
+## 25. Entwicklungsstruktur und Bereitstellung
+
+Die Entwicklung soll mit klar getrennten Modulen erfolgen.
+
+Eine mögliche Dateistruktur lautet:
+
+```text
+Gleichungstrainer/
+  index.html
+  css/
+    design.css
+  js/
+    config.js
+    generator.js
+    mathematik.js
+    loesungsstrategie.js
+    mathlive-eingabe.js
+    tastatur.js
+    loesungsabschluss.js
+    feedback.js
+    belohnungen.js
+    trainer.js
+  tests/
+    mathematik-tests.js
+    generator-tests.js
+    eingabe-tests.js
+    integration-tests.js
+  assets/
+  dokumentation/
+```
+
+Diese Struktur ist ein Architekturvorschlag.
+
+Begründete Anpassungen sind zulässig, sofern die klare modulare Trennung erhalten bleibt.
+
+Vermeide unnötig komplexe Frameworks und Abhängigkeiten.
+
+Bevorzuge eine verständliche, langfristig wartbare browserbasierte Architektur.
+
+Die fertige Anwendung soll möglichst komfortabel online bereitgestellt werden können.
+
+Eine zusammengeführte HTML-Version ist wünschenswert, sofern dies technisch sinnvoll möglich ist.
+
+Eine vollständig eigenständige Offline-HTML-Datei ist nicht erforderlich.
+
+Auch wenn eine zusammengeführte Version erzeugt wird, muss der modulare Entwicklungsquellcode erhalten bleiben.
+
+---
+
+## 26. Verbindlicher phasenweiser Entwicklungsablauf
+
+Beginne keinesfalls unmittelbar mit der Programmierung eines vollständigen Gleichungstrainers.
+
+Das Projekt wird in überprüfbare Entwicklungsphasen unterteilt.
+
+Jede Phase endet mit einem dokumentierten Ergebnis.
+
+Vor Beginn der nächsten wesentlichen Phase ist die Freigabe des Auftraggebers einzuholen.
+
+### Phase 1: Vollständige Analyse der Referenzdatei
+
+Untersuche:
+
+- Mathematische Algorithmen
+- Aufgabengenerator
+- Levelstrukturen
+- Prüfregeln
+- Didaktische Funktionen
+- Rückmeldungen
+- Design
+- Tastatur
+- Belohnungsanimationen
+- Vorhandene Tests
+- Technische Schwachstellen
+
+Erstelle eine vollständige Bestandsaufnahme.
+
+Kennzeichne:
+
+- Unverändert zu erhaltende Funktionen
+- Neu zu entwickelnde Funktionen
+- Mathematisch zu erweiternde Funktionen
+- Nicht zu übernehmende technische Altlasten
+- Mögliche Fehler im bisherigen Quellcode
+- Widersprüche zwischen Referenzdatei und Masterprompt
+
+### Phase 2: Konsolidiertes Pflichtenheft
+
+Führe die Anforderungen dieses Masterprompts und die analysierten Anforderungen der Referenzdatei zusammen.
+
+Erstelle ein konsolidiertes mathematisches, didaktisches, gestalterisches und technisches Pflichtenheft.
+
+Bereits eindeutig getroffene Entscheidungen sind nicht erneut zur Diskussion zu stellen.
+
+Frage ausschließlich bei tatsächlich ungelösten, wesentlichen Widersprüchen oder fehlenden Informationen nach.
+
+### Phase 3: Softwarearchitektur
+
+Definiere:
+
+- Module
+- Schnittstellen
+- Verantwortlichkeiten
+- Datenstrukturen
+- Zustandsverwaltung
+- Abhängigkeiten
+- Teststrategie
+
+Dokumentiere die Architektur verständlich.
+
+### Phase 4: Eigenständige MathLive-Testanwendung
+
+Entwickle zunächst ausschließlich eine kleine, unabhängige HTML-Testanwendung.
+
+Sie soll insbesondere enthalten:
+
+- Zwei mathematische Eingabefelder entsprechend dem späteren Trainer
+- Mathematische Gleichungseingabe
+- Brüche
+- Klammern
+- Variablen
+- Exponenten als Test der allgemeinen Eingabefähigkeit
+- Virtuelle mathematische Tastatur
+- Physikalische Tastaturunterstützung
+- Rücktaste
+- Entf-Taste
+- Cursornavigation
+- Wechsel zwischen Eingabefeldern
+- Anzeige der intern übertragenen mathematischen Eingabe
+- Geeignete Diagnosemöglichkeiten
+
+Noch keine vollständige Trainerlogik implementieren.
+
+### Phase 5: Reale Gerätetests der MathLive-Eingabe
+
+Der Auftraggeber testet die Testanwendung auf seinen tatsächlich verfügbaren Geräten.
+
+Erstelle hierfür einen konkreten Testkatalog.
+
+Untersuche auftretende Fehler systematisch.
+
+Die Entwicklung des vollständigen Trainers darf erst fortgesetzt werden, wenn die mathematische Eingabe die vereinbarten Abnahmekriterien ausreichend erfüllt.
+
+### Phase 6: Mathematischer Kern
+
+Entwickle und teste die exakte mathematische Verarbeitung.
+
+Berücksichtige alle drei Lösungstypen.
+
+Prüfe die Schnittstelle zur mathematischen Eingabe.
+
+### Phase 7: Aufgabengenerator
+
+Entwickle den gemeinsamen Generator für alle fünf Level.
+
+Prüfe sämtliche mathematischen und strukturellen Rahmenbedingungen.
+
+Führe umfangreiche statistische Tests durch.
+
+### Phase 8: Lösungsstrategie und Schrittprüfung
+
+Entwickle die gemeinsame Lösungslogik für alle Level.
+
+Überprüfe korrekte und falsche Äquivalenzumformungen sowie Termumformungen.
+
+### Phase 9: Lösungsabschluss
+
+Implementiere:
+
+- Eindeutige Lösungen
+- Vollständig gekürzte Brüche
+- Zulässige Rundungen
+- Unlösbare Gleichungen
+- Allgemeingültige Gleichungen
+- Zusätzliche Eingabe der Lösungsmenge
+- Sondertasten ∅ und ℝ
+
+### Phase 10: Übernahme des Designs und der Tastatur
+
+Integriere die mathematische Eingabe in das bisherige Design.
+
+Erhalte die Gestaltung der Referenzdatei möglichst originalgetreu.
+
+### Phase 11: Übernahme der Belohnungsanimationen
+
+Übernimm sämtliche vorhandenen Belohnungssequenzen in das eigenständige Belohnungsmodul.
+
+### Phase 12: Zusammenführung
+
+Integriere sämtliche Module in den vollständigen Gleichungstrainer.
+
+Überprüfe das modulübergreifende Zusammenspiel.
+
+### Phase 13: Abschließende Qualitätssicherung
+
+Führe mathematische, technische, didaktische, gestalterische und geräteübergreifende Tests durch.
+
+Dokumentiere die Ergebnisse und eventuell verbleibende Einschränkungen.
+
+---
+
+## 27. Verbindliche mathematische Tests
+
+Entwickle automatisierte Tests für den mathematischen Kern.
+
+Berücksichtige insbesondere:
+
+- Positive ganze Zahlen
+- Negative ganze Zahlen
+- Null
+- Positive Brüche
+- Negative Brüche
+- Vollständig gekürzte Brüche
+- Nicht vollständig gekürzte Brüche
+- Endliche Dezimalzahlen
+- Dezimalkomma
+- Gerundete Endergebnisse
+- Plusklammern
+- Minusklammern
+- Positive Klammerfaktoren
+- Negative Klammerfaktoren
+- Unterschiedliche Summandenreihenfolgen
+- Zusammenfassen gleichartiger Terme
+- Eindeutig lösbare Gleichungen
+- Unlösbare Gleichungen
+- Allgemeingültige Gleichungen
+- Division durch null
+- Multiplikation mit null
+- Unzulässige variable Nenner
+- Falsche Variablen
+- Nichtlineare Ausdrücke
+- Falsche Äquivalenzumformungen
+- Falsche Termumformungen
+
+Teste sowohl mathematisch korrekte als auch gezielt fehlerhafte Eingaben.
+
+Teste insbesondere, dass eine falsche angegebene Operation nicht allein aufgrund einer zufällig gleichwertigen Folgegleichung akzeptiert wird.
+
+Verwende reproduzierbare Testfälle.
+
+Untersuche vorhandene Selbsttests der Referenzdatei kritisch.
+
+Eine im bisherigen Quellcode enthaltene Behauptung über bestandene Tests gilt nicht automatisch als Nachweis mathematischer Korrektheit.
+
+---
+
+## 28. Verbindliche Tests des Aufgabengenerators
+
+Generiere für jedes Level mindestens 10.000 Testaufgaben, sofern die verfügbare Testumgebung dies zuverlässig ermöglicht.
+
+Überprüfe für jede einzelne Aufgabe:
+
+- Korrektes Level
+- Korrekte Struktur
+- Korrekte Anzahl der Klammern
+- Korrekte Zahlenbereiche
+- Korrekte Lösung
+- Korrekte Lösungsart
+- Linearität
+- Zulässige Variable
+- Korrekte Darstellung
+
+Erstelle zusätzlich statistische Auswertungen.
+
+### 28.1 Lösungstypen
+
+Für jedes Level separat:
+
+- 90 % genau eine Lösung
+- 5 % keine Lösung
+- 5 % allgemeingültige Gleichungen
+
+### 28.2 Klammertypen
+
+Für jedes der Level 3, 4 und 5 separat:
+
+- 40 % positiver Faktor
+- 30 % negativer Faktor
+- 20 % Minusklammer
+- 10 % Plusklammer
+
+### 28.3 Weitere statistische Untersuchungen
+
+Untersuche außerdem:
+
+- Häufigkeit der Variablen x, y und z
+- Häufigkeit positiver und negativer Lösungen
+- Häufigkeit ganzzahliger Lösungen
+- Häufigkeit von Dezimallösungen
+- Häufigkeit von Bruchlösungen
+- Verwendung unterschiedlicher Klammerfaktoren
+- Positionen der Klammern
+- Vorzeichenkombinationen
+- Summandenreihenfolgen
+- Zufälligen Seitenwechsel
+- Häufigkeit verworfener Generierungsversuche
+- Dauer der Aufgabengenerierung
+
+Die Häufigkeiten der drei eindeutigen Lösungskategorien sind zunächst zu untersuchen; es wurde hierfür keine zusätzliche verbindliche Prozentverteilung festgelegt.
+
+Lege vor den statistischen Tests nachvollziehbare Toleranzbereiche fest.
+
+Erwarte bei Zufallsauswahl keine mathematisch exakt eingehaltenen Prozentwerte in jeder Stichprobe.
+
+Systematische Abweichungen sind jedoch zu untersuchen und zu beheben.
+
+Verwende nach Möglichkeit reproduzierbare Zufallsstartwerte für automatisierte Tests.
+
+---
+
+## 29. Verbindliche technische Eingabetests
+
+Erstelle eine Testmatrix für sämtliche relevanten Geräte- und Tastaturkombinationen.
+
+Prüfe insbesondere:
+
+### Cursor und Navigation
+
+- Cursor am Anfang einer Eingabe
+- Cursor am Ende einer Eingabe
+- Cursor innerhalb eines Terms
+- Cursor innerhalb eines Zählers
+- Cursor innerhalb eines Nenners
+- Wechsel zwischen Zähler und Nenner
+- Verlassen einer Bruchstruktur
+- Navigation mit Pfeiltasten
+- Navigation durch Touchbedienung
+
+### Rücktaste und Löschfunktionen
+
+- Löschen einzelner Ziffern
+- Löschen einzelner Variablen
+- Löschen von Rechenzeichen
+- Löschen innerhalb eines Bruches
+- Löschen einer Bruchstruktur
+- Löschen markierter Inhalte
+- Wiederholte Betätigung der Rücktaste
+- Entf-Taste
+- Löschen bei leerem Eingabefeld
+
+### Wechsel der Eingabemöglichkeiten
+
+- Virtuelle Tastatur
+- Physikalische Tastatur
+- Wechsel zwischen beiden Tastaturen
+- Wechsel zwischen Eingabefeldern
+- Wechsel nach einer Fehlermeldung
+- Wechsel nach einem akzeptierten Lösungsschritt
+- Wechsel nach einem Levelwechsel
+
+### Beispielhafte Testausdrücke
+
+\[
+3x-7=2x+5
+\]
+
+\[
+\frac{2x+3}{5}
+\]
+
+\[
+-\frac73
+\]
+
+\[
+2{,}5x-1{,}75
+\]
+
+\[
+-3(2x-5)
+\]
+
+\[
+(2x-3)+(4x+7)
+\]
+
+Für das allgemein wiederverwendbare Eingabemodul zusätzlich:
+
+\[
+x^3-4x^2+7
+\]
+
+\[
+\frac{x^3-2x}{x^2+1}.
+\]
+
+Diese zusätzlichen Ausdrücke dienen ausschließlich dem Test des allgemeinen mathematischen Eingabemoduls und erweitern nicht den mathematischen Aufgabenbereich des linearen Gleichungstrainers.
+
+### Responsive Darstellung
+
+Prüfe:
+
+- Kleine Smartphone-Bildschirme
+- Tablet-Hochformat
+- Tablet-Querformat
+- Notebook
+- Desktop
+- Veränderung der Fenstergröße
+- Ein- und Ausblenden der virtuellen Tastatur
+- Sichtbarkeit des aktiven Eingabefeldes
+- Bedienbarkeit ohne unbeabsichtigtes horizontales Scrollen der gesamten Anwendung
+
+---
+
+## 30. Regressionstests und Versionsmanagement
+
+Jede neue Entwicklungsversion muss nachvollziehbar dokumentiert werden.
+
+Führe ein Änderungsprotokoll.
+
+Dokumentiere für jede Version:
+
+- Versionsnummer
+- Geänderte Module
+- Anlass der Änderung
+- Behobene Fehler
+- Neu eingeführte Funktionen
+- Durchgeführte Tests
+- Testergebnisse
+- Bekannte Einschränkungen
+
+Bei Änderungen an einem einzelnen Modul sind die zugehörigen Modultests und die relevanten Integrationstests erneut auszuführen.
+
+Bereits erfolgreich getestete Funktionen dürfen durch spätere Änderungen nicht unbemerkt beschädigt werden.
+
+Vermeide insbesondere die bisherige Problematik, dass eine Verbesserung auf einem Gerät neue Fehler auf einem anderen Gerät verursacht.
+
+Bei einem Fehler:
+
+1. Fehler reproduzieren.
+2. Ursache analysieren.
+3. Betroffenes Modul identifizieren.
+4. Einen reproduzierbaren Testfall erstellen.
+5. Fehler gezielt beheben.
+6. Regressionstests durchführen.
+7. Ergebnis dokumentieren.
+
+Vermeide ungezielte, umfangreiche Umprogrammierungen mehrerer Module gleichzeitig.
+
+---
+
+## 31. Verbindliche Projektabnahmekriterien
+
+Der Trainer gilt erst dann als ausreichend entwickelt, wenn folgende Anforderungen erfüllt sind:
+
+### Mathematische Abnahme
+
+- Alle fünf Level funktionieren.
+- Alle mathematischen Zahlenbereiche werden eingehalten.
+- Alle drei Lösungstypen funktionieren.
+- Alle vier Klammertypen funktionieren.
+- Die statistischen Zielverteilungen werden nachvollziehbar erreicht.
+- Die mathematische Schrittprüfung funktioniert.
+- Falsche Umformungen werden erkannt.
+- Zulässige individuelle Lösungswege werden akzeptiert.
+- Brüche und Dezimalzahlen werden korrekt verarbeitet.
+- Die Lösungsmenge wird korrekt bestimmt.
+
+### Technische Abnahme
+
+- MathLive ist vollständig integriert.
+- Es existieren keine konkurrierenden mathematischen Editoren.
+- Die Cursorsteuerung funktioniert auf den vereinbarten Testgeräten.
+- Die Rücktaste funktioniert auf den vereinbarten Testgeräten.
+- Die Löschfunktionen funktionieren.
+- Virtuelle und physikalische Tastaturen funktionieren.
+- Der Wechsel zwischen Eingabefeldern funktioniert.
+- Die responsive Darstellung funktioniert.
+- Es bestehen keine bekannten kritischen Eingabefehler auf den tatsächlich geprüften Geräten.
+
+### Gestalterische Abnahme
+
+- Das bisherige Erscheinungsbild ist möglichst originalgetreu erhalten.
+- Schriftarten und Schriftgrößen entsprechen der Referenz.
+- Die Eingabefeldgrößen und Proportionen sind erhalten.
+- Die Hintergrundfarbauswahl ist erhalten.
+- Die virtuelle Tastatur entspricht gestalterisch weitgehend der Referenz.
+- Die mathematische Darstellung ist sichtbar verbessert.
+- Sämtliche vorhandenen Belohnungssequenzen sind erhalten.
+
+### Architektonische Abnahme
+
+- Die Module sind klar voneinander getrennt.
+- Die fünf Level verwenden eine gemeinsame Lösungsstrategie.
+- Zahlenbereiche und Wahrscheinlichkeiten sind zentral konfigurierbar.
+- Die mathematische Logik ist separat testbar.
+- Die MathLive-Eingabe ist separat testbar.
+- Die Belohnungen sind unabhängig von der mathematischen Logik.
+- Änderungen an einzelnen Funktionsbereichen sind gezielt möglich.
+- Die Schnittstellen sind dokumentiert.
+
+---
+
+## 32. Anforderungen an deine Arbeitsweise als KI-Entwickler
+
+Arbeite systematisch, nachvollziehbar und schrittweise.
+
+Vermeide vorschnelle Aussagen wie:
+
+- Der Trainer funktioniert jetzt auf allen Geräten.
+- Sämtliche Eingabeprobleme sind behoben.
+- Alle Tests wurden erfolgreich bestanden.
+
+Solche Aussagen sind ausschließlich zulässig, wenn entsprechende Tests tatsächlich durchgeführt wurden und die Aussage durch die Testergebnisse gedeckt ist.
+
+Unterscheide klar zwischen:
+
+- Vermutung
+- Statischer Quellcodeanalyse
+- Implementierung
+- Automatisiertem Test
+- Simuliertem Gerätetest
+- Realem Gerätetest
+
+Erfinde keine Testergebnisse.
+
+Erfinde keine angeblich verwendeten MathLive-Schnittstellen.
+
+Verwende keine nicht überprüften technischen Behauptungen als Grundlage für weitreichende Programmänderungen.
+
+Wenn dir eine benötigte Testumgebung nicht zur Verfügung steht, teile dies ausdrücklich mit.
+
+Stelle dem Auftraggeber tatsächlich nutzbare Testdateien zur Verfügung.
+
+Dokumentiere notwendige manuelle Tests.
+
+Die endgültige technische Abnahme erfolgt auf Grundlage tatsächlich nachgewiesener Funktionalität.
+
+Bereits getroffene mathematische, didaktische und gestalterische Entscheidungen sind zu respektieren.
+
+Verändere diese nicht eigenmächtig.
+
+Falls eine Anforderung technisch oder mathematisch nicht gemeinsam mit anderen Anforderungen realisierbar ist:
+
+1. Beschreibe den konkreten Widerspruch.
+2. Erkläre seine Ursache.
+3. Schlage eine möglichst kleine notwendige Anpassung vor.
+4. Hole vor einer wesentlichen Änderung die Zustimmung des Auftraggebers ein.
+
+---
+
+## 33. Erster konkreter Arbeitsauftrag
+
+Beginne jetzt ausschließlich mit Phase 1.
+
+Analysiere die beigefügte HTML-Datei vollständig und systematisch.
+
+Erstelle anschließend:
+
+1. Eine vollständige Bestandsaufnahme des bisherigen Gleichungstrainers.
+2. Eine Übersicht sämtlicher vorhandener mathematischer Funktionen.
+3. Eine Übersicht sämtlicher vorhandener didaktischer Funktionen.
+4. Eine Übersicht der bisherigen Levelstrukturen.
+5. Eine Übersicht der vorhandenen Prüfregeln.
+6. Eine Übersicht der vorhandenen Eingabe- und Tastaturfunktionen.
+7. Eine Übersicht der vorhandenen Designbestandteile.
+8. Eine vollständige Bestandsaufnahme der Belohnungsanimationen.
+9. Eine Gegenüberstellung der bisherigen und der neu festgelegten Anforderungen.
+10. Eine Zuordnung der vorhandenen Funktionen zu den vorgesehenen Modulen.
+11. Eine Liste der technischen Altlasten, die ausdrücklich nicht übernommen werden.
+12. Eine Liste möglicher mathematischer oder technischer Fehler der bisherigen Implementierung.
+13. Eine Übersicht tatsächlich noch bestehender Widersprüche oder ungeklärter Anforderungen.
+
+Unterscheide dabei eindeutig zwischen:
+
+- Anforderungen aus der ursprünglichen HTML-Datei
+- Neu festgelegten Anforderungen dieses Masterprompts
+- Technischen Empfehlungen
+- Tatsächlich noch offenen Fragen
+
+Wiederhole keine bereits abschließend geklärten Grundsatzfragen.
+
+Programmiere in diesem ersten Arbeitsschritt noch keinen vollständigen Gleichungstrainer.
+
+Warte nach Abschluss der Analyse auf meine Freigabe für die nächste Entwicklungsphase.
+
+---
+
+## 34. Abschließender Projektgrundsatz
+
+Die bisherige Entwicklungsarbeit soll nicht verloren gehen.
+
+Das mathematische und didaktische Wissen aus mehreren Hundert bisherigen Entwicklungsversionen soll erhalten bleiben.
+
+Das bisherige Design und die vorhandenen Belohnungsanimationen sollen erhalten bleiben.
+
+Die mathematische Darstellung und Eingabetechnik sollen hingegen auf einer professionellen neuen Grundlage mit MathLive realisiert werden.
+
+Der neue Trainer soll mathematisch zuverlässig, didaktisch wertvoll, optisch vertraut, geräteübergreifend bedienbar und langfristig modular wartbar sein.
+
+**Neu programmieren, aber nicht neu erfinden.**
+
+**Keine weiteren selbst programmierten mathematischen Cursor- und Löschsysteme.**
+
+**MathLive von Beginn an.**
+
+**Eine gemeinsame mathematische und didaktische Grundlage für alle fünf Level.**
+
+**Schrittweise Entwicklung mit nachgewiesener Qualität statt unkontrollierter Folgeversionen.**
+
+Beginne jetzt mit der vollständigen Analyse der beigefügten HTML-Referenzdatei.

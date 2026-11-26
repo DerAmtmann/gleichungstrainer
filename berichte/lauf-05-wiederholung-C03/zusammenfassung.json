@@ -1,0 +1,323 @@
+{
+  "umgebung": {
+    "lauf": "lauf-05-wiederholung-C03",
+    "datum": "2026-11-26T19:12:45.229Z",
+    "dauerS": 50,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.111.4",
+      "vergleich": [
+        "0.107.1",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "webkit",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 10,
+      "pass": 8,
+      "fail": 2,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 10,
+      "pass": 10,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2973,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "FAIL",
+      "dauerMs": 46003,
+      "fehler": "Test timeout of 30000ms exceeded.",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 7638,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat2/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "FAIL",
+      "dauerMs": 45959,
+      "fehler": "Test timeout of 30000ms exceeded.",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2047,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat4/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2277,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat5/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2453,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat6/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2631,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 3290,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat8/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2952,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat9/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2722,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 3472,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 3464,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat2/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 3214,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat3/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2943,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat4/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 8229,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat5/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2043,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat6/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2868,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2089,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat8/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2866,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat9/test-finished-1.png"
+      ]
+    }
+  ]
+}

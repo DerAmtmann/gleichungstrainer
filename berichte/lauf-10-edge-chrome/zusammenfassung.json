@@ -1,0 +1,2113 @@
+{
+  "umgebung": {
+    "lauf": "lauf-10-edge-chrome",
+    "datum": "2026-11-26T21:28:43.320Z",
+    "dauerS": 221,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.107.1",
+      "vergleich": [
+        "0.111.4",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "edge",
+      "art": "ECHTER Markenbrowser (lokal installiert, Windows)",
+      "gesamt": 84,
+      "pass": 84,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "chrome",
+      "art": "ECHTER Markenbrowser (lokal installiert, Windows)",
+      "gesamt": 84,
+      "pass": 84,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 3681,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 7110,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 3442,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 5380,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 6658,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 5231,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 5871,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 10337,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 3281,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 5660,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 2787,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 4869,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 3031,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 4103,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 2580,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 6044,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 2498,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 5523,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 2886,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 5001,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 3242,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 6000,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 3202,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 5485,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 2991,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 5210,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 3120,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 5792,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 2493,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 5178,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 2310,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 4122,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 2378,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 4774,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 2879,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 4364,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 2476,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 5328,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 2284,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 6483,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 3041,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 5696,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 2272,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 11799,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 2757,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 10823,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 2802,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 6388,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 2864,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 16543,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 2756,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 9152,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 2583,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 8222,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 2497,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 8518,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 2444,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 7452,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 3014,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 8665,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 3935,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 11308,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 2850,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 7449,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 2763,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 5276,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 3378,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 8977,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 4588,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 7904,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 4513,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 5938,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 5363,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 5799,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 4676,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 4847,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 4495,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 4480,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 7265,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 6405,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 3860,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 6192,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 3913,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 5591,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 3647,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 4524,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 3307,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 4663,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 2745,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 4564,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 3310,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 6061,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 3695,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 4319,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 3042,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 4914,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 3572,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 4173,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 3521,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 5325,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 3113,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 5173,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 2832,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 4491,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 3152,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 4441,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 3304,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 5374,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 3155,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 3883,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 3303,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 10546,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 4248,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 4848,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 6085,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 4116,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 2435,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 3750,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 7967,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 3940,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 1945,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 3763,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 1759,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 3406,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 1976,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 4354,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 1940,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 3721,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 2871,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 4318,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 3569,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 5781,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 3910,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 8906,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 2909,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 4623,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 3300,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 5000,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 3005,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 5451,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 5192,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 7615,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 4565,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 8716,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 5609,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 9934,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 2367,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 5832,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 3160,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 6051,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 3025,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 6072,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 2667,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 22:29:52 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 5947,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 22:32:10 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 3200,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 4336,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 2036,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 3381,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 1967,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 2489,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 5618,
+      "fehler": null,
+      "hinweise": [
+        "Hinweis Zielgröße < 44 px: phone-320x568: min. 37.5×48.0 px"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 5957,
+      "fehler": null,
+      "hinweise": [
+        "Hinweis Zielgröße < 44 px: phone-320x568: min. 37.5×48.0 px"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 3649,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 4318,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 3080,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":34,\"h\":63,\"vpH\":720}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 3400,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":34,\"h\":63,\"vpH\":720}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "edge",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "PASS",
+      "dauerMs": 2702,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--edge/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chrome",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "PASS",
+      "dauerMs": 4273,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--chrome/test-finished-1.png"
+      ]
+    }
+  ]
+}

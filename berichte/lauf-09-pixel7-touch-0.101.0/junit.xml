@@ -1,0 +1,632 @@
+<testsuites id="" name="" tests="12" failures="12" skipped="0" errors="0" time="22.159412">
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T20:00:02.014Z" hostname="sim-android-pixel7" tests="4" failures="4" skipped="0" time="21.713" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.168">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.481">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.701">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="8.363">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:89:3 › F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "b": "",
+    -   "c": "123",
+    +   "c": "",
+      }
+
+      92 |     await page.keyboard.type('123');
+      93 |     await page.waitForTimeout(REAKTION_MS);
+    > 94 |     expect({ b: await labor.roh('b'), c: await labor.roh('c') }).toEqual({ b: '', c: '123' });
+         |                                                                  ^
+      95 |   });
+      96 | });
+      97 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:94:66
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T20:00:02.014Z" hostname="sim-android-pixel7" tests="4" failures="4" skipped="0" time="14.1" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.822">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.288">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.19">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="1.8">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:89:3 › F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "b": "",
+    -   "c": "123",
+    +   "c": "",
+      }
+
+      92 |     await page.keyboard.type('123');
+      93 |     await page.waitForTimeout(REAKTION_MS);
+    > 94 |     expect({ b: await labor.roh('b'), c: await labor.roh('c') }).toEqual({ b: '', c: '123' });
+         |                                                                  ^
+      95 |   });
+      96 | });
+      97 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:94:66
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T20:00:02.014Z" hostname="sim-android-pixel7" tests="4" failures="4" skipped="0" time="13.703" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.078">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.832">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.01">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="1.783">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [sim-android-pixel7] › tests\eingabe\05-fokus.spec.js:89:3 › F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "b": "",
+    -   "c": "123",
+    +   "c": "",
+      }
+
+      92 |     await page.keyboard.type('123');
+      93 |     await page.waitForTimeout(REAKTION_MS);
+    > 94 |     expect({ b: await labor.roh('b'), c: await labor.roh('c') }).toEqual({ b: '', c: '123' });
+         |                                                                  ^
+      95 |   });
+      96 | });
+      97 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:94:66
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-09-pixel7-touch-0.101.0\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

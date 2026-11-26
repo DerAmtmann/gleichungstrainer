@@ -1,0 +1,222 @@
+{
+  "umgebung": {
+    "lauf": "lauf-09-pixel7-touch-0.101.0",
+    "datum": "2026-11-26T20:00:01.353Z",
+    "dauerS": 22,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.107.1",
+      "vergleich": [
+        "0.111.4",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "sim-android-pixel7",
+      "art": "SIMULIERT (Emulation, kein reales Gerät)",
+      "gesamt": 12,
+      "pass": 0,
+      "fail": 12,
+      "flaky": 0,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4168,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 3822,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4078,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4481,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4288,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 3832,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4701,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4190,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 4010,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7-repeat2/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "FAIL",
+      "dauerMs": 8363,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "FAIL",
+      "dauerMs": 1800,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "FAIL",
+      "dauerMs": 1783,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-repeat2/trace.zip"
+      ]
+    }
+  ]
+}

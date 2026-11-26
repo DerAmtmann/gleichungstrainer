@@ -1,0 +1,12 @@
+node_modules/
+# Testläufe: verständliche Berichte versionieren, Rohartefakte nicht
+berichte/*/artefakte/
+berichte/*/html/
+berichte/*/ergebnis.json
+berichte/*-konsole.txt
+test-results/
+playwright-report/
+# Geheimnisse niemals versionieren
+.env
+.env.*
+*.local.json

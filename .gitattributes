@@ -1,0 +1,6 @@
+# Originale und Uebergabedateien bytegetreu (keine Zeilenende-Umwandlung)
+01_Originale/** -text
+02_Entwicklung/** -text
+03_Dokumentation/** -text
+*.md -text
+DATEILISTE_SHA256.txt -text

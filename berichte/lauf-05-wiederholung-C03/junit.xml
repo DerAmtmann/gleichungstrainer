@@ -1,0 +1,312 @@
+<testsuites id="" name="" tests="20" failures="0" skipped="0" errors="2" time="49.500831">
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.973" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.973">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="46.003" errors="1">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="46.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [webkit] › tests\eingabe\04-cursor-loeschen.spec.js:21:3 › C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: keyboard.press: Protocol error (Input.dispatchKeyEvent): Page closed
+
+      22 |     await labor.aktiviere('c');
+      23 |     await page.keyboard.type('3x+5');
+    > 24 |     await page.keyboard.press('Backspace');
+         |                         ^
+      25 |     expect(await labor.latex('c')).toBe('3x+');
+      26 |     for (let i = 0; i < 5; i++) await page.keyboard.press('Backspace');
+      27 |     expect(await labor.latex('c')).toBe('');
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:24:25
+
+    Error Context: berichte\lauf-05-wiederholung-C03\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-05-wiederholung-C03\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-05-wiederholung-C03\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="7.638" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="7.638">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat2\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="45.959" errors="1">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="45.959">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [webkit] › tests\eingabe\04-cursor-loeschen.spec.js:21:3 › C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: keyboard.type: Protocol error (Input.dispatchKeyEvent): Page closed
+
+      21 |   test('C03 Rücktaste physisch einzeln und wiederholt bis leer', async ({ labor, page }) => {
+      22 |     await labor.aktiviere('c');
+    > 23 |     await page.keyboard.type('3x+5');
+         |                         ^
+      24 |     await page.keyboard.press('Backspace');
+      25 |     expect(await labor.latex('c')).toBe('3x+');
+      26 |     for (let i = 0; i < 5; i++) await page.keyboard.press('Backspace');
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:23:25
+
+    Error Context: berichte\lauf-05-wiederholung-C03\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-05-wiederholung-C03\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-05-wiederholung-C03\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.047" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.047">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat4\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.277" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.277">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat5\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.453" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.453">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat6\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.631" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.631">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="3.29" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.29">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat8\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.952" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.952">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-repeat9\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="2.722" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.722">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="3.472" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.472">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="3.464" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.464">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat2\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="3.214" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.214">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat3\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="2.943" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.943">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat4\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="8.229" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="8.229">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat5\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="2.043" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.043">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat6\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="2.868" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.868">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="2.089" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.089">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat8\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:12:45.795Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="2.866" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.866">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1-repeat9\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

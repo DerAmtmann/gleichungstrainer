@@ -1,0 +1,784 @@
+<testsuites id="" name="" tests="25" failures="12" skipped="0" errors="0" time="67.856272">
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit" tests="1" failures="0" skipped="0" time="5.047" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="5.047">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit" tests="1" failures="1" skipped="0" time="7.761" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="7.761">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\error-context.md]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [webkit] › tests\eingabe\02-einzeltasten.spec.js:31:3 › K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit" tests="1" failures="1" skipped="0" time="6.457" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="6.457">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [webkit] › tests\eingabe\04-cursor-loeschen.spec.js:21:3 › C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit" tests="2" failures="1" skipped="0" time="13.302" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="8.394">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [webkit] › tests\eingabe\05-fokus.spec.js:22:3 › F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="4.908">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="sim-ios-iphone14" tests="1" failures="0" skipped="0" time="5.077" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="5.077">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-sim-ios-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="sim-ios-iphone14" tests="1" failures="1" skipped="0" time="6.724" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="6.724">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\error-context.md]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [sim-ios-iphone14] › tests\eingabe\02-einzeltasten.spec.js:31:3 › K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="sim-ios-iphone14" tests="1" failures="1" skipped="0" time="5.359" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="5.359">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [sim-ios-iphone14] › tests\eingabe\04-cursor-loeschen.spec.js:21:3 › C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="sim-ios-iphone14" tests="2" failures="1" skipped="0" time="10.64" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="7.433">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [sim-ios-iphone14] › tests\eingabe\05-fokus.spec.js:22:3 › F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="3.207">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-sim-ios-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="chromium-ml0.107.1" tests="1" failures="0" skipped="0" time="3.155" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.155">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chromium-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="chromium-ml0.107.1" tests="1" failures="0" skipped="0" time="3.528" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.528">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chromium-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="chromium-ml0.107.1" tests="1" failures="0" skipped="0" time="3.742" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.742">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chromium-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="chromium-ml0.107.1" tests="2" failures="1" skipped="0" time="11.552" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="2.455">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chromium-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="9.097">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [chromium-ml0.107.1] › tests\eingabe\05-fokus.spec.js:32:3 › F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#active')
+    Expected: "B"
+    Received: "A"
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#active') with timeout 7000ms
+      - waiting for locator('#active')
+        17 × locator resolved to <strong id="active">A</strong>
+           - unexpected value "A"
+
+
+      34 |     await page.keyboard.type('-6');
+      35 |     await page.keyboard.press('Tab');
+    > 36 |     await expect(page.locator('#active')).toHaveText('B');
+         |                                           ^
+      37 |     await page.keyboard.type('3x=9');
+      38 |     expect(await labor.latex('a')).toBe('-6');
+      39 |     expect(await labor.latex('b')).toBe('3x=9');
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:36:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="firefox-ml0.107.1" tests="1" failures="0" skipped="0" time="7.304" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="7.304">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-firefox-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="firefox-ml0.107.1" tests="1" failures="0" skipped="0" time="11.593" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="11.593">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-firefox-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="firefox-ml0.107.1" tests="1" failures="0" skipped="0" time="9.929" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="9.929">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-firefox-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="firefox-ml0.107.1" tests="2" failures="1" skipped="0" time="25.794" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="12.411">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-firefox-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="13.383">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [firefox-ml0.107.1] › tests\eingabe\05-fokus.spec.js:32:3 › F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#active')
+    Expected: "B"
+    Received: "A"
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#active') with timeout 7000ms
+      - waiting for locator('#active')
+        16 × locator resolved to <strong id="active">A</strong>
+           - unexpected value "A"
+
+
+      34 |     await page.keyboard.type('-6');
+      35 |     await page.keyboard.press('Tab');
+    > 36 |     await expect(page.locator('#active')).toHaveText('B');
+         |                                           ^
+      37 |     await page.keyboard.type('3x=9');
+      38 |     expect(await labor.latex('a')).toBe('-6');
+      39 |     expect(await labor.latex('b')).toBe('3x=9');
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:36:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit-ml0.107.1" tests="1" failures="0" skipped="0" time="5.565" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="5.565">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit-ml0-107-1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit-ml0.107.1" tests="1" failures="1" skipped="0" time="8.199" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="8.199">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\error-context.md]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [webkit-ml0.107.1] › tests\eingabe\02-einzeltasten.spec.js:31:3 › K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit-ml0.107.1" tests="1" failures="1" skipped="0" time="3.98" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.98">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [webkit-ml0.107.1] › tests\eingabe\04-cursor-loeschen.spec.js:21:3 › C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-26T19:07:19.648Z" hostname="webkit-ml0.107.1" tests="2" failures="2" skipped="0" time="18.36" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="7.262">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\trace.zip]]
+]]>
+</system-out>
+<failure message="Keine JavaScript-Seitenfehler" type="expect.toEqual">
+<![CDATA[  [webkit-ml0.107.1] › tests\eingabe\05-fokus.spec.js:22:3 › F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort 
+
+    Error: Keine JavaScript-Seitenfehler
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "art": "pageerror",
+    +     "text": "Unhandled Promise Rejection: ReferenceError: Can't find variable: AudioContext",
+    +   },
+    + ]
+
+       at tests\hilfen.js:96
+
+      94 |     await use(new Labor(page, touch));
+      95 |     const seitenfehler = protokoll.filter((e) => e.art === 'pageerror');
+    > 96 |     expect(seitenfehler, 'Keine JavaScript-Seitenfehler').toEqual([]);
+         |                                                           ^
+      97 |   },
+      98 | });
+      99 |
+        at Object.labor (C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\hilfen.js:96:59)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\test-finished-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="11.098">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [webkit-ml0.107.1] › tests\eingabe\05-fokus.spec.js:32:3 › F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#active')
+    Expected: "B"
+    Received: "A"
+    Timeout:  7000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#active') with timeout 7000ms
+      - waiting for locator('#active')
+        17 × locator resolved to <strong id="active">A</strong>
+           - unexpected value "A"
+
+
+      34 |     await page.keyboard.type('-6');
+      35 |     await page.keyboard.press('Tab');
+    > 36 |     await expect(page.locator('#active')).toHaveText('B');
+         |                                           ^
+      37 |     await page.keyboard.type('3x=9');
+      38 |     expect(await labor.latex('a')).toBe('-6');
+      39 |     expect(await labor.latex('b')).toBe('3x=9');
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:36:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-03-gezielt-ML-0.1.2\artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,313 @@
+{
+  "umgebung": {
+    "lauf": "lauf-07-komma-vorpruefung",
+    "datum": "2026-11-26T19:41:58.918Z",
+    "dauerS": 35,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.107.1",
+      "vergleich": [
+        "0.111.4",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "chromium",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 7,
+      "pass": 7,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "firefox",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 7,
+      "pass": 6,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 1
+    },
+    {
+      "projekt": "webkit",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 7,
+      "pass": 6,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 1
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 2222,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 4090,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 4054,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 2255,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 6820,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 5325,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 6389,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 9342,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 6980,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 2175,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 6829,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 4708,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 3154,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 6756,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 5814,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}",
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 1616,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 5107,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 4829,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "PASS",
+      "dauerMs": 1263,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "SKIPPED",
+      "dauerMs": 1960,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "SKIPPED",
+      "dauerMs": 2722,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--webkit/test-finished-1.png"
+      ]
+    }
+  ]
+}

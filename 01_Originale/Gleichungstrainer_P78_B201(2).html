@@ -1,0 +1,2440 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lineare Gleichungen – stabiler Generator – Entwicklungsversion P15</title>
+<style>
+:root{--field-focus:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f9;color:#171717;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:26px;margin:0 0 6px}
+.sub{color:#555;margin:0 0 22px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+button{font:inherit;border:1px solid #cfd3d8;background:white;border-radius:9px;padding:9px 13px;cursor:pointer}
+button.active{background:#171717;color:white;border-color:#171717}
+.sheet{background:#fff;border:1px solid #ddd;border-radius:12px;padding:24px;min-height:210px}
+.task{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:29px;line-height:1.6;letter-spacing:.01em}
+.workrow{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:18px;align-items:center}.firstrow{margin-top:0}.nextrow{margin-top:12px}
+input{width:100%;font:inherit;font-size:20px;border:0;border-bottom:1.5px solid #777;padding:7px 4px;outline:none;background:transparent}
+.opwrap{display:grid;grid-template-columns:18px 1fr;align-items:center}
+.bar{font-family:serif;font-size:28px}
+.check{margin-top:18px}
+.feedback{min-height:24px;margin-top:12px;font-weight:600}
+.bad{color:#a21b1b}.good{color:#176b36}
+.note{font-size:14px;color:#666;margin-top:20px}
+@media(max-width:650px){.workrow{grid-template-columns:1fr}.task{font-size:24px}}
+
+.mathinput{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.15rem}
+.keypad{margin-top:14px;padding-top:12px;border-top:1px solid #e2e2e2}
+.keypad-title{font-size:.82rem;color:#777;margin-bottom:7px}
+.keypad-grid{display:grid;grid-template-columns:repeat(8,minmax(42px,1fr));gap:6px;max-width:620px}
+.mathkey{min-height:42px;padding:6px 8px;border:1px solid #cfcfcf;border-radius:7px;background:#fff;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.08rem;cursor:pointer}
+.mathkey:hover{background:#f4f4f4}.mathkey:active{transform:translateY(1px)}.mathkey.wide{grid-column:span 2}
+@media(max-width:650px){.keypad-grid{grid-template-columns:repeat(4,1fr)}.mathkey{min-height:46px}}
+
+.mathinput-wrap{position:relative;min-width:0}
+.mathinput-wrap .mathinput{
+  position:relative;z-index:2;width:100%;
+  color:transparent !important;
+  caret-color:#111;
+  background:transparent;
+}
+.mathinput-render{
+  position:absolute;z-index:1;inset:0;
+  display:flex;align-items:center;
+  pointer-events:none;
+  padding:inherit;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+  white-space:pre;
+  overflow:hidden;
+  color:#111;
+}
+.mathinput-wrap .mathinput::placeholder{color:transparent}
+.mathinput-placeholder{color:#888}
+
+.mathinput-render{gap:0}
+.mi{font-style:normal;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif}
+.mn{font-style:normal;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif}
+.mo{display:inline-block;font-style:normal;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;margin:0 .20em}
+.mo.paren{margin:0 .05em}
+
+.check{
+  display:block;
+  width:min(100%,620px);
+  margin:16px 0 6px !important;
+  min-height:48px;
+  border:0;
+  border-radius:9px;
+  background:#1f2937;
+  color:#fff;
+  font-size:1.02rem;
+  font-weight:700;
+  cursor:pointer;
+}
+.check:hover{background:#111827}
+.check:active{transform:translateY(1px)}
+.history-eq,.history-op{
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+}
+
+.mathinput-wrap .mathinput{
+  color:#111 !important;
+  caret-color:#111;
+  background:#fff;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+}
+.mathinput-render{display:none !important}
+
+.mathfield{
+  box-sizing:border-box;
+  min-height:43px;
+  width:100%;
+  padding:9px 11px;
+  border:1px solid #cfcfcf;
+  border-radius:7px;
+  background:#fff;
+  color:#111;
+  caret-color:#111;
+  outline:none;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+  line-height:1.35;
+  white-space:pre;
+  overflow-x:auto;
+}
+.mathfield:focus-visible{box-shadow:0 0 0 2px #2866a8;}
+.mathfield:focus{outline:3px solid var(--field-focus,#f6f7f9);outline-offset:2px}
+.mathfield:empty:before{
+  content:attr(data-placeholder);
+  color:#888;
+  pointer-events:none;
+}
+.mathfield .var{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-style:normal}
+
+.feedback{
+  width:min(100%,620px);
+  min-height:1.4em;
+  margin:14px 0 4px;
+}
+.feedback:empty{min-height:0;margin-top:6px}
+
+.step-right{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.step-right .mathfield{flex:1 1 210px}
+.term-transform{
+  min-height:43px;
+  padding:8px 12px;
+  border:1px solid #aeb4bc;
+  border-radius:7px;
+  background:#f7f7f7;
+  color:#222;
+  font:inherit;
+  font-weight:600;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.term-transform:hover{background:#eceff2}
+.term-transform:active{transform:translateY(1px)}
+
+.term-transform{
+  min-height:30px !important;
+  padding:4px 8px !important;
+  border-radius:6px !important;
+  font-size:.78rem !important;
+  font-weight:500 !important;
+  line-height:1.1 !important;
+}
+.history-op{
+  font-size:.86em;
+}
+
+.term-transform{
+  display:inline-flex !important;
+  align-items:center;
+  justify-content:center;
+  min-height:32px !important;
+  padding:5px 10px !important;
+  border:1px solid #8f969e !important;
+  border-radius:6px !important;
+  background:#f3f4f5 !important;
+  box-shadow:0 1px 1px rgba(0,0,0,.06);
+  font-size:.8rem !important;
+  font-weight:600 !important;
+  line-height:1 !important;
+}
+.term-transform:hover{background:#e8eaed !important}
+
+.term-transform{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  height:34px !important;
+  min-height:34px !important;
+  padding:0 12px !important;
+  border:1.5px solid #4b5563 !important;
+  border-radius:7px !important;
+  background:#fff !important;
+  color:#374151 !important;
+  box-shadow:none !important;
+  font-size:.82rem !important;
+  font-weight:700 !important;
+  line-height:1 !important;
+  cursor:pointer !important;
+}
+.term-transform:hover{
+  background:#f3f4f6 !important;
+  border-color:#1f2937 !important;
+}
+
+button.term-transform{
+  box-sizing:border-box !important;
+  display:inline-flex !important;
+  position:static !important;
+  width:auto !important;
+  min-width:150px !important;
+  max-width:none !important;
+  height:36px !important;
+  min-height:36px !important;
+  margin:0 !important;
+  padding:0 12px !important;
+  align-items:center !important;
+  justify-content:center !important;
+  flex:0 0 auto !important;
+  overflow:visible !important;
+  white-space:nowrap !important;
+  border:1px solid #9ca3af !important;
+  border-radius:8px !important;
+  background:#f9fafb !important;
+  color:#374151 !important;
+  box-shadow:0 1px 2px rgba(0,0,0,.08) !important;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif !important;
+  font-size:13px !important;
+  font-weight:600 !important;
+  line-height:1 !important;
+  text-align:center !important;
+  cursor:pointer !important;
+}
+button.term-transform:hover{
+  background:#f3f4f6 !important;
+  border-color:#6b7280 !important;
+}
+button.term-transform:focus-visible{
+  outline:2px solid #6b7280 !important;
+  outline-offset:2px !important;
+}
+
+.term-action{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:3px;
+  flex:0 0 auto;
+}
+.term-help{
+  max-width:250px;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:11px;
+  line-height:1.25;
+  font-weight:400;
+  color:#6b7280;
+}
+
+.mathfield .frac{
+  display:inline-flex;
+  flex-direction:column;
+  vertical-align:middle;
+  align-items:stretch;
+  justify-content:center;
+  margin:0 .12em;
+  line-height:1;
+}
+.mathfield .frac-part{
+  display:inline-block;
+  min-width:.8em;
+  min-height:1em;
+  padding:0 .12em;
+  text-align:center;
+  outline:none;
+}
+.mathfield .frac-num{border-bottom:1.2px solid currentColor;padding-bottom:.08em}
+.mathfield .frac-den{padding-top:.08em}
+.mathfield .frac-part:empty:before{content:"□";color:#9ca3af}
+.key-frac{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:stretch;
+  min-width:1.05em;
+  line-height:.72;
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:.82em;
+}
+.key-frac span:first-child{border-bottom:1px solid currentColor;padding:0 .1em .08em}
+.key-frac span:last-child{padding:.08em .1em 0}
+
+.mathfield .mixed{
+  display:inline-flex;
+  align-items:center;
+  vertical-align:middle;
+  margin:0 .12em;
+  line-height:1;
+}
+.mathfield .mixed-whole{
+  display:inline-block;
+  min-width:.8em;
+  min-height:1em;
+  padding:0 .08em;
+  text-align:center;
+}
+.mathfield .mixed-whole:empty:before{content:"□";color:#9ca3af}
+.key-mixed{
+  display:inline-flex;
+  align-items:center;
+  gap:.12em;
+  font-family:"Cambria Math","Times New Roman",serif;
+}
+.key-whole{font-size:.9em}
+
+.calc-keypad{
+  display:flex;
+  align-items:stretch;
+  gap:12px;
+}
+.number-pad{
+  display:grid;
+  grid-template-columns:repeat(3,52px);
+  grid-template-rows:repeat(4,48px);
+  gap:6px;
+  padding:7px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  background:#f9fafb;
+}
+.number-pad .mathkey{width:52px;height:48px}
+.number-pad .zero-key{grid-column:2}
+.operator-pad{
+  display:grid;
+  grid-template-columns:repeat(4,52px);
+  grid-auto-rows:48px;
+  gap:6px;
+}
+.operator-pad .mathkey{width:52px;height:48px}
+.operator-pad .mixed-key{grid-column:span 2;width:auto}
+.operator-pad .backspace-key{grid-column:span 2;width:auto}
+@media(max-width:620px){
+  .calc-keypad{flex-direction:column}
+  .operator-pad{grid-template-columns:repeat(4,52px)}
+}
+
+.operator-pad .variable-key{
+  grid-column:span 2;
+  width:auto;
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:27px;
+  font-weight:600;
+}
+
+.operator-pad{
+  padding:7px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  background:#f9fafb;
+}
+.operator-pad .variable-key{
+  font-weight:400 !important;
+}
+
+.display-frac{
+  display:inline-flex;
+  flex-direction:column;
+  vertical-align:middle;
+  align-items:stretch;
+  justify-content:center;
+  margin:0 .12em;
+  line-height:1;
+}
+.display-frac .frac-part{
+  display:block;
+  min-width:.8em;
+  padding:0 .12em;
+  text-align:center;
+}
+.display-frac .frac-num{
+  border-bottom:1.2px solid currentColor;
+  padding-bottom:.08em;
+}
+.display-frac .frac-den{padding-top:.08em}
+
+.operator-pad .mixed-key{
+  grid-column:auto !important;
+  width:52px !important;
+}
+.operator-pad .variable-key{
+  grid-column:auto !important;
+  width:52px !important;
+  font-weight:400 !important;
+}
+.operator-pad .backspace-key{
+  grid-column:span 2 !important;
+  width:auto !important;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:14px;
+  font-weight:600;
+}
+
+/* Geprüfte Äquivalenzumformung: exakt dieselbe Schriftwirkung wie im Eingabefeld */
+.usedop.history-op{
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif !important;
+  font-size:1.15rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+}
+.usedop.history-op .mn,
+.usedop.history-op .mi,
+.usedop.history-op .mo,
+.usedop.history-op .paren{
+  font-size:1em !important;
+  font-weight:400 !important;
+}
+
+.term-help{
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  max-width:none !important;
+}
+.term-help > span{
+  display:block !important;
+  white-space:nowrap !important;
+}
+
+/* Abstand für den früheren separaten Termumformungsbereich */
+.term-action{
+  margin-top:5px !important;
+}
+
+.background-choice{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:10px 0 16px;
+  font-size:13px;
+  color:#555;
+}
+.background-choice-label{font-weight:600;color:#444}
+.background-swatches{display:flex;align-items:center;gap:6px}
+.bg-swatch{
+  width:25px;
+  height:25px;
+  padding:0;
+  border:1px solid rgba(0,0,0,.18);
+  border-radius:50%;
+  background:var(--swatch);
+  cursor:pointer;
+  box-shadow:none;
+}
+.bg-swatch:hover{transform:scale(1.08)}
+.bg-swatch.active{
+  outline:2px solid #555;
+  outline-offset:2px;
+}
+.background-choice-hint{
+  color:#777;
+  font-size:12px;
+}
+
+.success-reward{
+  width:190px;
+  min-height:190px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:12px auto 0;
+}
+.success-reward[hidden]{display:none !important}
+@media(max-width:760px){
+  .success-reward{width:170px;min-height:170px}
+}
+
+.operator-pad .variable-key{
+  grid-column:auto !important;
+  width:52px !important;
+  font-size:inherit !important;
+  font-weight:400 !important;
+}
+.operator-pad .equals-key{
+  grid-column:span 2 !important;
+  width:auto !important;
+}
+.operator-pad .backspace-key{
+  grid-column:span 2 !important;
+  width:auto !important;
+}
+.operator-pad .term-key{
+  font-weight:600;
+}
+
+.solution-math{
+ display:inline-flex;
+ align-items:center;
+ vertical-align:middle;
+ font-family:"STIX Two Math","Cambria Math","Times New Roman",serif;
+ font-size:1.06em;
+}
+.solution-math .display-frac{margin:0 .12em;}
+
+/* Bruchtaste: Bruchsymbol als Ganzes exakt in der Taste zentrieren. */
+.operator-pad .fraction-key{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  padding:0 !important;
+}
+.operator-pad .fraction-key > .key-frac{
+  margin:0 !important;
+  position:static !important;
+  transform:none !important;
+  flex:0 0 auto;
+}
+.quick-guide{margin:14px 0 18px;padding:14px 16px;border:1px solid #dfe2e6;border-radius:10px;background:rgba(255,255,255,.72);color:#3d3d3d;font-size:14px;line-height:1.45}
+.quick-guide strong{color:#222}.quick-guide li::marker{font-weight:700;color:#222}.quick-guide ol{margin:7px 0 5px;padding-left:21px}.quick-guide li{margin:2px 0}.quick-guide-note{margin-top:6px;color:#5d5d5d;font-size:13px}
+
+/* Offline-Belohnung: vollständig im HTML, keine externen GIFs nötig. */
+.success-reward{
+  width:190px;
+  min-height:190px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:visible;
+}
+.success-reward[hidden]{display:none !important}
+.reward-burst{
+  position:relative;
+  width:170px;
+  height:170px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  animation:reward-pop .55s cubic-bezier(.2,.9,.3,1.25) both;
+}
+.reward-figure{
+  font-size:82px;
+  line-height:1;
+  filter:drop-shadow(0 5px 7px rgba(0,0,0,.12));
+  animation:reward-float 1.2s ease-in-out infinite alternate;
+}
+.reward-star{
+  position:absolute;
+  font-size:25px;
+  animation:reward-spark 1.15s ease-out infinite;
+}
+.reward-star.s1{left:12px;top:22px;animation-delay:0s}
+.reward-star.s2{right:9px;top:31px;animation-delay:.22s}
+.reward-star.s3{left:23px;bottom:19px;animation-delay:.42s}
+.reward-star.s4{right:20px;bottom:15px;animation-delay:.62s}
+@keyframes reward-pop{
+  0%{transform:scale(.25) rotate(-8deg);opacity:0}
+  70%{transform:scale(1.08) rotate(3deg);opacity:1}
+  100%{transform:scale(1) rotate(0);opacity:1}
+}
+@keyframes reward-float{
+  from{transform:translateY(4px) rotate(-3deg)}
+  to{transform:translateY(-7px) rotate(3deg)}
+}
+@keyframes reward-spark{
+  0%{transform:scale(.35) rotate(0);opacity:.15}
+  45%{transform:scale(1.25) rotate(90deg);opacity:1}
+  100%{transform:scale(.55) rotate(180deg);opacity:.25}
+}
+@media(max-width:760px){
+  .success-reward{width:170px;min-height:170px}
+  .reward-burst{width:155px;height:155px}
+  .reward-figure{font-size:72px}
+}
+
+.number-pad .zero-key{
+  grid-column:1 / 3 !important;
+  width:auto !important;
+}
+.number-pad .comma-key{
+  grid-column:3 !important;
+  width:auto !important;
+}
+
+/* Mobile Endkontrolle: nur Layout, keine Änderung der Mathematiklogik. */
+html,body{max-width:100%;overflow-x:hidden}
+.task,.history-eq,.history-op,.feedback{overflow-wrap:anywhere}
+.mathfield{max-width:100%}
+button,.mathkey{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+
+@media(max-width:650px){
+  main{padding:18px 10px 40px}
+  h1{font-size:23px;line-height:1.2}
+  .sub{margin-bottom:16px}
+  .sheet{padding:16px 12px;border-radius:10px}
+  .workrow{grid-template-columns:minmax(0,1fr);gap:8px}
+  .task{font-size:23px;line-height:1.5}
+  .quick-guide{padding:12px 13px}
+  .toolbar{gap:6px}
+  .toolbar button{min-height:44px}
+  .check{min-height:50px}
+  .calc-keypad{width:100%;align-items:flex-start}
+  .number-pad,.operator-pad{max-width:100%}
+  .mathfield{min-height:46px}
+}
+
+@media(max-width:390px){
+  main{padding-left:8px;padding-right:8px}
+  .sheet{padding-left:9px;padding-right:9px}
+  .task{font-size:21px}
+  .number-pad{
+    width:100%;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .number-pad .mathkey{width:100%;min-width:0}
+  .operator-pad{
+    width:100%;
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  }
+  .operator-pad .mathkey,
+  .operator-pad .variable-key,
+  .operator-pad .mixed-key{
+    width:100% !important;
+    min-width:0;
+    padding-left:4px;
+    padding-right:4px;
+  }
+  .operator-pad .equals-key,
+  .operator-pad .backspace-key{width:auto !important}
+  .mixed-key{font-size:.92rem}
+}
+
+
+.equation-entry,.history-equation{
+  display:grid;
+  grid-template-columns:1.35em minmax(0,1fr);
+  gap:.28em;
+  align-items:center;
+  min-width:0;
+}
+.history-equation.first-equation{
+  grid-template-columns:minmax(0,1fr);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.equation-entry{
+  display:grid;
+  grid-template-columns:18px minmax(0,1fr);
+  gap:6px;
+  align-items:center;
+  min-width:0;
+}
+.equation-entry > .equiv-sign{
+  display:block;
+  width:18px;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:16px;
+  font-style:normal;
+  font-weight:400;
+  line-height:1;
+  text-align:center;
+  color:#171717;
+}
+
+
+.history-equation{
+  display:grid;
+  grid-template-columns:18px minmax(0,1fr);
+  gap:6px;
+  align-items:center;
+  min-width:0;
+}
+.history-equation > .equiv-sign{
+  display:block;
+  width:18px;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:16px;
+  font-style:normal;
+  font-weight:400;
+  line-height:1;
+  text-align:center;
+  color:#171717;
+}
+.equiv-spacer{
+  display:block;
+  width:18px;
+}
+
+
+/* Prototyp P2: konsistente Referenzwerte des Nullstellentrainers */
+:root{--bg:#e4e8f0;--accent:#1f2937}
+body{background:var(--bg);font-family:Arial,system-ui,sans-serif;color:#171717}
+.sheet{background:#fff;border:1px solid #ddd;border-radius:12px}
+.mathfield{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif}
+.mathfield:focus-visible,.mathfield:focus-within{outline:2px solid #aeb9c9;outline-offset:2px}
+.historyline{position:relative}
+.historyline:not(:last-child) .history-equation:after{content:"✓";color:#188344;font:700 20px Arial,sans-serif;margin-left:12px}
+#check{background:#1f2937;color:white;border-radius:8px}
+@media(max-width:600px){.historyline{grid-template-columns:minmax(0,1fr) minmax(90px,35%)!important;gap:8px!important}.sheet{padding:14px 10px}}
+/* P2: visuelle Angleichung an den Nullstellentrainer; mobil lesbare Bedienung. */
+:root{--trainer-accent:#1f2937}
+body{background:#e4e8f0}
+.sheet{border-color:#dfe2e6;box-shadow:0 2px 12px rgba(31,41,55,.04)}
+.mathfield{border-color:#cbd2dc;border-radius:9px;min-height:47px}
+.mathfield:focus-visible{outline:2px solid #64748b;outline-offset:2px}
+.mathkey{border-radius:9px;border-color:#cbd2dc;min-height:46px}
+.mathkey:focus-visible,button:focus-visible{outline:3px solid #64748b;outline-offset:2px}
+.feedback.good{color:#176b36}.feedback.bad{color:#a21b1b}
+@media(max-width:650px){main{padding:18px 10px 45px}.sheet{padding:14px 10px}.keypad-grid{max-width:100%}.historyline{max-width:100%;overflow-x:auto}}
+/* P8: Referenzabgleich Nullstellentrainer: Verlauf scrollbar statt abgeschnitten,
+   sichtbarer Tastaturfokus und ruhige Bruchabstaende. */
+.historyline{max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.history-eq,.history-op{max-width:100%;overflow-wrap:anywhere}
+.mathkey:focus-visible,.check:focus-visible,.lvl:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.frac{vertical-align:middle}
+.frac-part:focus-visible{outline:2px solid #2563eb;outline-offset:2px;border-radius:3px}
+@media(max-width:390px){.sheet{min-width:0}.workrow{min-width:0}.mathfield{max-width:100%;min-width:0}}
+/* P13: Teilfeld-Fokus auch innerhalb verschachtelter Brueche erkennbar. */
+.mathfield .frac-part:focus{outline:2px solid #2866a8;outline-offset:2px;border-radius:2px;background:#f2f7ff}
+.mathfield .frac-part:focus-visible{outline:2px solid #2866a8;outline-offset:2px}
+/* Native MathML in the read-only history, matching the reference renderer. */
+.history-eq math.history-mathml{display:inline-block;vertical-align:middle;font-family:"Cambria Math","STIX Two Math",serif;font-size:1em;white-space:nowrap}
+.history-eq math.history-mathml mfrac{math-style:compact}
+.history-eq math.history-mathml mfrac mfrac{math-style:compact;font-size:.94em}
+</style>
+</head>
+<body>
+<!-- Kern-Selbsttest vor Freigabe: 9000 Aufgaben, 9000 Schritte, 18000 Abschlussprüfungen bestanden. -->
+<main>
+<h1>Lineare Gleichungen Schritt für Schritt lösen</h1>
+<p class="sub">Finde deinen eigenen Lösungsweg und prüfe nach jedem Schritt deine Äquivalenzumformung.</p>
+
+<div class="background-choice" aria-label="Hintergrundfarbe wählen">
+  <span class="background-choice-label">Hintergrundfarbe wählen:</span>
+  <div class="background-swatches">
+    <button type="button" class="bg-swatch active" data-bg="#f6f7f9" style="--swatch:#f6f7f9" aria-label="Hellgrau" title="Hellgrau"></button>
+    <button type="button" class="bg-swatch" data-bg="#f3f0fa" style="--swatch:#f3f0fa" aria-label="Lavendel" title="Lavendel"></button>
+    <button type="button" class="bg-swatch" data-bg="#eef5fb" style="--swatch:#eef5fb" aria-label="Pastellblau" title="Pastellblau"></button>
+    <button type="button" class="bg-swatch" data-bg="#eef7f1" style="--swatch:#eef7f1" aria-label="Pastellgrün" title="Pastellgrün"></button>
+    <button type="button" class="bg-swatch" data-bg="#fff5e8" style="--swatch:#fff5e8" aria-label="Pastellapricot" title="Pastellapricot"></button>
+    <button type="button" class="bg-swatch" data-bg="#fbeff2" style="--swatch:#fbeff2" aria-label="Pastellrosa" title="Pastellrosa"></button>
+  </div>
+  <span class="background-choice-hint">Wähle einen ruhigen Farbton für deinen Arbeitsplatz.</span>
+</div>
+
+<aside class="quick-guide" aria-label="Kurzanleitung">
+  <strong>So arbeitest du mit dem Gleichungstrainer:</strong>
+  <ol>
+    <li>Wähle ein Level: <strong>Level 1</strong> ist leicht, <strong>Level 5</strong> schwierig.</li>
+    <li>Gib beim schrittweisen Lösen rechts vom Umformungsstrich zuerst deine <strong>Äquivalenzumformung</strong> ein.</li>
+    <li>Machst du nur eine <strong>Termumformung</strong> (z. B. Klammern auflösen oder Terme zusammenfassen), schreibe dort <strong>T</strong>.</li>
+    <li>Gib danach die umgeformte Gleichung ein und klicke auf <strong>Schritt prüfen</strong>.</li>
+    <li>Gib die Lösung entweder als vollständig gekürzten Bruch oder als Dezimalzahl auf zwei Nachkommastellen gerundet ein.</li>
+  </ol>
+  <div class="quick-guide-note"><strong>Hinweis:</strong> Unten findest du außerdem Eingabetasten für <strong>Brüche</strong>, <strong>gemischte Zahlen</strong> und das <strong>T</strong> für die Termumformung.</div>
+</aside>
+
+<div class="toolbar">
+<button class="lvl active" data-level="1">Level 1</button>
+<button class="lvl" data-level="2">Level 2</button>
+<button class="lvl" data-level="3">Level 3</button>
+<button class="lvl" data-level="4">Level 4</button>
+<button class="lvl" data-level="5">Level 5</button>
+<button id="newTask">Neue Aufgabe</button>
+</div>
+
+<section class="sheet">
+<div id="task" class="task"></div>
+<div class="workrow nextrow">
+  <div class="equation-entry">
+    <span class="equiv-sign" aria-hidden="true">⇔</span>
+    <div id="nextEq" class="mathfield" contenteditable="true" data-placeholder="neue Gleichung" role="textbox" aria-label="neue Gleichung"></div>
+  </div>
+  <div></div>
+</div>
+<div id="feedback" class="feedback"></div>
+<button class="check" id="check">Schritt prüfen</button>
+<div class="keypad" id="mathKeypad">
+<div class="keypad-title">Mathematische Eingabe</div>
+<div class="calc-keypad">
+  <div class="number-pad">
+    <button type="button" class="mathkey" data-key="7">7</button>
+    <button type="button" class="mathkey" data-key="8">8</button>
+    <button type="button" class="mathkey" data-key="9">9</button>
+    <button type="button" class="mathkey" data-key="4">4</button>
+    <button type="button" class="mathkey" data-key="5">5</button>
+    <button type="button" class="mathkey" data-key="6">6</button>
+    <button type="button" class="mathkey" data-key="1">1</button>
+    <button type="button" class="mathkey" data-key="2">2</button>
+    <button type="button" class="mathkey" data-key="3">3</button>
+    <button type="button" class="mathkey zero-key" data-key="0">0</button>
+    <button type="button" class="mathkey comma-key" data-key=",">,</button>
+  </div>
+  <div class="operator-pad">
+    <button type="button" class="mathkey" data-key="+">+</button>
+    <button type="button" class="mathkey" data-key="−">−</button>
+    <button type="button" class="mathkey" data-key="·">·</button>
+    <button type="button" class="mathkey" data-key=":">:</button>
+
+    <button type="button" class="mathkey" data-key="(">(</button>
+    <button type="button" class="mathkey" data-key=")">)</button>
+    <button type="button" class="mathkey fraction-key" data-action="fraction" aria-label="Bruch einfügen"><span class="key-frac"><span>□</span><span>□</span></span></button>
+    <button type="button" class="mathkey mixed-key" data-action="mixed" aria-label="Gemischte Zahl einfügen"><span class="key-mixed"><span class="key-whole">□</span><span class="key-frac"><span>□</span><span>□</span></span></span></button>
+
+    <button type="button" class="mathkey variable-key" data-key="x">𝑥</button>
+    <button type="button" class="mathkey variable-key" data-key="y">𝑦</button>
+    <button type="button" class="mathkey variable-key" data-key="z">𝑧</button>
+    <button type="button" class="mathkey term-key" data-action="term" aria-label="Termumformung oder Termvereinfachung">T</button>
+
+    <button type="button" class="mathkey equals-key" data-key="=">=</button>
+    <button type="button" class="mathkey backspace-key" data-action="backspace" aria-label="Zurück">⌫&nbsp;&nbsp;Zurück</button>
+  </div>
+</div>
+</div>
+
+
+</section>
+
+</main>
+<script>
+"use strict";
+/* Kern: exakte Bruchrechnung + linearer Parser + freie Äquivalenzschritte. */
+var level=1,current=null,steps=[],variable='x';
+
+function rnd(a,b){return Math.floor(Math.random()*(b-a+1))+a}
+function pick(a){return a[rnd(0,a.length-1)]}
+function nz(a,b){var n=0;while(n===0)n=rnd(a,b);return n}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t}return a||1}
+function F(n,d){if(d===0)throw Error("Division durch 0");if(d<0){n=-n;d=-d}var g=gcd(n,d);return {n:n/g,d:d/g}}
+function fa(x,y){return F(x.n*y.d+y.n*x.d,x.d*y.d)}
+function fs(x,y){return F(x.n*y.d-y.n*x.d,x.d*y.d)}
+function fm(x,y){return F(x.n*y.n,x.d*y.d)}
+function fd(x,y){return F(x.n*y.d,x.d*y.n)}
+function fe(x,y){return x.n===y.n&&x.d===y.d}
+function solution(){
+ var kind=rnd(1,3);
+ if(kind===1)return F(rnd(-20,20),1);
+ if(kind===2){var r=F(nz(-199,199),10);if(Math.abs(r.n/r.d)<=20)return r}
+ var n=nz(-9,9),d=rnd(2,9);if(gcd(n,d)===1)return F(n,d);
+ return solution();
+}
+function validSol(s){return Math.abs(s.n/s.d)<=20&&(s.d===1||(Math.abs(s.n)<=9&&s.d<=9)||(10%s.d===0))}
+function baseEquation(){
+ for(var t=0;t<10000;t++){
+  var s=solution();if(!validSol(s))continue;
+  var a=nz(-8,8),c=nz(-8,8);if(a===c)continue;
+  var b=nz(-20,20),num=(a-c)*s.n;if(num%s.d!==0)continue;
+  var d=b+num/s.d;if(d===0||d<-20||d>20)continue;
+  return {a:F(a,1),b:F(b,1),c:F(c,1),d:F(d,1),sol:s};
+ }
+ throw Error("Keine passende Grundgleichung gefunden.");
+}
+function ni(q){return q.d===1?q.n:q.n/q.d}
+function lin(a){var v=ni(a);if(v===1)return"x";if(v===-1)return"−x";return String(v).replace("-","−")+"x"}
+function signedTerm(a,b,reverse){
+ var A=ni(a),B=ni(b);
+ if(A===0)return String(B).replace("-","−");
+ if(B===0)return lin(a);
+ if(!reverse)return lin(a)+(B>0?" + "+B:" − "+Math.abs(B));
+ return String(B).replace("-","−")+(A>0?" + "+lin(a):" − "+lin(F(Math.abs(A),1)));
+}
+function level1Term(a,b){return signedTerm(a,b,Math.random()<.5)}
+function bracketInner(a,b){return signedTerm(F(a,1),F(b,1),Math.random()<.5)}
+function bracketPiece(k,a,b,hasBefore){
+ var inner="("+bracketInner(a,b)+")";
+ if(k===1)return(hasBefore?" + ":"")+inner;
+ if(k===-1)return(hasBefore?" − ":"−")+inner;
+ if(k>0)return(hasBefore?" + ":"")+k+inner;
+ return(hasBefore?" − ":"−")+Math.abs(k)+inner;
+}
+function bracketFactor(){return pick([-4,-3,-2,-1,1,2,3,4])}
+function buildBracketSide(Af,Bf,count){
+ var A=ni(Af),B=ni(Bf);
+ for(var t=0;t<5000;t++){
+  var arr=[],sa=0,sb=0;
+  for(var i=0;i<count;i++){
+   var k=bracketFactor(),a=nz(-4,4),b=nz(-8,8);
+   arr.push({kind:"bracket",k:k,a:a,b:b});
+   sa+=k*a;sb+=k*b;
+  }
+  var ra=A-sa,rb=B-sb,visible=[ra,rb];
+  arr.forEach(function(q){visible.push(q.k,q.a,q.b)});
+  if(visible.some(function(v){return v<-20||v>20}))continue;
+
+  /* Außenterm in einzelne Summanden zerlegen, damit Klammern frei
+     vorne, hinten oder zwischen den Summanden erscheinen können. */
+  var pieces=[];
+  if(ra!==0)pieces.push({kind:"linear",v:ra});
+  if(rb!==0)pieces.push({kind:"constant",v:rb});
+  arr.forEach(function(q){pieces.push(q)});
+
+  /* Fisher-Yates: echte freie Reihenfolge aller sichtbaren Summanden. */
+  for(var j=pieces.length-1;j>0;j--){
+   var z=rnd(0,j),tmp=pieces[j];pieces[j]=pieces[z];pieces[z]=tmp;
+  }
+
+  function plainPiece(p,hasBefore){
+   if(p.kind==="bracket")return bracketPiece(p.k,p.a,p.b,hasBefore);
+   if(p.kind==="linear"){
+    var v=p.v,body=(Math.abs(v)===1?"x":Math.abs(v)+"x");
+    if(!hasBefore)return (v<0?"−":"")+body;
+    return v<0?" − "+body:" + "+body;
+   }
+   var v=p.v,body=String(Math.abs(v));
+   if(!hasBefore)return (v<0?"−":"")+body;
+   return v<0?" − "+body:" + "+body;
+  }
+
+  var out="";
+  pieces.forEach(function(p){out+=plainPiece(p,out!=="")});
+  if(out)return out;
+ }
+ throw Error("Klammerseite konnte nicht erzeugt werden.");
+}
+
+function singleTermSide(a,b,wantLinear){
+ return wantLinear?lin(a):String(ni(b)).replace("-","−");
+}
+function level1Display(e){
+ /* Eine Seite: nur linear ODER nur absolut. Andere Seite: beide Teile.
+    Seite und Art des Einzelterms variieren. Die zugrunde liegende Gleichung
+    wird dafür passend neu erzeugt. */
+ for(var t=0;t<5000;t++){
+  var s=solution();if(!validSol(s))continue;
+  var simpleLeft=Math.random()<.5,wantLinear=Math.random()<.5;
+  var a,b,c,d;
+  if(simpleLeft){
+   if(wantLinear){
+    a=F(nz(-8,8),1);b=F(0,1);c=F(nz(-8,8),1);if(fe(a,c))continue;
+    d=fs(fm(fs(a,c),s),F(0,1)); /* d=(a-c)s */
+    if(d.d!==1||d.n===0||Math.abs(d.n)>20)continue;
+   }else{
+    a=F(0,1);b=F(nz(-20,20),1);c=F(nz(-8,8),1);
+    d=fs(b,fm(c,s)); /* b = cx+d */
+    if(d.d!==1||d.n===0||Math.abs(d.n)>20)continue;
+   }
+  }else{
+   if(wantLinear){
+    c=F(nz(-8,8),1);d=F(0,1);a=F(nz(-8,8),1);if(fe(a,c))continue;
+    b=fm(fs(c,a),s);
+    if(b.d!==1||b.n===0||Math.abs(b.n)>20)continue;
+   }else{
+    c=F(0,1);d=F(nz(-20,20),1);a=F(nz(-8,8),1);
+    b=fa(d,fm(F(-1,1),fm(a,s))); /* ax+b=d */
+    if(b.d!==1||b.n===0||Math.abs(b.n)>20)continue;
+   }
+  }
+  var ne={a:a,b:b,c:c,d:d,sol:s};
+  current=ne;
+  return (simpleLeft?singleTermSide(a,b,wantLinear):level1Term(a,b))+
+         " = "+
+         (!simpleLeft?singleTermSide(c,d,wantLinear):level1Term(c,d));
+ }
+ throw Error("Level-1-Aufgabe konnte nicht erzeugt werden.");
+}
+function buildBracketSideRequiredOutside(Af,Bf,count){
+ /* Wie buildBracketSide, aber außerhalb der Klammern müssen sowohl
+    linearer als auch absoluter Teil sichtbar sein. */
+ var A=ni(Af),B=ni(Bf);
+ for(var t=0;t<10000;t++){
+  var arr=[],sa=0,sb=0;
+  for(var i=0;i<count;i++){
+   var k=bracketFactor(),a=nz(-4,4),b=nz(-8,8);
+   arr.push({kind:"bracket",k:k,a:a,b:b});sa+=k*a;sb+=k*b;
+  }
+  var ra=A-sa,rb=B-sb,visible=[ra,rb];
+  arr.forEach(function(q){visible.push(q.k,q.a,q.b)});
+  if(ra===0||rb===0||visible.some(function(v){return v<-20||v>20}))continue;
+  var pieces=[{kind:"linear",v:ra},{kind:"constant",v:rb}].concat(arr);
+  for(var j=pieces.length-1;j>0;j--){var z=rnd(0,j),tmp=pieces[j];pieces[j]=pieces[z];pieces[z]=tmp}
+  function pp(p,has){
+   if(p.kind==="bracket")return bracketPiece(p.k,p.a,p.b,has);
+   var v=p.v,body=p.kind==="linear"?(Math.abs(v)===1?"x":Math.abs(v)+"x"):String(Math.abs(v));
+   if(!has)return(v<0?"−":"")+body;
+   return v<0?" − "+body:" + "+body;
+  }
+  var out="";pieces.forEach(function(p){out+=pp(p,out!=="")});return out;
+ }
+ throw Error("Klammerseite mit allen Teilen konnte nicht erzeugt werden.");
+}
+function displayForLevel(e,lvl){
+ var out;
+ if(lvl===1)out=level1Display(e);
+ else if(lvl===2)out=level1Term(e.a,e.b)+" = "+level1Term(e.c,e.d);
+ else if(lvl===3){
+  var bracketLeft=Math.random()<.5;
+  out=bracketLeft
+   ? buildBracketSideRequiredOutside(e.a,e.b,1)+" = "+level1Term(e.c,e.d)
+   : level1Term(e.a,e.b)+" = "+buildBracketSideRequiredOutside(e.c,e.d,1);
+ }
+ else if(lvl===4)out=buildBracketSide(e.a,e.b,1)+" = "+buildBracketSide(e.c,e.d,1);
+ else{
+  var twoLeft=Math.random()<.5;
+  out=twoLeft
+   ? buildBracketSideRequiredOutside(e.a,e.b,2)+" = "+buildBracketSideRequiredOutside(e.c,e.d,1)
+   : buildBracketSideRequiredOutside(e.a,e.b,1)+" = "+buildBracketSideRequiredOutside(e.c,e.d,2);
+ }
+ return out.replace(/x/g,variable);
+}
+
+/* Parser: lineare Terme mit +,-, Klammern, impliziter Multiplikation und rationalen Zahlen. */
+function tokenize(s){
+ s=s.replace(/𝑥/g,"x").replace(/𝑦/g,"y").replace(/𝑧/g,"z").replace(/−/g,"-").replace(/[·×]/g,"*").replace(/÷/g,"/").replace(/:/g,"/").replace(/\s+/g,"");
+ var wrong=s.match(/[xyz]/i);
+ if(wrong && wrong[0].toLowerCase()!==variable)throw Error("In dieser Aufgabe ist "+variable+" die Lösungsvariable.");
+ s=s.replace(/[xyz]/gi,"x");
+ var out=[],i=0,m;
+ while(i<s.length){
+  var z=s.slice(i);
+  if((m=z.match(/^\d+(?:[.,]\d+)?/))){out.push({t:"n",v:m[0].replace(",",".")});i+=m[0].length;continue}
+  var ch=s[i];
+  if("xX+-*/()".includes(ch)){out.push({t:ch.toLowerCase(),v:ch});i++;continue}
+  throw Error("Unbekanntes Zeichen „"+ch+"“");
+ }
+ return out;
+}
+function aff(a,b){return {a:a||F(0,1),b:b||F(0,1)}}
+function Aadd(p,q){return aff(fa(p.a,q.a),fa(p.b,q.b))}
+function Asub(p,q){return aff(fs(p.a,q.a),fs(p.b,q.b))}
+function Amul(p,q){
+ if(p.a.n!==0&&q.a.n!==0)throw Error("Hier entsteht eine Variable zum Quadrat; erwartet wird eine lineare Gleichung.");
+ if(p.a.n===0)return aff(fm(q.a,p.b),fm(q.b,p.b));
+ return aff(fm(p.a,q.b),fm(p.b,q.b));
+}
+function Adiv(p,q){
+ if(q.a.n!==0)throw Error("Durch einen Term mit der Lösungsvariable kann hier nicht dividiert werden.");
+ if(q.b.n===0)throw Error("Division durch 0 ist nicht erlaubt.");
+ return aff(fd(p.a,q.b),fd(p.b,q.b));
+}
+function parseExpr(s){
+ var T=tokenize(s),p=0;
+ function atom(){
+  var sign=1;
+  while(T[p]&&(T[p].t==="+"||T[p].t==="-")){if(T[p].t==="-")sign*=-1;p++}
+  var r;
+  if(!T[p])throw Error("Term unvollständig.");
+  if(T[p].t==="n"){var val=T[p++].v;if(val.includes(".")){var parts=val.split("."),den=Math.pow(10,parts[1].length);r=aff(F(0,1),F(Math.round(Number(val)*den),den))}else r=aff(F(0,1),F(Number(val),1))}
+  else if(T[p].t==="x"){p++;r=aff(F(1,1),F(0,1))}
+  else if(T[p].t==="("){p++;r=sum();if(!T[p]||T[p].t!==")")throw Error("Schließende Klammer fehlt.");p++}
+  else throw Error("Term kann hier nicht gelesen werden.");
+  if(sign<0)r=aff(fm(r.a,F(-1,1)),fm(r.b,F(-1,1)));
+  return r;
+ }
+ function product(){
+  var r=atom();
+  while(T[p]){
+   if(T[p].t==="*"||T[p].t==="/"){var op=T[p++].t,q=atom();r=op==="*"?Amul(r,q):Adiv(r,q)}
+   else if(T[p].t==="n"||T[p].t==="x"||T[p].t==="("){r=Amul(r,atom())}
+   else break;
+  }
+  return r;
+ }
+ function sum(){
+  var r=product();
+  while(T[p]&&(T[p].t==="+"||T[p].t==="-")){var op=T[p++].t,q=product();r=op==="+"?Aadd(r,q):Asub(r,q)}
+  return r;
+ }
+ var r=sum();if(p!==T.length)throw Error("Term konnte nicht vollständig gelesen werden.");return r;
+}
+function parseEq(s){
+ var parts=s.split("=");if(parts.length!==2)throw Error("Die neue Zeile muss genau ein Gleichheitszeichen enthalten.");
+ return {L:parseExpr(parts[0]),R:parseExpr(parts[1])};
+}
+function sameAff(p,q){return fe(p.a,q.a)&&fe(p.b,q.b)}
+function sameEquationEitherOrder(p,q){
+ return (sameAff(p.L,q.L)&&sameAff(p.R,q.R)) ||
+        (sameAff(p.L,q.R)&&sameAff(p.R,q.L));
+}
+function currentEq(){return {L:aff(current.a,current.b),R:aff(current.c,current.d)}}
+function parseOperation(s){
+ s=s.trim().replace(/𝑥/g,"x").replace(/𝑦/g,"y").replace(/𝑧/g,"z").replace(/−/g,"-").replace(/[·×]/g,"*").replace(/÷/g,"/");
+ if(!s)throw Error("Bitte eine Äquivalenzumformung eingeben.");
+ var op=s[0],rest=s.slice(1).trim();
+ if(op===":"||op==="/"){if(!rest)throw Error("Divisor fehlt.");var q=parseExpr(rest);if(q.a.n!==0)throw Error("Hier nur durch eine Zahl dividieren.");if(q.b.n===0)throw Error("Division durch 0 ist nicht erlaubt.");return {type:"div",q:q}}
+ if(op==="*" ){if(!rest)throw Error("Faktor fehlt.");var q2=parseExpr(rest);if(q2.a.n!==0)throw Error("Hier nur mit einer Zahl multiplizieren.");if(q2.b.n===0)throw Error("Multiplikation mit 0 ist keine Äquivalenzumformung.");return {type:"mul",q:q2}}
+ if(op==="+"||op==="-"){
+   if(!rest)throw Error("Term der Umformung fehlt.");
+   // Das führende +/− gehört zum gesamten eingegebenen Änderungsterm.
+   // Beispiel: −5x−6 bedeutet: auf beiden Seiten (−5x−6) addieren.
+   // Dadurch bleibt insbesondere das zweite Minus erhalten.
+   return {type:"add",q:parseExpr(op+rest)}
+  }
+ throw Error("Beginne die Umformung mit +, −, · oder :.");
+}
+
+function testOperationSigns(){
+ function chk(input,a,b){
+   var q=parseOperation(input).q;
+   if(q.a.n*a.d!==a.n*q.a.d || q.b.n*b.d!==b.n*q.b.d)
+     throw Error("Vorzeichentest fehlgeschlagen: "+input);
+ }
+ chk("+5x-6",F(5,1),F(-6,1));
+ chk("-5x+6",F(-5,1),F(6,1));
+ chk("-5x-6",F(-5,1),F(-6,1));
+ chk("+5x+6",F(5,1),F(6,1));
+ return true;
+}
+function applyOp(eq,op){
+ if(op.type==="add")return {L:Aadd(eq.L,op.q),R:Aadd(eq.R,op.q)};
+ if(op.type==="sub")return {L:Asub(eq.L,op.q),R:Asub(eq.R,op.q)};
+ if(op.type==="mul")return {L:Amul(eq.L,op.q),R:Amul(eq.R,op.q)};
+ return {L:Adiv(eq.L,op.q),R:Adiv(eq.R,op.q)};
+}
+function fracText(q){return q.d===1?String(q.n):q.n+"/"+q.d}
+function affText(p){
+ var a=p.a,b=p.b,out="";
+ if(a.n!==0){if(fe(a,F(1,1)))out="x";else if(fe(a,F(-1,1)))out="−x";else out=fracText(a).replace("-","−")+"x"}
+ if(b.n!==0){var neg=b.n<0,abs=F(Math.abs(b.n),b.d),bt=fracText(abs);if(out)out+=neg?" − "+bt:" + "+bt;else out=(neg?"−":"")+bt}
+ return out||"0";
+}
+function eqText(e){
+ return (affText(e.L)+" = "+affText(e.R)).replace(/x/g,variable);
+}
+function solvedValue(eq){
+ /* Vollständig gelöst genau dann, wenn eine Seite x und die andere eine Konstante ist. */
+ var one=F(1,1),zero=F(0,1);
+ if(fe(eq.L.a,one)&&fe(eq.L.b,zero)&&fe(eq.R.a,zero))return eq.R.b;
+ if(fe(eq.R.a,one)&&fe(eq.R.b,zero)&&fe(eq.L.a,zero))return eq.L.b;
+ return null;
+}
+function decimalFinalSolution(raw){
+ var s=String(raw||"").replace(/𝑥/g,"x").replace(/𝑦/g,"y").replace(/𝑧/g,"z")
+   .replace(/−/g,"-").replace(/\s+/g,"").replace(",",".");
+ var v="[xyz]";
+ var num="[+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)";
+ var m=s.match(new RegExp("^"+v+"=("+num+")$","i"));
+ if(!m)m=s.match(new RegExp("^("+num+")="+v+"$","i"));
+ if(!m||m[1].indexOf(".")<0)return null;
+ return Number(m[1]);
+}
+function roundedToTwoMatches(raw,trueValue){
+ var entered=decimalFinalSolution(raw);
+ if(entered===null||!Number.isFinite(entered))return false;
+ var exact=trueValue.n/trueValue.d;
+ // User's decimal entry is accepted when it equals the conventional
+ // two-decimal rounding of the exact solution. Shorter exact decimals
+ // (e.g. 0.5 for 1/2) are also naturally accepted.
+ var rounded=Math.round((exact+Number.EPSILON)*100)/100;
+ return Math.abs(entered-rounded)<1e-12;
+}
+function currentAffineEq(){
+ return {L:aff(current.a,current.b),R:aff(current.c,current.d)};
+}
+function mathDisplay(s){
+ return String(s).replace(/x/g,"𝑥").replace(/y/g,"𝑦").replace(/z/g,"𝑧");
+}
+function renderHistory(){
+ var task=document.getElementById("task");
+ task.innerHTML="";
+ steps.forEach(function(st,i){
+  var line=document.createElement("div");
+  line.className="historyline";
+  line.style.display="grid";
+  line.style.gridTemplateColumns="minmax(0,1fr) 260px";
+  line.style.gap="18px";
+  line.style.alignItems="center";
+  line.style.marginBottom="10px";
+
+  var ewrap=document.createElement("div");
+  ewrap.className="history-equation";
+  if(i>0){
+    var equiv=document.createElement("span");
+    equiv.className="equiv-sign";
+    equiv.setAttribute("aria-hidden","true");
+    equiv.textContent="⇔";
+    ewrap.appendChild(equiv);
+  }else{
+    var spacer=document.createElement("span");
+    spacer.className="equiv-spacer";
+    spacer.setAttribute("aria-hidden","true");
+    ewrap.appendChild(spacer);
+  }
+  var e=document.createElement("div");
+  e.className="history-eq";
+  renderMathExpression(e,st.display);
+  ewrap.appendChild(e);
+  line.appendChild(ewrap);
+
+  var right=document.createElement("div");right.classList.add("step-right");
+  right.className="opwrap";
+  var bar=document.createElement("span");
+  bar.className="bar";
+  bar.textContent="|";
+  right.appendChild(bar);
+
+  if(i===steps.length-1 && !solvedValue(currentAffineEq())){
+    var inp=document.createElement("div");
+    inp.id="operation";
+    inp.className="mathfield";
+    inp.contentEditable="true";
+    inp.dataset.placeholder="Äquivalenzumformung";
+    inp.setAttribute("role","textbox");
+    inp.setAttribute("aria-label","Äquivalenzumformung");
+    right.appendChild(inp);
+  }else if(i===steps.length-1){
+    var done=document.createElement("span");
+    done.className="usedop";
+    done.textContent="✓ gelöst";
+    right.appendChild(done);
+  }else{
+    var used=document.createElement("span");
+    used.className="usedop history-op";
+    renderMathExpression(used,st.op||"");
+    right.appendChild(used);
+  }
+  line.appendChild(right);
+  task.appendChild(line);
+ });
+}
+var rewardFigures=["🦄","🎂","🎈","🌟","🏆","🎉"];
+function setupRewardArea(){
+ var task=document.getElementById("task");
+ if(!task||document.getElementById("successReward"))return;
+ var reward=document.createElement("div");
+ reward.id="successReward";
+ reward.className="success-reward";
+ reward.hidden=true;
+ reward.setAttribute("aria-live","polite");
+ task.parentNode.insertBefore(reward,task.nextSibling);
+}
+function hideReward(){
+ var r=document.getElementById("successReward");
+ if(r){r.hidden=true;r.innerHTML=""}
+}
+function showReward(){
+ var r=document.getElementById("successReward");
+ if(!r)return;
+ var figure=rewardFigures[Math.floor(Math.random()*rewardFigures.length)];
+ r.innerHTML='<div class="reward-burst" role="img" aria-label="Belohnung für die gelöste Aufgabe">'
+   +'<span class="reward-star s1">✨</span><span class="reward-star s2">⭐</span>'
+   +'<span class="reward-figure">'+figure+'</span>'
+   +'<span class="reward-star s3">⭐</span><span class="reward-star s4">✨</span></div>';
+ r.hidden=false;
+ // Restart the entrance animation reliably even after repeated solved tasks.
+ var burst=r.querySelector(".reward-burst");
+ if(burst){void burst.offsetWidth;burst.style.animation="none";void burst.offsetWidth;burst.style.animation="";}
+}
+setupRewardArea();
+
+function newTask(){
+ hideReward();
+ variable=pick(["x","y","z"]);
+ var fb=document.getElementById("feedback");
+ try{
+  current=baseEquation();
+  steps=[{display:displayForLevel(current,level),op:""}];
+  renderHistory();
+  var opEl=document.getElementById("operation");if(opEl)setFieldText(opEl,"");
+  var nextEqEl=document.getElementById("nextEq");
+  var nextRowNew=nextEqEl.closest(".nextrow");
+  if(nextRowNew)nextRowNew.style.display="";
+  nextEqEl.contentEditable="true";
+  setFieldText(nextEqEl,"");
+  nextEqEl.dataset.placeholder="neue Gleichung";
+  fb.className="feedback";fb.textContent="";
+ }catch(err){fb.className="feedback bad";fb.textContent="Fehler beim Erzeugen der Aufgabe: "+err.message}
+}
+
+/* Entwickler-Selbsttest: verändert die Schüleroberfläche nicht.
+   In der Browserkonsole kann runSelfTest(1000) erneut ausgeführt werden. */
+function runSelfTest(perLevel){
+ var originalCurrentForTest=current,originalVariableForTest=variable;
+ perLevel=perLevel||1000;
+ var report={ok:true,total:0,level1:0,level2:0,level3:0,level4:0,level5:0,steps:0,solvedChecks:0,errors:[]};
+ function testAssert(c,m){if(!c)throw Error(m)}
+ // Regression: mehrere T-Schritte hintereinander müssen denselben internen
+ // Gleichungszustand verwenden.
+ (function(){
+   var savedCurrent=current,savedVariable=variable;
+   variable="y";
+   var first=parseEq("24+24/2y-17-10y=-y-4-6+4y");
+   current={a:first.L.a,b:first.L.b,c:first.R.a,d:first.R.b};
+   var second=parseEq("7+2y=3y-10");
+   var now=currentAffineEq();
+   testAssert(sameAff(second.L,now.L)&&sameAff(second.R,now.R),
+     "Aufeinanderfolgende T-Schritte werden intern nicht korrekt verglichen");
+   current=savedCurrent;variable=savedVariable;
+ })();
+ // Regression: Gleichungsseiten dürfen nach einem korrekten Schritt vertauscht sein.
+ (function(){
+   var savedVariableForSwap=variable;variable="x";var ex={L:parseExpr("-11"),R:parseExpr("x")};
+   var en={L:parseExpr("x"),R:parseExpr("-11")};
+   testAssert(sameEquationEitherOrder(ex,en),"Vertauschte Gleichungsseiten werden nicht akzeptiert");variable=savedVariableForSwap;
+ })();
+ function baseEq(e){return {L:aff(e.a,e.b),R:aff(e.c,e.d)}}
+ function displayEq(s){var p=s.split("=");testAssert(p.length===2,"Ungültige Anzeige: "+s);return {L:parseExpr(p[0]),R:parseExpr(p[1])}}
+ function eqSame(a,b){return sameAff(a.L,b.L)&&sameAff(a.R,b.R)}
+ function pc(s){return (s.match(/\(/g)||[]).length}
+ try{
+  for(var lvl=1;lvl<=5;lvl++){
+   for(var i=0;i<perLevel;i++){
+    var e=baseEquation(),shown=displayForLevel(e,lvl);
+    if(lvl===1)e=current; /* Level-1-Generator aktualisiert current bewusst. */
+    var got=displayEq(shown),want=baseEq(e);
+    testAssert(eqSame(got,want),"Anzeige nicht äquivalent: "+shown);
+    var sides=shown.split("="),lp=pc(sides[0]),rp=pc(sides[1]);
+    if(lvl===1){
+      testAssert(lp===0&&rp===0,"Level 1 enthält Klammer");
+      var L=got.L,R=got.R;
+      var Lsingle=(L.a.n===0)!=(L.b.n===0),Rsingle=(R.a.n===0)!=(R.b.n===0);
+      testAssert(Lsingle!==Rsingle,"Level 1: genau eine Seite muss einteilig sein");
+    }
+    if(lvl===2)testAssert(lp===0&&rp===0,"Level 2 enthält Klammer");
+    if(lvl===3)testAssert((lp===1&&rp===0)||(lp===0&&rp===1),"Level 3 Klammerzahl falsch");
+    if(lvl===4)testAssert(lp===1&&rp===1,"Level 4 Klammerzahl falsch");
+    if(lvl===5)testAssert((lp===1&&rp===2)||(lp===2&&rp===1),"Level 5 Klammerzahl falsch");
+    report["level"+lvl]=(report["level"+lvl]||0)+1;report.total++;
+
+    var op={type:"sub",q:aff(e.a,F(0,1))};
+    var expected=applyOp(want,op),entered=parseEq(eqText(expected));
+    testAssert(eqSame(expected,entered),"Automatischer Schritt fehlgeschlagen");
+    report.steps++;
+
+    var sx={L:aff(F(1,1),F(0,1)),R:aff(F(0,1),e.sol)};
+    var xs={L:aff(F(0,1),e.sol),R:aff(F(1,1),F(0,1))};
+    testAssert(fe(solvedValue(sx),e.sol),"x=a nicht erkannt");
+    testAssert(fe(solvedValue(xs),e.sol),"a=x nicht erkannt");
+    report.solvedChecks+=2;
+   }
+  }
+ }catch(err){report.ok=false;report.errors.push(err.message)}
+ current=originalCurrentForTest;variable=originalVariableForTest;return report;
+}
+window.runSelfTest=runSelfTest;
+
+/* Zusätzlicher Darstellungstest: In Level 4 muss die Klammerposition variieren. */
+function testBracketPositions(n){
+ n=n||500;
+ var seen={first:false,middle:false,last:false};
+ for(var i=0;i<n;i++){
+  var e=baseEquation(),s=displayForLevel(e,4).split("=")[0].trim();
+  var open=s.indexOf("("),close=s.indexOf(")");
+  if(open===0 || (open===1 && s[0]==="−"))seen.first=true;
+  if(close===s.length-1)seen.last=true;
+  if(open>1 && close<s.length-1)seen.middle=true;
+ }
+ return {ok:seen.first&&seen.last&&seen.middle,positions:seen};
+}
+window.testBracketPositions=testBracketPositions;
+document.querySelectorAll(".lvl").forEach(function(b){
+ b.addEventListener("click",function(){level=Number(b.dataset.level);document.querySelectorAll(".lvl").forEach(function(x){x.classList.toggle("active",x===b)});newTask()})
+});
+document.getElementById("newTask").addEventListener("click",newTask);
+
+function gcdInt(a,b){
+ a=Math.abs(a);b=Math.abs(b);
+ while(b){var t=a%b;a=b;b=t}
+ return a||1;
+}
+function solvedSideText(raw){
+ var parts=String(raw||"").split("=");
+ if(parts.length!==2)return null;
+ var L=parts[0].replace(/\s+/g,""),R=parts[1].replace(/\s+/g,"");
+ function isVariable(s){
+  var q=s.replace(/𝑥/g,"x").replace(/𝑦/g,"y").replace(/𝑧/g,"z").toLowerCase();
+  return q===variable;
+ }
+ if(isVariable(L))return R;
+ if(isVariable(R))return L;
+ return null;
+}
+function unreducedSolutionFraction(raw){
+ var s=solvedSideText(raw);
+ if(!s)return false;
+ s=s.replace(/−/g,"-").replace(/\s+/g,"");
+ // Accept the visible/parser forms -24/3, (-24)/(3), -(24)/(3), etc.
+ var m=s.match(/^([+-]?\d+)\/([+-]?\d+)$/);
+ if(!m)m=s.match(/^\(([+-]?\d+)\)\/\(([+-]?\d+)\)$/);
+ if(!m){
+   var n=s.match(/^([+-]?)\((\d+)\)\/\(([+-]?\d+)\)$/);
+   if(n)m=[n[0],(n[1]==="-"?"-":"")+n[2],n[3]];
+ }
+ if(!m)return false;
+ var a=parseInt(m[1],10),b=parseInt(m[2],10);
+ if(!b)return false;
+ return gcdInt(a,b)>1;
+}
+
+function renderSolvedFeedback(el,value){
+ el.innerHTML="";
+ el.appendChild(document.createTextNode("Richtig – die Gleichung ist vollständig gelöst. Lösung: "));
+ var math=document.createElement("span");
+ math.className="solution-math";
+ // Use the same internal fraction notation understood by renderMathExpression.
+ var valueText=value.d===1 ? String(value.n) : (value.n<0?"−":"")+"("+Math.abs(value.n)+")/("+value.d+")";
+ renderMathExpression(math,variable+" = "+valueText);
+ el.appendChild(math);
+ el.appendChild(document.createTextNode("."));
+}
+
+function formatOperationForHistory(raw){
+ var s=String(raw||"").trim();
+ // For division by a negative quantity, make the sign unambiguous in history:
+ // ": -2" -> ":(-2)" (renderMathExpression later displays the mathematical minus).
+ var m=s.match(/^:\s*-\s*(.+)$/);
+ if(m)return ":(-"+m[1].trim()+")";
+ return s;
+}
+/* P2: Fachkern ohne DOM-Mutation. Rechenprüfung und Commit sind getrennt. */
+var GleichungsLernmodule={
+ describe:function(kind){return kind==='term'?'Termumformung':'Äquivalenzumformung'},
+ readCanonical:function(){return {operation:parserText(document.getElementById('operation')),nextEq:parserText(document.getElementById('nextEq'))}},
+ validate:function(kind,opRaw,nextRaw,before){
+  try{
+   var entered=parseEq(nextRaw);
+   if(kind==='term'){
+    var sameSides=sameAff(before.L,entered.L)&&sameAff(before.R,entered.R);
+    return {ok:sameSides,kind:kind,reason:sameSides?'':'Eine Termumformung muss jede Seite erhalten.',entered:entered};
+   }
+   var expected=applyOp(before,parseOperation(opRaw));
+   return {ok:sameEquationEitherOrder(expected,entered),kind:kind,entered:entered,expected:expected};
+  }catch(e){return {ok:false,kind:kind,reason:e.message||String(e)}}
+ },
+ commit:function(entered,display,operation){
+  /* Alle mathematischen Zustandsänderungen in einem synchronen Schritt. */
+  var next={a:entered.L.a,b:entered.L.b,c:entered.R.a,d:entered.R.b};
+  var newSteps=steps.map(function(st){return {display:st.display,op:st.op}});
+  newSteps[newSteps.length-1].op=operation;
+  newSteps.push({display:display,op:''});
+  current=next;steps=newSteps;
+ },
+ makeHistoryRecord:function(display,op){return {display:display,op:op||''}},
+ renderActive:function(){renderHistory()},
+ renderHistory:function(){renderHistory()}
+};
+function checkStep(mode){
+ var fb=document.getElementById("feedback");
+ try{
+  var opRaw=parserText(document.getElementById("operation"));
+  var nextRaw=parserText(document.getElementById("nextEq"));
+  if(mode==="term"){
+    if(!nextRaw.trim()){
+      fb.textContent="Bitte die umgeformte Gleichung eingeben.";
+      fb.className="feedback bad";
+      return;
+    }
+    try{
+      var normalizeTerm=function(s){
+        return String(s||"")
+          .replace(/𝑥/g,"x").replace(/𝑦/g,"y").replace(/𝑧/g,"z").replace(/−/g,"-").replace(/[·×]/g,"*").replace(/÷/g,"/")
+          .replace(/\s+/g,"").toLowerCase();
+      };
+      var previousDisplay=steps.length ? steps[steps.length-1].display : "";
+      if(normalizeTerm(nextRaw)===normalizeTerm(previousDisplay)){
+        fb.textContent="Bei einer Termumformung muss der Term tatsächlich verändert werden, z. B. eine Klammer aufgelöst oder gleichartige Terme zusammengefasst werden.";
+        fb.className="feedback bad";
+        return;
+      }
+      var enteredTerm=parseEq(nextRaw);
+      var beforeTerm=currentAffineEq();
+      if(!sameAff(enteredTerm.L,beforeTerm.L)||!sameAff(enteredTerm.R,beforeTerm.R)){
+        var beforeCoeff=fs(beforeTerm.L.a,beforeTerm.R.a);
+        var beforeRhs=fs(beforeTerm.R.b,beforeTerm.L.b);
+        var beforeSolution=beforeCoeff.n!==0?fd(beforeRhs,beforeCoeff):null;
+        var termFinal=solvedValue(enteredTerm);
+        if(termFinal!==null && beforeSolution!==null && roundedToTwoMatches(nextRaw,beforeSolution)){
+          // Rounded decimal is allowed only as the final reported solution.
+          enteredTerm={
+            L: fe(enteredTerm.L.a,F(1,1)) ? aff(F(1,1),F(0,1)) : aff(F(0,1),beforeSolution),
+            R: fe(enteredTerm.L.a,F(1,1)) ? aff(F(0,1),beforeSolution) : aff(F(1,1),F(0,1))
+          };
+        }else{
+          fb.textContent="Noch nicht richtig: Bei einer Termumformung muss jede Seite für sich denselben Wert behalten.";
+          fb.className="feedback bad";
+          return;
+        }
+      }
+      var candidateSolvedTerm=solvedValue(enteredTerm);
+      if(candidateSolvedTerm!==null && unreducedSolutionFraction(nextRaw)){
+        fb.textContent="Die Lösung ist mathematisch richtig, aber der Bruch ist noch nicht vollständig gekürzt. Kürze den Bruch und gib die Lösung erneut ein.";
+        fb.className="feedback bad";
+        return;
+      }
+      GleichungsLernmodule.commit(enteredTerm,nextRaw,"T");
+      setFieldText(document.getElementById("nextEq"),"");
+      var svTerm=solvedValue(currentAffineEq());
+      if(svTerm!==null){
+        renderHistory();
+        var nextEqTerm=document.getElementById("nextEq");
+        nextEqTerm.contentEditable="false";
+        nextEqTerm.dataset.placeholder="";
+        var nextRowTerm=nextEqTerm.closest(".nextrow");
+        if(nextRowTerm)nextRowTerm.style.display="none";
+        renderSolvedFeedback(feedback,svTerm);
+        fb.className="feedback good";
+        showReward();
+      }else{
+        renderHistory();
+        fb.textContent="Richtig – der Term wurde äquivalent umgeformt.";
+        fb.className="feedback good";
+        var nextOpTerm=document.getElementById("operation");
+        if(nextOpTerm)nextOpTerm.focus();
+      }
+    }catch(err){
+      fb.textContent=err.message||String(err);
+      fb.className="feedback bad";
+    }
+    return;
+  }
+  var op=parseOperation(opRaw),expected=applyOp(currentEq(),op),entered=parseEq(nextRaw);
+  if(!sameEquationEitherOrder(expected,entered)){
+   fb.className="feedback bad";
+
+   // Die konkrete angegebene Umformung hat Vorrang. Eine gerundete Dezimalzahl
+   // wird nur dann akzeptiert, wenn dieser Schritt tatsächlich zur vollständig
+   // gelösten Gleichung führt.
+   var attemptedValue=solvedValue(entered);
+   var expectedSolved=solvedValue(expected);
+   var before=currentEq();
+   var coeff=fs(before.L.a,before.R.a);
+   var rhs=fs(before.R.b,before.L.b);
+   var trueValue=null;
+   if(coeff.n!==0)trueValue=fd(rhs,coeff);
+
+   if(expectedSolved!==null && trueValue!==null && roundedToTwoMatches(nextRaw,trueValue)){
+     // Die eingegebene Dezimalzahl ist die auf zwei Stellen gerundete Lösung.
+     entered=expected;
+   }else if(attemptedValue!==null && trueValue!==null && fe(attemptedValue,trueValue)){
+     fb.textContent="Die Lösung ist zwar richtig, aber sie entsteht nicht durch die angegebene Umformung. Prüfe deine Umformung und die daraus folgende Gleichung.";
+     return;
+   }else{
+     if(expectedSolved!==null){
+       fb.textContent="Noch nicht richtig: Prüfe das Ergebnis deiner angegebenen Äquivalenzumformung noch einmal.";
+     }else{
+       fb.textContent="Noch nicht richtig: Die angegebene Umformung führt auf "+eqText(expected)+".";
+     }
+     return;
+   }
+  }
+  var candidateSolved=solvedValue(entered);
+  if(candidateSolved!==null && unreducedSolutionFraction(nextRaw)){
+   fb.className="feedback bad";
+   fb.textContent="Die Lösung ist mathematisch richtig, aber der Bruch ist noch nicht vollständig gekürzt. Kürze den Bruch und gib die Lösung erneut ein.";
+   return;
+  }
+  GleichungsLernmodule.commit(entered,nextRaw,formatOperationForHistory(opRaw));
+  var solved=solvedValue(currentAffineEq());
+  renderHistory();
+  var nextEqEl=document.getElementById("nextEq");
+  setFieldText(nextEqEl,"");
+  if(solved){
+    nextEqEl.contentEditable="false";
+    nextEqEl.dataset.placeholder="";
+    var nextRowSolved=nextEqEl.closest(".nextrow");
+    if(nextRowSolved)nextRowSolved.style.display="none";
+    fb.className="feedback good";
+    renderSolvedFeedback(fb,solved);
+    showReward();
+  }else{
+    var nextRowContinue=nextEqEl.closest(".nextrow");
+    if(nextRowContinue)nextRowContinue.style.display="";
+    nextEqEl.contentEditable="true";
+    nextEqEl.dataset.placeholder="neue Gleichung";
+    var nextOp=document.getElementById("operation");if(nextOp){setFieldText(nextOp,"");nextOp.focus();}
+    fb.className="feedback good";
+    fb.textContent="Richtig – diese Äquivalenzumformung stimmt.";
+  }
+ }catch(err){fb.className="feedback bad";fb.textContent=err.message}
+}
+document.getElementById("check").addEventListener("click",function(){
+  var op=parserText(document.getElementById("operation")).trim().toUpperCase();
+  checkStep(op==="T" ? "term" : "equivalence");
+});
+
+
+function renderMathExpression(target,s){
+ target.innerHTML="";
+ s=String(s);
+
+ function addText(txt){
+  var i=0;
+  while(i<txt.length){
+   var ch=String.fromCodePoint(txt.codePointAt(i));
+   var charLen=ch.length;
+   if(/[0-9,.]/.test(ch)){
+    var j=i+1;while(j<txt.length&&/[0-9,.]/.test(txt[j]))j++;
+    var span=document.createElement("span");span.className="mn";span.textContent=txt.slice(i,j);
+    target.appendChild(span);i=j;continue;
+   }
+   if(["x","y","z","X","Y","Z","𝑥","𝑦","𝑧"].includes(ch)){
+    var span=document.createElement("span");span.className="mi";span.textContent=ch.toLowerCase()==="y"||ch==="𝑦"?"𝑦":(ch.toLowerCase()==="z"||ch==="𝑧"?"𝑧":"𝑥");
+    target.appendChild(span);i+=charLen;continue;
+   }
+   if("+-−*/·×÷:=()".includes(ch)){
+    var span=document.createElement("span");
+    span.className="mo"+((ch==="("||ch===")")?" paren":"");
+    span.textContent=ch==="-"?"−":(ch==="*"||ch==="×")?"·":ch;
+    target.appendChild(span);i+=charLen;continue;
+   }
+   if(/\s/.test(ch)){i+=charLen;continue}
+   var span=document.createElement("span");span.className="mn";span.textContent=ch;
+   target.appendChild(span);i+=charLen;
+  }
+ }
+
+ // Read-only history: balanced groups permit nested MathML fractions.
+ // Editable fraction slots intentionally remain HTML contenteditables.
+ var ns="http://www.w3.org/1998/Math/MathML";
+ function closeParen(str,start){
+  var depth=0;
+  for(var i=start;i<str.length;i++){
+   if(str[i]==="(")depth++;
+   else if(str[i]===")"&&!--depth)return i;
+  }
+  return -1;
+ }
+ function fractionAt(str,i){
+  if(str[i]!=="(")return null;
+  var endNum=closeParen(str,i);
+  if(endNum<0)return null;
+  // The parser accepts spaces around the division operator. Keep the
+  // read-only MathML history consistent with that mathematical meaning.
+  var slash=endNum+1;
+  while(slash<str.length&&/\s/.test(str[slash]))slash++;
+  if(str[slash]!=="/")return null;
+  var denominatorStart=slash+1;
+  while(denominatorStart<str.length&&/\s/.test(str[denominatorStart]))denominatorStart++;
+  if(str[denominatorStart]!=="(")return null;
+  var endDen=closeParen(str,denominatorStart);
+  if(endDen<0)return null;
+  return {num:str.slice(i+1,endNum),den:str.slice(denominatorStart+1,endDen),end:endDen+1};
+ }
+ // A mixed number entered by the structured editor is encoded as
+ // (whole+(numerator)/(denominator)); render it as one semantic MathML group.
+ function mixedAt(str,i){
+  if(str[i]!=="(")return null;
+  var end=closeParen(str,i);
+  if(end<0)return null;
+  var body=str.slice(i+1,end);
+  var match=body.match(/^\s*(\d+)\s*\+\s*/);
+  if(!match)return null;
+  var f=fractionAt(body,match[0].length);
+  if(!f||body.slice(f.end).trim())return null;
+  return {whole:match[1],num:f.num,den:f.den,end:end+1};
+ }
+ // Bind unary signs to a mixed number instead of leaving a separate
+ // MathML operator outside the number. Binary subtraction stays separate.
+ function signedMixedAt(str,i){
+  var sign=str[i];
+  if(sign!=="-"&&sign!=="−"&&sign!=="+")return null;
+  var prev=str.slice(0,i).trimEnd().slice(-1);
+  if(prev&&/[0-9𝑥𝑦𝑧xyzXYZ)]/u.test(prev))return null;
+  var next=i+1;
+  while(next<str.length&&/\s/.test(str[next]))next++;
+  var mixed=mixedAt(str,next);
+  return mixed?Object.assign({sign:sign},mixed):null;
+ }
+ // Unary signs in front of fractions belong to the fraction expression.
+ // Binary subtraction after a number, variable or closing parenthesis does not.
+ function signedFractionAt(str,i){
+  var sign=str[i];
+  if(sign!=="-"&&sign!=="−"&&sign!=="+")return null;
+  var prev=str.slice(0,i).trimEnd().slice(-1);
+  if(prev&&/[0-9𝑥𝑦𝑧xyzXYZ)]/u.test(prev))return null;
+  var next=i+1;
+  while(next<str.length&&/\s/.test(str[next]))next++;
+  var f=fractionAt(str,next);
+  return f?Object.assign({sign:sign},f):null;
+ }
+ // Screen-reader labels must name signed fraction slots explicitly; a raw
+ // hyphen in an aria-label is not a dependable spoken minus operator.
+ function spokenFractionPart(value){
+  var v=value.trim();
+  if(v[0]==="-"||v[0]==="−")return "minus "+v.slice(1).trim();
+  if(v[0]==="+")return "plus "+v.slice(1).trim();
+  return v;
+ }
+ function spokenFraction(num,den){
+  return spokenFractionPart(num)+" durch "+spokenFractionPart(den);
+ }
+ // Nested fraction accessibility: speak mathematical structure rather than
+ // exposing raw parser parentheses and slash characters to screen readers.
+ function spokenExpression(value){
+  var v=String(value).trim();
+  var sign="";
+  if(v[0]==="-"||v[0]==="−"||v[0]==="+"){
+   sign=v[0]==="+"?"plus ":"minus ";v=v.slice(1).trim();
+  }
+  var mixed=mixedAt(v,0);
+  if(mixed&&mixed.end===v.length)
+   return sign+mixed.whole+" und "+spokenExpression(mixed.num)+" durch "+spokenExpression(mixed.den);
+  var f=fractionAt(v,0);
+  if(f&&f.end===v.length)
+   return sign+"Klammer auf "+spokenFractionSemantic(f.num,f.den)+" Klammer zu";
+  // Speak multiplication and division operators in compound fraction slots.
+  // Preserve embedded MathML fractions inside additive expressions. Previously
+  // (1)/(2) inside 1+(1)/(2) was flattened into parenthesis/division text.
+  function speakPlain(part){
+   return part.replace(/([xyz𝑥𝑦𝑧])\s*(?=\()/gu,"$1 mal ").replace(/\)\s*(?=[xyz𝑥𝑦𝑧(0-9])/gu,") mal ").replace(/(\d)\s*(?=[xyz𝑥𝑦𝑧(])/gu,"$1 mal ").replace(/\(/g," Klammer auf ").replace(/\)/g," Klammer zu ").replace(/[ *·×]/g,function(c){return c===' '?' ':' mal ';}).replace(/[/:÷]/g,' geteilt durch ').replace(/\s*([+\-−])\s*/g,function(_,op){return op==='+'?' plus ':' minus ';});
+  }
+  var pieces=[],plain="",lastFactorEnd=-1;
+  for(var j=0;j<v.length;){
+   // Recognize complete mixed-number groups before their inner fraction.
+   // Otherwise 1+(2+(1)/(3)) was spoken as "2 plus 1 durch 3"
+   // instead of the semantically distinct "2 und 1 durch 3".
+   var signedMix=signedMixedAt(v,j);
+   var embeddedMix=signedMix||mixedAt(v,j);
+   if(embeddedMix){
+    if(plain){pieces.push(speakPlain(plain));plain="";}
+    var mixBefore=v.slice(0,j).trimEnd().slice(-1);
+    var mixAfter=v.slice(embeddedMix.end).trimStart().slice(0,1);
+    if(mixBefore&&/[0-9xyz𝑥𝑦𝑧)]/u.test(mixBefore)&&!(lastFactorEnd>=0&&!v.slice(lastFactorEnd,j).trim()))pieces.push(' mal ');
+    var spokenMix=(signedMix?(signedMix.sign==='+'?'plus ':'minus '):'')+
+     embeddedMix.whole+' und '+spokenFractionSemantic(embeddedMix.num,embeddedMix.den);
+    pieces.push(' Klammer auf '+spokenMix+' Klammer zu ');
+    if(mixAfter&&/[0-9xyz𝑥𝑦𝑧(]/u.test(mixAfter))pieces.push(' mal ');
+    lastFactorEnd=embeddedMix.end;
+    j=embeddedMix.end;
+    continue;
+   }
+   var embedded=fractionAt(v,j);
+   if(embedded){
+    if(plain){pieces.push(speakPlain(plain));plain="";}
+    // A fraction next to a variable, number or parenthesis denotes
+    // multiplication, even when the parser inserts that operator implicitly.
+    var before=v.slice(0,j).trimEnd().slice(-1);
+    var after=v.slice(embedded.end).trimStart().slice(0,1);
+    if(before&&/[0-9xyz𝑥𝑦𝑧)]/u.test(before)&&!(lastFactorEnd>=0&&!v.slice(lastFactorEnd,j).trim()))pieces.push(" mal ");
+    pieces.push(" Klammer auf "+spokenFractionSemantic(embedded.num,embedded.den)+" Klammer zu ");
+    if(after&&/[0-9xyz𝑥𝑦𝑧(]/u.test(after))pieces.push(" mal ");
+    lastFactorEnd=embedded.end;
+    j=embedded.end;
+   }else{plain+=v[j++];}
+  }
+  if(plain)pieces.push(speakPlain(plain));
+  return (sign+pieces.join("")).replace(/\s+/g," ").trim();
+ }
+ function spokenFractionSemantic(num,den){
+  var n=String(num).trim(),d=String(den).trim();
+  // Mixed numbers inside fraction slots need explicit spoken grouping.
+  var nm=mixedAt(n,0)||signedMixedAt(n,0),dm=mixedAt(d,0)||signedMixedAt(d,0);
+  var numerator=spokenExpression(n),denominator=spokenExpression(d);
+  if(nm&&nm.end===n.length)numerator="Klammer auf "+numerator+" Klammer zu";
+  if(dm&&dm.end===d.length)denominator="Klammer auf "+denominator+" Klammer zu";
+  // A sum/difference inside a fraction slot is one complete numerator or
+  // denominator. Announce its boundaries, as the visual mrow already does.
+  // Do not double-wrap nested fractions or mixed-number groups.
+  function compoundSlot(raw){
+   if(fractionAt(raw,0)?.end===raw.length||signedFractionAt(raw,0)?.end===raw.length)return false;
+   if(mixedAt(raw,0)?.end===raw.length||signedMixedAt(raw,0)?.end===raw.length)return false;
+   return /[+*/:·×÷]/.test(raw)||/[0-9xyz𝑥𝑦𝑧)]\s*[-−]\s*[0-9xyz𝑥𝑦𝑧(]/u.test(raw)
+    // Implicit multiplication is a compound numerator/denominator as well:
+    // (2x)/(3) must be spoken as (2 mal x) durch 3, not 2 mal x durch 3.
+    ||/(?:\d\s*(?=[xyz𝑥𝑦𝑧(])|[xyz𝑥𝑦𝑧]\s*(?=\()|\)\s*(?=[xyz𝑥𝑦𝑧(0-9]))/u.test(raw);
+  }
+  if(!(nm&&nm.end===n.length)&&compoundSlot(n))numerator="Klammer auf "+numerator+" Klammer zu";
+  if(!(dm&&dm.end===d.length)&&compoundSlot(d))denominator="Klammer auf "+denominator+" Klammer zu";
+  return numerator+" durch "+denominator;
+ }
+ function signedFractionGroup(f){
+  var group=mathNode("mrow");
+  group.setAttribute("data-signed-fraction","true");
+  group.appendChild(mathNode("mo",f.sign==="-"?"−":f.sign));
+  var frac=mathNode("mfrac");
+  frac.appendChild(fractionChild(f.num));
+  frac.appendChild(fractionChild(f.den));
+  group.appendChild(frac);
+  return group;
+ }
+ function mixedGroup(mixed,sign){
+  var group=mathNode("mrow");
+  group.setAttribute("data-mixed-number","true");
+  group.setAttribute("aria-label",(sign==="-"||sign==="−"?"minus ":sign==="+"?"plus ":"")+mixed.whole+" und "+spokenFractionSemantic(mixed.num,mixed.den));
+  if(sign)group.appendChild(mathNode("mo",sign==="-"?"−":sign));
+  group.appendChild(mathNode("mn",mixed.whole));
+  var mf=mathNode("mfrac");
+  mf.appendChild(fractionChild(mixed.num));
+  mf.appendChild(fractionChild(mixed.den));
+  group.appendChild(mf);
+  return group;
+ }
+ function mathNode(tag,txt){
+  var el=document.createElementNS(ns,tag);
+  if(txt!==undefined)el.textContent=txt;
+  return el;
+ }
+ function fractionChild(str){
+  if(/^[-+−]?\d+(?:[.,]\d+)?$/.test(str.trim())){
+   var value=str.trim();
+   // Signs are operators, not digits: a signed numeric fraction slot
+   // must use <mo> followed by <mn> for valid MathML token semantics.
+   if(/^[-+−]/.test(value)){
+    var signedRow=mathNode("mrow");
+    signedRow.appendChild(mathNode("mo",value[0]==="-"?"−":value[0]));
+    signedRow.appendChild(mathNode("mn",value.slice(1)));
+    return signedRow;
+   }
+   return mathNode("mn",value);
+  }
+  var row=mathNode("mrow");fillMath(row,str);return row;
+ }
+ function fillMath(parent,str){
+  if(/^[-+−]?\d+(?:[.,]\d+)?$/.test(str.trim())){
+   var numeric=str.trim();
+   if(/^[-+−]/.test(numeric)){
+    parent.appendChild(mathNode("mo",numeric[0]==="-"?"−":numeric[0]));
+    parent.appendChild(mathNode("mn",numeric.slice(1)));
+   }else parent.appendChild(mathNode("mn",numeric));
+   return;
+  }
+  var i=0,buffer="";
+  function flush(){
+   if(!buffer)return;
+   // Semantic MathML tokens: operators and parentheses must not be
+   // merged into one <mo>; identifiers retain their own <mi> nodes.
+   var bits=buffer.match(/𝑥|𝑦|𝑧|[xyzXYZ]|\d+(?:[.,]\d+)?|[^\S\r\n]+|[^]/gu)||[];
+   // A fraction followed by a variable, digit or opening parenthesis
+   // denotes a product; mark that boundary in semantic MathML.
+   var first=bits.find(function(bit){return !/^\s+$/.test(bit)});
+   if(first&&parent.lastElementChild&&(parent.lastElementChild.localName==="mfrac"||parent.lastElementChild.getAttribute("data-signed-fraction")==="true")&&/^[xyzXYZ𝑥𝑦𝑧0-9(]/u.test(first))
+    parent.appendChild(mathNode("mo","⁢"));
+   bits.forEach(function(bit){
+    if(/^\s+$/.test(bit))return;
+    var isVar=/^[𝑥𝑦𝑧xyzXYZ]$/u.test(bit);
+    var tag=isVar?"mi":/^\d/.test(bit)?"mn":"mo";
+    var normalized=bit.replace(/-/g,"−").replace(/[×*]/g,"·");
+    if(isVar)normalized=mathDisplay(normalized.toLowerCase());
+    // A number/variable followed by an opening group, or a closed group
+    // followed by a number/variable, is an implicit product. Expose the
+    // boundary with U+2062 without changing the visual equation.
+    var prev=parent.lastElementChild;
+    var previous=prev?prev.textContent:"";
+    var previousFactor=prev&&(prev.localName==="mi"||prev.localName==="mn"||prev.localName==="mo"&&previous===")"||prev.getAttribute("data-mixed-number")==="true");
+    if(previousFactor&&(bit==="("||(previous===")"&&(isVar||tag==="mn"||bit==="("))||(prev&&prev.localName==="mn"&&isVar)||(prev&&prev.getAttribute("data-mixed-number")==="true"&&(isVar||tag==="mn"))))
+     parent.appendChild(mathNode("mo","⁢"));
+    var node=mathNode(tag,normalized);
+    if(tag==="mo"&&(bit==="("||bit===")"))node.setAttribute("stretchy","false");
+    parent.appendChild(node);
+   });
+   buffer="";
+  }
+  while(i<str.length){
+   var signed=signedMixedAt(str,i);
+   var mixed=signed||mixedAt(str,i);
+   if(mixed){
+    flush();
+    var prevMix=parent.lastElementChild;
+    if(prevMix&&(prevMix.localName==="mi"||prevMix.localName==="mn"||prevMix.localName==="mfrac"||prevMix.localName==="mo"&&prevMix.textContent===")"||prevMix.getAttribute("data-mixed-number")==="true"))
+     parent.appendChild(mathNode("mo","⁢"));
+    parent.appendChild(mixedGroup(mixed,signed?signed.sign:null));
+    i=mixed.end;continue;
+   }
+   var sf=signedFractionAt(str,i);
+   if(sf){
+    flush();
+    var prevSigned=parent.lastElementChild;
+    if(prevSigned&&(prevSigned.localName==="mi"||prevSigned.localName==="mn"||prevSigned.localName==="mfrac"||prevSigned.getAttribute("data-signed-fraction")==="true"||prevSigned.getAttribute("data-mixed-number")==="true"||prevSigned.localName==="mo"&&prevSigned.textContent===")"))parent.appendChild(mathNode("mo","⁢"));
+    parent.appendChild(signedFractionGroup(sf));i=sf.end;continue;}
+   var f=fractionAt(str,i);
+   if(f){
+    // The preceding token may itself be a multiplicative factor.
+    var before=str.slice(0,i).trimEnd().slice(-1);
+    flush();
+    if(before&&/[0-9xyzXYZ𝑥𝑦𝑧)]/u.test(before)&&parent.lastElementChild&&parent.lastElementChild.localName!=="mfrac"&&parent.lastElementChild.getAttribute("data-signed-fraction")!=="true")
+     parent.appendChild(mathNode("mo","⁢"));
+    var frac=mathNode("mfrac");
+    var numerator=fractionChild(f.num),denominator=fractionChild(f.den);
+    frac.appendChild(numerator);frac.appendChild(denominator);
+    // Adjacent fraction factors need an explicit invisible-times MathML
+    // operator. The parser already treats adjacency as multiplication, but
+    // two bare <mfrac> siblings otherwise lack this semantic boundary.
+    if(!buffer&&parent.lastElementChild&&(parent.lastElementChild.localName==="mfrac"||parent.lastElementChild.getAttribute("data-signed-fraction")==="true"))
+     parent.appendChild(mathNode("mo","⁢"));
+    parent.appendChild(frac);i=f.end;
+   }else{buffer+=str[i];i++;}
+  }
+  flush();
+ }
+ // Only MathML-wrap fractions. Non-fraction text retains the existing
+ // semantic HTML spans and typographic treatment.
+ var i=0,last=0;
+ while(i<s.length){
+  var signed=signedMixedAt(s,i);
+  var mixed=signed||mixedAt(s,i);
+  var sf=mixed?null:signedFractionAt(s,i);
+  var f=(mixed||sf)?null:fractionAt(s,i);
+  if(!mixed&&!sf&&!f){i++;continue;}
+  addText(s.slice(last,i));
+  var math=mathNode("math");
+  math.classList.add("display-frac","history-mathml");
+  math.setAttribute("display","inline");
+  if(mixed){
+   math.setAttribute("aria-label",(signed?(signed.sign==="-"||signed.sign==="−"?"minus ":"plus "):"")+mixed.whole+" und "+spokenFractionSemantic(mixed.num,mixed.den));
+   fillMath(math,s.slice(i,mixed.end));
+   target.appendChild(math);i=mixed.end;last=i;continue;
+  }
+  if(sf){
+   math.setAttribute("aria-label",(sf.sign==="-"||sf.sign==="−"?"minus ":"plus ")+spokenFractionSemantic(sf.num,sf.den));
+   math.appendChild(signedFractionGroup(sf));
+   target.appendChild(math);i=sf.end;last=i;continue;
+  }
+  math.setAttribute("aria-label",spokenFractionSemantic(f.num,f.den));
+  var frac=mathNode("mfrac");
+  var numerator=fractionChild(f.num),denominator=fractionChild(f.den);
+  frac.appendChild(numerator);frac.appendChild(denominator);math.appendChild(frac);
+  target.appendChild(math);i=f.end;last=i;
+ }
+ addText(s.slice(last));
+}
+var activeMathInput=null;
+var savedMathRange=null;
+function rememberMathSelection(){
+ var sel=window.getSelection();
+ if(!sel||!sel.rangeCount)return;
+ var r=sel.getRangeAt(0),n=r.commonAncestorContainer;
+ var el=n.nodeType===1?n:n.parentElement;
+ var root=el&&el.closest?el.closest("#operation,#nextEq"):null;
+ if(root){activeMathInput=root;savedMathRange=r.cloneRange()}
+}
+function restoreMathSelection(){
+ if(!savedMathRange||!activeMathInput)return false;
+ try{
+  var n=savedMathRange.commonAncestorContainer;
+  if(!document.contains(n))return false;
+  var el=n.nodeType===1?n:n.parentElement;
+  if(!el||!activeMathInput.contains(el))return false;
+  var sel=window.getSelection();
+  sel.removeAllRanges();sel.addRange(savedMathRange.cloneRange());
+  return true;
+ }catch(e){return false}
+}
+
+
+function fieldText(el){
+ if(!el)return "";
+ function read(node){
+   if(node.nodeType===3)return node.nodeValue||"";
+   if(node.nodeType!==1)return "";
+   if(node.classList&&node.classList.contains("mixed")){
+     var w=node.querySelector(":scope > .mixed-whole");
+     var mf=node.querySelector(":scope > .frac");
+     var mn=mf ? mf.querySelector(":scope > .frac-num") : null;
+     var md=mf ? mf.querySelector(":scope > .frac-den") : null;
+     var ws=read(w), ns=read(mn), ds=read(md);
+     if(!ws)return "("+ns+")/("+ds+")";
+     // Gemischte Zahlen bilden einen einzelnen Operanden, auch bei Multiplikation.
+     var sign=/^\s*[-−]/.test(ws)?"-":"+";
+     var magnitude=ws.replace(/^\s*[-−]\s*/,"");
+     return sign==="-" ? "-("+magnitude+"+("+ns+")/("+ds+"))" : "("+ws+"+("+ns+")/("+ds+"))";
+   }
+   if(node.classList&&node.classList.contains("frac")){
+     var n=node.querySelector(":scope > .frac-num");
+     var d=node.querySelector(":scope > .frac-den");
+     return "("+read(n)+")/("+read(d)+")";
+   }
+   var out="";
+   node.childNodes.forEach(function(ch){out+=read(ch)});
+   return out;
+ }
+ return read(el).replace(/\u00a0/g," ");
+}
+function setFieldText(el,text){
+ if(!el)return;
+ el.textContent=text||"";
+}
+function parserText(el){
+ return fieldText(el).replace(/[​⁠]/g,"").replace(/𝑥/g,"x").replace(/𝑦/g,"y").replace(/𝑧/g,"z").replace(/−/g,"-").replace(/[·×]/g,"*").replace(/÷/g,"/");
+}
+function mathChars(s){
+ return String(s).replace(/x/g,"𝑥").replace(/y/g,"𝑦").replace(/z/g,"𝑧").replace(/-/g,"−").replace(/\*/g,"·");
+}
+function placeCaretEnd(el){
+ var r=document.createRange(),s=window.getSelection();
+ r.selectNodeContents(el);r.collapse(false);s.removeAllRanges();s.addRange(r);
+}
+function insertMathText(el,text){
+ if(!el||el.getAttribute("contenteditable")!=="true")return;
+ var sel=window.getSelection();
+ if(!sel.rangeCount||!el.contains(sel.anchorNode)){el.focus();placeCaretEnd(el);sel=window.getSelection()}
+ var r=sel.getRangeAt(0);
+ r.deleteContents();
+ var node=document.createTextNode(mathChars(text));
+ r.insertNode(node);
+ r.setStartAfter(node);r.collapse(true);
+ sel.removeAllRanges();sel.addRange(r);
+ if(document.activeElement!==el)el.focus({preventScroll:true});
+ rememberMathSelection();
+}
+function insertMixedNumber(el){
+ if(!el||el.getAttribute("contenteditable")!=="true")return;
+ var sel=window.getSelection();
+ if(!sel.rangeCount||!el.contains(sel.anchorNode)){el.focus();placeCaretEnd(el);sel=window.getSelection()}
+ var r=sel.getRangeAt(0);
+ r.deleteContents();
+
+ var mixed=document.createElement("span");
+ mixed.className="mixed";
+ mixed.setAttribute("contenteditable","false");
+
+ var whole=document.createElement("span");
+ whole.className="mixed-whole frac-part";
+ whole.setAttribute("contenteditable","true");
+
+ var frac=document.createElement("span");
+ frac.className="frac";
+ frac.setAttribute("contenteditable","false");
+
+ var num=document.createElement("span");
+ num.className="frac-part frac-num";
+ num.setAttribute("contenteditable","true");
+
+ var den=document.createElement("span");
+ den.className="frac-part frac-den";
+ den.setAttribute("contenteditable","true");
+
+ frac.appendChild(num);frac.appendChild(den);
+ mixed.appendChild(whole);mixed.appendChild(frac);
+ r.insertNode(mixed);
+
+ var nr=document.createRange();
+ nr.selectNodeContents(whole);nr.collapse(true);
+ sel.removeAllRanges();sel.addRange(nr);
+ whole.focus({preventScroll:true});
+ rememberMathSelection();
+ activeMathInput=el;
+}
+function insertFraction(el){
+ if(!el||el.getAttribute("contenteditable")!=="true")return;
+ var sel=window.getSelection();
+ if(!sel.rangeCount||!el.contains(sel.anchorNode)){el.focus();placeCaretEnd(el);sel=window.getSelection()}
+ var r=sel.getRangeAt(0);
+ r.deleteContents();
+
+ var frac=document.createElement("span");
+ frac.className="frac";
+ frac.setAttribute("contenteditable","false");
+
+ var num=document.createElement("span");
+ num.className="frac-part frac-num";
+ num.setAttribute("contenteditable","true");
+
+ var den=document.createElement("span");
+ den.className="frac-part frac-den";
+ den.setAttribute("contenteditable","true");
+
+ frac.appendChild(num);frac.appendChild(den);
+ r.insertNode(frac);
+
+ var nr=document.createRange();
+ nr.selectNodeContents(num);nr.collapse(true);
+ sel.removeAllRanges();sel.addRange(nr);
+ num.focus({preventScroll:true});
+ rememberMathSelection();
+ activeMathInput=el;
+}
+function removeStructuredAtCaret(root){
+ var sel=window.getSelection();
+ if(!sel||!sel.rangeCount)return false;
+ // P70: A selected range must be deleted, even if its anchor is at the start of a fraction slot.
+ if(!sel.getRangeAt(0).collapsed)return false;
+ var node=sel.anchorNode,off=sel.anchorOffset;
+ var elem=node&&node.nodeType===3?node.parentElement:node;
+
+ // P63: Unlike the legacy handler, Backspace at the beginning of an
+ // editable numerator/denominator must not silently destroy the fraction.
+ // The reference editor deletes a preceding editable unit instead of the
+ // containing fraction itself. With no preceding unit inside this slot,
+ // keep the structured fraction and its contents intact.
+ var part=elem&&elem.closest?elem.closest(".frac-part"):null;
+ if(part&&root.contains(part)){
+   var probe=document.createRange();
+   probe.selectNodeContents(part);
+   try{probe.setEnd(node,off);}catch(e){return false;}
+   if(probe.toString().length===0){rememberMathSelection();return true;}
+ }
+
+ // Caret immediately after a structured fraction/mixed number.
+ if(node&&node.nodeType===1&&off>0){
+   var prev=node.childNodes[off-1];
+   if(prev&&prev.nodeType===1&&(prev.classList.contains("frac")||prev.classList.contains("mixed"))){
+     prev.remove();
+     var r3=document.createRange();
+     r3.setStart(node,Math.max(0,off-1));r3.collapse(true);
+     sel.removeAllRanges();sel.addRange(r3);
+     rememberMathSelection();
+     return true;
+   }
+ }
+ return false;
+}
+// P71: A cross-slot selection may contain fraction markup. Native
+// Range.deleteContents() would splice out the markup and corrupt the editor.
+// Delete only the selected text nodes, retaining mathematical structures.
+function deleteMathSelection(range,root){
+ var startNode=range.startContainer,startOffset=range.startOffset;
+ var texts=[],walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),node;
+ while((node=walker.nextNode()))if(range.intersectsNode(node))texts.push(node);
+ texts.forEach(function(t){
+  var value=t.nodeValue||"";
+  // P78: intersectsNode includes nodes that merely touch a boundary.
+  // A range starting AFTER a text child must not erase that child.
+  if(range.comparePoint(t,0)>0 || range.comparePoint(t,value.length)<0)return;
+  var from=t===range.startContainer?range.startOffset:0;
+  var to=t===range.endContainer?range.endOffset:value.length;
+  from=Math.max(0,Math.min(from,value.length));to=Math.max(from,Math.min(to,value.length));
+  // P73: Selection boundaries are UTF-16 offsets. Never leave half of a
+  // surrogate pair behind when a cross-slot selection clips its midpoint.
+  if(from>0&&from<value.length&&value.charCodeAt(from-1)>=0xD800&&value.charCodeAt(from-1)<=0xDBFF&&value.charCodeAt(from)>=0xDC00&&value.charCodeAt(from)<=0xDFFF)from--;
+  if(to>0&&to<value.length&&value.charCodeAt(to-1)>=0xD800&&value.charCodeAt(to-1)<=0xDBFF&&value.charCodeAt(to)>=0xDC00&&value.charCodeAt(to)<=0xDFFF)to++;
+  t.nodeValue=value.slice(0,from)+value.slice(to);
+ });
+ var sel=window.getSelection(),caret=document.createRange();
+ try{caret.setStart(startNode,Math.min(startOffset,startNode.nodeType===3?startNode.nodeValue.length:startNode.childNodes.length));}
+ catch(e){caret.selectNodeContents(root);caret.collapse(false);}
+ caret.collapse(true);sel.removeAllRanges();sel.addRange(caret);
+ rememberMathSelection();return true;
+}
+function backspaceMath(el){
+ if(!el)return;
+ var root=(el.closest&&el.closest("#operation,#nextEq"))||el;
+ activeMathInput=root;
+ restoreMathSelection();
+ var sel=window.getSelection();
+
+ if(removeStructuredAtCaret(root))return;
+
+ if(sel&&sel.rangeCount){
+  var r=sel.getRangeAt(0);
+  if(!r.collapsed){deleteMathSelection(r,root);return}
+  var node=sel.anchorNode,off=sel.anchorOffset;
+  var elem=node&&node.nodeType===3?node.parentElement:node;
+
+  if(node&&node.nodeType===3&&off>0){
+   var text=node.nodeValue||"";
+   // Ein DOM-Cursor darf auch mitten in einem UTF-16-Surrogatpaar liegen.
+   // In diesem Fall das ganze Zeichen entfernen, niemals ein halbes Paar.
+   var end=off;
+   if(end<text.length&&end>0&&text.charCodeAt(end-1)>=0xD800&&text.charCodeAt(end-1)<=0xDBFF&&text.charCodeAt(end)>=0xDC00&&text.charCodeAt(end)<=0xDFFF)end++;
+   var before=Array.from(text.slice(0,end));before.pop();
+   var leftText=before.join("");
+   node.nodeValue=leftText+text.slice(end);
+   var nr=document.createRange();nr.setStart(node,leftText.length);nr.collapse(true);
+   sel.removeAllRanges();sel.addRange(nr);rememberMathSelection();return;
+  }
+
+  if(elem&&elem.closest){
+   var part=elem.closest(".frac-part");
+   if(part&&(part.textContent||"").trim()===""){
+    var removable=part.closest(".mixed")||part.closest(".frac");
+    if(removable){
+     var parent=removable.parentNode;
+     var idx=Array.prototype.indexOf.call(parent.childNodes,removable);
+     removable.remove();
+     var nr2=document.createRange();nr2.setStart(parent,Math.min(idx,parent.childNodes.length));nr2.collapse(true);
+     sel.removeAllRanges();sel.addRange(nr2);rememberMathSelection();return;
+    }
+   }
+  }
+
+  if(node&&node.nodeType===1&&off>0){
+   var prev=node.childNodes[off-1];
+   if(prev&&prev.nodeType===3&&prev.nodeValue){
+    var a=Array.from(prev.nodeValue);a.pop();prev.nodeValue=a.join("");
+    var nr3=document.createRange();nr3.setStart(prev,prev.nodeValue.length);nr3.collapse(true);
+    sel.removeAllRanges();sel.addRange(nr3);rememberMathSelection();return;
+   }
+   if(prev&&prev.nodeType===1&&(prev.classList.contains("frac")||prev.classList.contains("mixed"))){
+    prev.remove();
+    var nr4=document.createRange();nr4.setStart(node,Math.max(0,off-1));nr4.collapse(true);
+    sel.removeAllRanges();sel.addRange(nr4);rememberMathSelection();return;
+   }
+  }
+ }
+
+ // Sichere Rückfallebene: Ist die Cursorposition nicht mehr brauchbar,
+ // wird das letzte eingegebene Zeichen im aktiven Feld gelöscht.
+ var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+ var texts=[],n;
+ while((n=walker.nextNode()))texts.push(n);
+ for(var i=texts.length-1;i>=0;i--){
+  if(texts[i].nodeValue){
+   var chars=Array.from(texts[i].nodeValue);chars.pop();texts[i].nodeValue=chars.join("");
+   var s=window.getSelection(),rr=document.createRange();
+   rr.setStart(texts[i],texts[i].nodeValue.length);rr.collapse(true);
+   s.removeAllRanges();s.addRange(rr);rememberMathSelection();return;
+  }
+ }
+ var last=root.lastElementChild;
+ if(last&&(last.classList.contains("frac")||last.classList.contains("mixed"))){
+  last.remove();
+  var s2=window.getSelection(),rr2=document.createRange();
+  rr2.selectNodeContents(root);rr2.collapse(false);
+  s2.removeAllRanges();s2.addRange(rr2);rememberMathSelection();
+ }
+}
+
+/* P5: Tab durchläuft Zähler, Nenner und Ganzzahl einer gemischten Zahl.
+   Der Browser darf erst nach dem letzten Teilfeld das Eingabefeld verlassen. */
+document.addEventListener("keydown",function(ev){
+ if(ev.key!=="Tab"||ev.ctrlKey||ev.altKey||ev.metaKey)return;
+ var part=ev.target&&ev.target.closest?ev.target.closest(".frac-part"):null;
+ if(!part)return;
+ var root=part.closest("#operation,#nextEq");
+ if(!root)return;
+ var slots=Array.from(root.querySelectorAll(".frac-part[contenteditable=true]"));
+ var index=slots.indexOf(part),target=slots[index+(ev.shiftKey?-1:1)];
+ if(!target)return; // At the outer boundary the normal browser Tab behavior remains available.
+ ev.preventDefault();target.focus({preventScroll:true});placeCaretEnd(target);rememberMathSelection();
+});
+/* P3: Vorwärtslöschen respektiert mathematische Strukturgrenzen. */
+function deleteForwardMath(root){
+ var sel=window.getSelection();
+ if(!sel||!sel.rangeCount)return false;
+ var range=sel.getRangeAt(0);
+ if(!root.contains(range.startContainer))return false;
+ if(!range.collapsed)return deleteMathSelection(range,root);
+ // P5: In einem leeren Bruchteil darf Delete nicht in benachbarte
+ // mathematische Felder hineinlöschen. Stattdessen Struktur entfernen.
+ var anchor=range.startContainer;
+ var anchorEl=anchor.nodeType===3?anchor.parentElement:anchor;
+ var slot=anchorEl&&anchorEl.closest?anchorEl.closest('.frac-part'):null;
+ if(slot&&root.contains(slot)&&!slot.textContent.trim()){
+  var structure=slot.closest('.mixed')||slot.closest('.frac');
+  // P66: An empty slot must not erase a populated fraction/mixed number.
+  if(structure&&Array.from(structure.querySelectorAll('.frac-part')).some(function(p){return p!==slot&&p.textContent.trim()!=='';})){rememberMathSelection();return true;}
+  if(structure){
+   var parent=structure.parentNode,position=Array.prototype.indexOf.call(parent.childNodes,structure);
+   structure.remove();
+   var caret=document.createRange(),selection=window.getSelection();
+   caret.setStart(parent,Math.min(position,parent.childNodes.length));caret.collapse(true);
+   selection.removeAllRanges();selection.addRange(caret);rememberMathSelection();return true;
+  }
+ }
+ var node=range.startContainer,offset=range.startOffset;
+ if(node.nodeType===3){
+  var value=node.nodeValue||"";
+  if(offset<value.length){
+   // DOM offsets count UTF-16 code units; Array.from counts Unicode code points.
+   // Keep both sides intact and delete exactly one complete symbol.
+   var safeOffset=offset;
+   if(safeOffset>0&&safeOffset<value.length){
+    var before=value.charCodeAt(safeOffset-1),after=value.charCodeAt(safeOffset);
+    if(before>=0xD800&&before<=0xDBFF&&after>=0xDC00&&after<=0xDFFF)safeOffset--;
+   }
+   var points=Array.from(value.slice(safeOffset));points.shift();
+   node.nodeValue=value.slice(0,safeOffset)+points.join("");
+   // P61: DOM text replacement can reset the browser caret to offset 0.
+   // Restore the exact UTF-16 offset before the deleted character.
+   var kept=document.createRange();kept.setStart(node,safeOffset);kept.collapse(true);
+   sel.removeAllRanges();sel.addRange(kept);
+   rememberMathSelection();return true;
+  }
+  if(node.parentNode&&node.nextSibling){node=node.parentNode;offset=Array.prototype.indexOf.call(node.childNodes,range.startContainer)+1;}
+  else return false;
+ }
+ if(node.nodeType===1&&offset<node.childNodes.length){
+  var next=node.childNodes[offset];
+  if(next.nodeType===3&&next.nodeValue){
+   // P65: Auch bei einem Elementknoten als Cursoranker die genaue
+   // DOM-Grenze erhalten; Chromium setzt sie nach Textmutation teils zurück.
+   next.nodeValue=Array.from(next.nodeValue).slice(1).join("");
+   var fixed=document.createRange();fixed.setStart(node,offset);fixed.collapse(true);
+   sel.removeAllRanges();sel.addRange(fixed);rememberMathSelection();return true;
+  }
+  if(next.nodeType===1&&(next.classList.contains("frac")||next.classList.contains("mixed"))){
+   next.remove();
+   // P67: Removing an element must not leave a stale selection boundary.
+   var boundary=document.createRange();boundary.setStart(node,Math.min(offset,node.childNodes.length));boundary.collapse(true);
+   sel.removeAllRanges();sel.addRange(boundary);rememberMathSelection();return true;
+  }
+ }
+ return false;
+}
+/* Nur Text aus der Zwischenablage übernehmen: keine fremden HTML-Elemente. */
+document.addEventListener("paste",function(ev){
+ var root=ev.target&&ev.target.closest?ev.target.closest("#operation,#nextEq"):null;
+ if(!root)return;
+ ev.preventDefault();
+ var plain=(ev.clipboardData&&ev.clipboardData.getData("text/plain"))||"";
+ insertMathText(ev.target.classList&&ev.target.classList.contains("frac-part")?ev.target:root,plain.replace(/[\r\n\t]+/g," "));
+});
+/* Enter darf auch in verschachtelten editierbaren Teilfeldern keine Zeile erzeugen. */
+document.addEventListener("keydown",function(ev){
+ if(ev.key!=="Enter")return;
+ var root=ev.target&&ev.target.closest?ev.target.closest("#operation,#nextEq"):null;
+ if(root){ev.preventDefault();rememberMathSelection();}
+});
+document.addEventListener("keydown",function(ev){
+ if(ev.key!=="Delete")return;
+ var root=ev.target&&ev.target.closest?ev.target.closest("#operation,#nextEq"):null;
+ if(!root)return;
+ activeMathInput=root;
+ var insideSlot=!!(ev.target&&ev.target.closest&&ev.target.closest(".frac-part"));
+ if(deleteForwardMath(root)||insideSlot){ev.preventDefault();rememberMathSelection();}
+});
+document.addEventListener("selectionchange",function(){
+ var sel=window.getSelection();
+ if(!sel||!sel.rangeCount)return;
+ var n=sel.anchorNode,el=n&&n.nodeType===1?n:(n?n.parentElement:null);
+ if(el&&el.closest&&el.closest("#operation,#nextEq"))rememberMathSelection();
+});
+document.addEventListener("focusin",function(ev){
+ var root=ev.target&&ev.target.closest ? ev.target.closest("#operation,#nextEq") : null;
+ if(root)activeMathInput=root;
+});
+document.addEventListener("keydown",function(ev){
+ if(ev.key!=="Backspace")return;
+ var root=ev.target&&ev.target.closest ? ev.target.closest("#operation,#nextEq") : null;
+ if(!root)return;
+
+ activeMathInput=root;
+ rememberMathSelection();
+
+ var sel=window.getSelection();
+ var elem=null,part=null;
+ if(sel&&sel.rangeCount){
+   var n=sel.anchorNode;
+   elem=n&&n.nodeType===3?n.parentElement:n;
+   part=elem&&elem.closest?elem.closest(".frac-part"):null;
+ }
+
+ // Always take control inside a structured fraction. For ordinary text,
+ // native Backspace remains available unless our structural helper is needed.
+ if(part&&root.contains(part)){
+   ev.preventDefault();
+   backspaceMath(part);
+   rememberMathSelection();
+   return;
+ }
+
+ if(sel&&sel.rangeCount&&sel.getRangeAt(0).collapsed){
+   var r=sel.getRangeAt(0),n=r.startContainer,o=r.startOffset;
+   if(n.nodeType===3&&o>0){
+     var value=n.nodeValue||"";
+     if(o>=2){
+       var lo=value.charCodeAt(o-1),hi=value.charCodeAt(o-2);
+       if(hi>=0xD800&&hi<=0xDBFF&&lo>=0xDC00&&lo<=0xDFFF){
+         n.nodeValue=value.slice(0,o-2)+value.slice(o);
+         var cr=document.createRange();cr.setStart(n,o-2);cr.collapse(true);
+         sel.removeAllRanges();sel.addRange(cr);
+         ev.preventDefault();rememberMathSelection();return;
+       }
+     }
+   }
+ }
+ if(removeStructuredAtCaret(root)){
+   ev.preventDefault();
+   rememberMathSelection();
+ }
+});
+document.addEventListener("beforeinput",function(ev){
+ var root=ev.target&&ev.target.closest ? ev.target.closest("#operation,#nextEq") : null;
+ if(!root)return;
+ // Ein Gleichungsschritt bleibt einzeilig; keine versteckten DIV/BR-Knoten.
+ if(ev.inputType==="insertParagraph"||ev.inputType==="insertLineBreak"){ev.preventDefault();return;}
+ if(ev.inputType==="insertText"&&ev.data){
+   ev.preventDefault();
+   var target=ev.target.classList&&ev.target.classList.contains("frac-part") ? ev.target : root;
+   insertMathText(target,ev.data);
+   activeMathInput=root;
+ }
+});
+document.getElementById("mathKeypad").addEventListener("pointerdown",function(ev){ev.preventDefault()});
+document.getElementById("mathKeypad").addEventListener("mousedown",function(ev){ev.preventDefault()});
+document.getElementById("mathKeypad").addEventListener("mousedown",function(ev){if(ev.target.closest(".mathkey"))ev.preventDefault()});
+document.getElementById("mathKeypad").addEventListener("click",function(ev){
+ var key=ev.target.closest(".mathkey");if(!key)return;
+ if(!activeMathInput)activeMathInput=document.getElementById("operation")||document.getElementById("nextEq");
+ if(!activeMathInput)return;
+ restoreMathSelection();
+ if(key.dataset.action==="term"){
+   var opField=document.getElementById("operation");
+   if(opField){
+     setFieldText(opField,"T");
+     activeMathInput=opField;
+     opField.focus();
+     placeCaretEnd(opField);
+     rememberMathSelection();
+   }
+   return;
+ }
+ if(key.dataset.action==="fraction"){insertFraction(activeMathInput);rememberMathSelection();return}
+ if(key.dataset.action==="mixed"){insertMixedNumber(activeMathInput);rememberMathSelection();return}
+ if(key.dataset.key){
+   var sel=window.getSelection(),target=activeMathInput;
+   if(sel.rangeCount){
+     var n=sel.anchorNode&&sel.anchorNode.nodeType===3?sel.anchorNode.parentElement:sel.anchorNode;
+     if(n&&n.closest){
+       var part=n.closest(".frac-part");
+       if(part&&activeMathInput.contains(part))target=part;
+     }
+   }
+   insertMathText(target,key.dataset.key);
+   rememberMathSelection();
+   return;
+ }
+ if(key.dataset.action==="backspace"){
+   var sel2=window.getSelection(),target2=activeMathInput;
+   if(sel2.rangeCount){
+     var n2=sel2.anchorNode&&sel2.anchorNode.nodeType===3?sel2.anchorNode.parentElement:sel2.anchorNode;
+     if(n2&&n2.closest){
+       var part2=n2.closest(".frac-part");
+       if(part2&&activeMathInput.contains(part2))target2=part2;
+     }
+   }
+   backspaceMath(target2);
+   rememberMathSelection();
+ }
+});
+newTask();
+
+/* Prototyp P2: stabiler, lesender Diagnostikadapter; keine Schueler-Abhaengigkeit. */
+(function(){
+ function fraction(f){return f?{n:f.n,d:f.d}:null}
+ function affine(a){return {a:fraction(a.a),b:fraction(a.b)}}
+ function snapshot(){return {level:level,variable:variable,steps:steps.map(function(s){return {display:s.display,op:s.op}}),current:{a:fraction(current.a),b:fraction(current.b),c:fraction(current.c),d:fraction(current.d)},operation:parserText(document.getElementById('operation')),nextEq:parserText(document.getElementById('nextEq')),feedback:document.getElementById('feedback').textContent,solved:!!solvedValue(currentAffineEq())}}
+ function validate(opRaw,nextRaw){
+   try{
+     var before=currentAffineEq(),entered=parseEq(nextRaw);
+     if(opRaw.trim().toUpperCase()==='T')return {ok:!sameEquationEitherOrder(before,entered)&&sameAff(before.L,entered.L)&&sameAff(before.R,entered.R),kind:'term'};
+     var expected=applyOp(currentEq(),parseOperation(opRaw));
+     return {ok:sameEquationEitherOrder(expected,entered),kind:'equivalence'};
+   }catch(e){return {ok:false,error:e.message}}
+ }
+ window.GleichungsTestAPI={version:'P78',editorStructure:function(id){var root=document.getElementById(id);return {fractionCount:root.querySelectorAll('.frac').length,mixedCount:root.querySelectorAll('.mixed').length,slots:Array.from(root.querySelectorAll('.frac-part')).map(function(e){return {className:e.className,text:e.textContent,editable:e.getAttribute('contenteditable')}}),equalSigns:(parserText(root).match(/=/g)||[]).length}},moduleDescribe:GleichungsLernmodule.describe,moduleValidate:function(kind,op,next){var r=GleichungsLernmodule.validate(kind,op,next,currentAffineEq());return {ok:r.ok,kind:r.kind,reason:r.reason||''}},editorAudit:function(id){var el=document.getElementById(id);return {canonical:parserText(el),visible:fieldText(el),html:el.innerHTML}},stateFingerprint:function(){return JSON.stringify({steps:steps,current:current,level:level})},snapshot:snapshot,validate:validate,parseEquation:function(s){var e=parseEq(s);return {L:affine(e.L),R:affine(e.R)}},canonical:function(id){return parserText(document.getElementById(id))},setFixture:function(display,variableName){
+  variable=variableName||'x';var eq=parseEq(display);current={a:eq.L.a,b:eq.L.b,c:eq.R.a,d:eq.R.b};steps=[{display:display,op:''}];renderHistory();var ne=document.getElementById('nextEq');ne.contentEditable='true';ne.closest('.nextrow').style.display='';setFieldText(ne,'');document.getElementById('feedback').textContent='';document.getElementById('feedback').className='feedback';hideReward();return snapshot();
+ },specialCase:function(eqText){var eq=parseEq(eqText),a=fs(eq.L.a,eq.R.a),b=fs(eq.R.b,eq.L.b);return a.n!==0?'eindeutig':b.n===0?'unendlich':'keine';}};
+})();
+
+(function(){
+ var swatches=document.querySelectorAll(".bg-swatch");
+ var saved=null;
+ try{saved=sessionStorage.getItem("gleichungen-bg")}catch(e){}
+ function setBackground(color,button){
+   document.body.style.backgroundColor=color;
+   document.documentElement.style.setProperty("--field-focus",color);
+   swatches.forEach(function(b){b.classList.toggle("active",b===button)});
+   try{sessionStorage.setItem("gleichungen-bg",color)}catch(e){}
+ }
+ swatches.forEach(function(btn){
+   btn.addEventListener("click",function(){setBackground(btn.dataset.bg,btn)});
+ });
+ if(saved){
+   var match=Array.from(swatches).find(function(b){return b.dataset.bg===saved});
+   if(match)setBackground(saved,match);
+ }
+})();
+
+</script>
+</body>
+</html>

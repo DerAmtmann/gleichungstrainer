@@ -1,0 +1,396 @@
+{
+  "umgebung": {
+    "lauf": "lauf-03-gezielt-ML-0.1.2",
+    "datum": "2026-11-26T19:07:18.976Z",
+    "dauerS": 68,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.111.4",
+      "vergleich": [
+        "0.107.1",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "webkit",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 5,
+      "pass": 2,
+      "fail": 3,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "art": "SIMULIERT (Emulation, kein reales Gerät)",
+      "gesamt": 5,
+      "pass": 2,
+      "fail": 3,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 5,
+      "pass": 4,
+      "fail": 1,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 5,
+      "pass": 4,
+      "fail": 1,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 5,
+      "pass": 1,
+      "fail": 4,
+      "flaky": 0,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 5047,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 5077,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 3155,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 7304,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 5565,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "FAIL",
+      "dauerMs": 7761,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit/error-context.md",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "FAIL",
+      "dauerMs": 6724,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14/error-context.md",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14/trace.zip"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 3528,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 11593,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "FAIL",
+      "dauerMs": 8199,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1/error-context.md",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit-ml0-107-1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "FAIL",
+      "dauerMs": 6457,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "FAIL",
+      "dauerMs": 5359,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14/trace.zip"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 3742,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 9929,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "FAIL",
+      "dauerMs": 3980,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit-ml0-107-1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "FAIL",
+      "dauerMs": 8394,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "FAIL",
+      "dauerMs": 7433,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14/trace.zip"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 2455,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chromium-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 12411,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-firefox-ml0-107-1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "FAIL",
+      "dauerMs": 7262,
+      "fehler": "Error: Keine JavaScript-Seitenfehler  expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 6",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit-ml0-107-1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 4908,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 3207,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "FAIL",
+      "dauerMs": 9097,
+      "fehler": "Error: expect(locator).toHaveText(expected) failed  Locator:  locator('#active') Expected: \"B\" Received: \"A\" Timeout:  7000ms",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium-ml0-107-1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "firefox-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "FAIL",
+      "dauerMs": 13383,
+      "fehler": "Error: expect(locator).toHaveText(expected) failed  Locator:  locator('#active') Expected: \"B\" Received: \"A\" Timeout:  7000ms",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox-ml0-107-1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "webkit-ml0.107.1",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "FAIL",
+      "dauerMs": 11098,
+      "fehler": "Error: expect(locator).toHaveText(expected) failed  Locator:  locator('#active') Expected: \"B\" Received: \"A\" Timeout:  7000ms",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit-ml0-107-1/trace.zip"
+      ]
+    }
+  ]
+}

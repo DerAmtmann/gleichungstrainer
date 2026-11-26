@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MathLive – Eingabelabor ML-0.1.1</title>
+<!--
+  ML-0.1.1 – abgeleitet aus 02_Entwicklung/MathLive-Test-ML-0.1.0.html (Original unverändert).
+  Änderungen gegenüber ML-0.1.0 siehe dokumentation/AENDERUNGSPROTOKOLL.md.
+-->
+<style>
+*{box-sizing:border-box}body{font:16px system-ui,sans-serif;background:#eef0f5;color:#182234;margin:0}main{max-width:850px;margin:auto;padding:16px}h1{font-size:1.65rem;margin:0}h2{font-size:1.1rem}section{background:white;border:1px solid #d5dae2;border-radius:12px;padding:16px;margin:12px 0}label{display:block;margin:12px 0 5px;font-size:.9rem}math-field{display:block;width:100%;min-height:58px;border:1px solid #aab4c2;border-radius:6px;padding:8px;font-size:1.5rem;overflow:auto;--caret-color:#245a94}math-field.active{outline:2px solid #497da7}math-field::part(virtual-keyboard-toggle),math-field::part(menu-toggle){display:none}.keyboard{display:grid;grid-template-columns:3fr .85fr 4fr;max-width:540px;margin:auto}.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #222;border-left:1px solid #222}.right{grid-template-columns:repeat(4,minmax(0,1fr))}.key{font:1.25rem Georgia,serif;background:white;color:#111;border:0;border-right:1px solid #222;border-bottom:1px solid #222;min-height:48px;cursor:pointer;touch-action:manipulation;padding:0}.key:active{background:#dce8f4}.key:focus-visible{outline:3px solid #497da7;outline-offset:-3px}.wide{grid-column:span 2}.gap{background:repeating-linear-gradient(to bottom,transparent 0 47px,#aaa 47px 48px);opacity:.45}.frac{display:inline-grid;vertical-align:middle;gap:2px;font-size:.65em}.frac span:first-child{border-bottom:1px solid;padding-bottom:2px}.root{white-space:nowrap}.root span{border-top:1px solid;font-size:.65em}button,select{font:inherit} .controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.controls button,select{padding:8px;border:1px solid #aab4c2;border-radius:6px;background:white;color:inherit}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f3f7;padding:10px;border-radius:6px;min-height:36px}#status{font-weight:600}#log{max-height:180px;overflow:auto}small{color:#526174}button:disabled{opacity:.5} @media(max-width:420px){main{padding:8px}section{padding:10px}.key{min-height:48px}.keyboard{grid-template-columns:3fr .45fr 4fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>MathLive – Eingabelabor</h1>
+<small>ML-0.1.1 · Phase 4.2 · Technischer Prototyp</small>
+<p id="status" role="status">MathLive wird geladen …</p>
+<section>
+<h2>Mathematische Eingabefelder</h2>
+<label for="a">A – Umformungsoperation</label><math-field id="a" aria-label="Umformungsoperation"></math-field>
+<label for="b">B – Gleichung</label><math-field id="b" aria-label="Gleichung"></math-field>
+<label for="c">C – Allgemeine mathematische Eingabe</label><math-field id="c" aria-label="Allgemeine mathematische Eingabe"></math-field>
+<label for="d">D – Lösungsmenge</label><math-field id="d" aria-label="Lösungsmenge"></math-field>
+</section>
+<section>
+<h2>Virtuelle Tastatur</h2>
+<div class="keyboard"><div class="keys" id="left"></div><div class="gap" aria-hidden="true"></div><div class="keys right" id="right"></div></div>
+<p><small>⚡ fügt ∅ ein. 🔙 löscht rückwärts. Die Wurzel ist hier zu Testzwecken verfügbar.</small></p>
+</section>
+<section>
+<h2>Technischer Diagnosebereich</h2>
+<div>MathLive: <span id="version">–</span></div>
+<div>Aktives Feld: <strong id="active">–</strong></div>
+<label>LaTeX-Ausgabe</label><pre id="latex"></pre>
+<div class="controls">
+<select id="sample" aria-label="Testausdruck"><option value="0">Bruchgleichung</option><option value="1">Verschachtelter Bruch</option><option value="2">Wurzel und Potenz</option><option value="3">Dezimalzahl</option><option value="4">Leere Menge</option><option value="5">Reelle Zahlen</option></select>
+<button id="load">Testausdruck laden</button><button id="clear">Aktives Feld leeren</button><button id="reset">Alle Felder leeren</button><button id="copy">Diagnose kopieren</button>
+</div>
+<label>Ereignisprotokoll</label><pre id="log" aria-live="off"></pre>
+</section>
+<small>MathLive wird lokal vom Projektserver geladen (fest versioniert). Keine mathematische Bewertung.</small>
+</main>
+<script type="module">
+// Fest versionierte, lokal installierte MathLive-Versionen (siehe package.json / package-lock.json).
+const ML_VERSIONEN = { '0.111.4': '/vendor/mathlive/0.111.4/mathlive.min.js', '0.107.1': '/vendor/mathlive/0.107.1/mathlive.min.js', '0.101.0': '/vendor/mathlive/0.101.0/mathlive.min.js' };
+const ML_STANDARD = '0.111.4';
+const gewuenscht = new URLSearchParams(location.search).get('ml') || ML_STANDARD;
+const mlSrc = ML_VERSIONEN[gewuenscht];
+
+const $=id=>document.getElementById(id);const fields=['a','b','c','d'].map($);let active=null,ready=false;const events=[];function log(s){events.unshift(new Date().toLocaleTimeString('de-DE')+' '+s);events.length=Math.min(events.length,40);$('log').textContent=events.join('\n')}function refresh(){ $('active').textContent=active?active.id.toUpperCase():'–';$('latex').textContent=active?.value??'';fields.forEach(f=>f.classList.toggle('active',f===active))}function activate(f){active=f;refresh()}const adapter={focus(){active?.focus()},insert(value){active?.insert(value,{selectionMode:'placeholder'})},command(cmd){active?.executeCommand(cmd)},set(value){if(active)active.value=value}};
+const left=['7','8','9','4','5','6','1','2','3',['🔙','deleteBackward','Rücktaste'],'0',','];const right=['+','−','·','÷','(',')',['<span class="frac"><span>⬚</span><span>⬚</span></span>','\\frac{#0}{#?}','Bruch'],['<span class="root">√<span>⬚</span></span>','\\sqrt{#0}','Wurzel'],'x','y','z','T',['ℝ','\\mathbb{R}','Reelle Zahlen'],['⚡','\\varnothing','Leere Menge'],'='];const map={'−':'-','·':'\\cdot','÷':'\\div',',':'{,}'};function makeKeys(id,keys){for(const k of keys){const [label,value,name]=Array.isArray(k)?k:[k,map[k]??k,k];const b=document.createElement('button');b.type='button';b.className='key'+(label==='='?' wide':'');b.innerHTML=label;b.setAttribute('aria-label',name);b.disabled=true;b.addEventListener('pointerdown',e=>e.preventDefault());b.addEventListener('click',()=>{if(!ready||!active)return;adapter.focus();if(value==='deleteBackward')adapter.command(value);else adapter.insert(value);refresh();log('Taste '+name)});$(id).append(b)}}makeKeys('left',left);makeKeys('right',right);
+const samples=['\\frac{3x+2}{5}=7','\\frac{1}{\\frac{2}{3}}','\\sqrt{x+1}+x^2','2{,}75x=5{,}5','\\varnothing','\\mathbb{R}'];const controls=['load','clear','reset','copy'];controls.forEach(id=>$(id).disabled=true);$('load').onclick=()=>{adapter.set(samples[Number($('sample').value)]);adapter.focus();refresh();log('Testausdruck geladen')};$('clear').onclick=()=>{adapter.set('');adapter.focus();refresh();log('Aktives Feld geleert')};$('reset').onclick=()=>{fields.forEach(f=>f.value='');adapter.focus();refresh();log('Alle Felder geleert')};$('copy').onclick=async()=>{const text='ML-0.1.1 / MathLive '+$('version').textContent+'\n'+fields.map(f=>f.id.toUpperCase()+': '+f.value).join('\n')+'\n'+events.join('\n');try{await navigator.clipboard.writeText(text);log('Diagnose kopiert')}catch{const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();log(ok?'Diagnose kopiert':'Kopieren fehlgeschlagen – Protokoll manuell markieren')}};
+try{if(!mlSrc)throw new Error('Unbekannte MathLive-Version: '+gewuenscht);const script=document.createElement('script');script.src=mlSrc;await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=()=>reject(new Error('Skript nicht ladbar: '+mlSrc));document.head.append(script);setTimeout(()=>reject(new Error('Zeitüberschreitung')),15000)});await Promise.race([customElements.whenDefined('math-field'),new Promise((_,reject)=>setTimeout(()=>reject(new Error('MathLive nicht registriert')),10000))]);const MFE=customElements.get('math-field');$('version').textContent=MFE.version+(MFE.version===gewuenscht?' (festgelegt)':' (ABWEICHUNG, erwartet '+gewuenscht+')');for(const f of fields){f.mathVirtualKeyboardPolicy='manual';f.smartFence=false;f.addEventListener('focusin',()=>{activate(f);log('Fokus '+f.id.toUpperCase())});f.addEventListener('pointerdown',()=>activate(f));f.addEventListener('input',()=>{refresh();log('Eingabe '+f.id.toUpperCase()+': '+f.value)});f.addEventListener('keydown',e=>{if(e.key===','){e.preventDefault();f.insert('{,}')}})}ready=true;activate(fields[1]);document.querySelectorAll('.key').forEach(b=>b.disabled=false);controls.forEach(id=>$(id).disabled=false);$('status').textContent='MathLive bereit – Eingabefeld auswählen.';log('MathLive geladen')}catch(e){$('status').textContent='MathLive konnte nicht geladen werden. Seite neu laden; bei wiederholtem Fehler Diagnose kopieren.';log(String(e))}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "gleichungstrainer-mathlive",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Linearer Gleichungstrainer P78/B201 – Neuentwicklung mit MathLive (Phase 4.2: Eingabelabor und Testinfrastruktur)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "serve": "node tools/server.mjs",
+    "test:integritaet": "node tools/pruefe-originale.mjs",
+    "test:eingabe": "playwright test",
+    "test:eingabe:chromium": "playwright test --project=chromium",
+    "bericht": "node tools/bericht.mjs",
+    "test": "npm run test:integritaet && playwright test; node tools/bericht.mjs"
+  },
+  "dependencies": {
+    "mathlive": "0.107.1",
+    "mathlive-0101": "npm:mathlive@0.101.0",
+    "mathlive-0111": "npm:mathlive@0.111.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}
