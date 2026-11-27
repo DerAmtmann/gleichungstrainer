@@ -53,6 +53,18 @@ const AUSWAHL = {
 const gewaehlt = { standard: ['iphone', 'ipad', 'android'], iphone: ['iphone'], ipad: ['ipad'], android: ['android'] }[process.env.GERAETE || 'standard'];
 if (!gewaehlt) throw new Error(`Unbekannte Geräteauswahl ${process.env.GERAETE}`);
 
+// 0) Diagnose der Kontosperre (nur lesend, kostenlos): gleiche Anfrage an zwei Regionen. Ein „explicit deny in a
+//    service control policy“ nur außerhalb der Heimatregion belegt die Regionsbindung des Kontos.
+if (process.env.REGIONSDIAGNOSE) {
+  for (const r of ['eu-north-1', 'us-west-2']) {
+    let ergebnis;
+    try { execFileSync('aws', ['ec2', 'describe-regions', '--region', r, '--output', 'json'], { encoding: 'utf8', stdio: 'pipe' }); ergebnis = 'erlaubt'; }
+    catch (e) { const t = String(e.stderr || e.message); ergebnis = /service control policy/i.test(t) ? 'GESPERRT durch Service Control Policy (Konto/Region)' : /no identity-based policy|not authorized/i.test(t) ? 'nur durch fehlende IAM-Berechtigung verweigert (Region selbst offen)' : t.replace(/\b\d{12}\b/g, '************').slice(0, 300); }
+    melde('notice', `Region ${r}`, ergebnis);
+  }
+  process.exit(0);
+}
+
 // 1) Kostenschutz
 const konto = aws('get-account-settings').accountSettings || {};
 const frei = konto.trialMinutes?.remaining ?? 0;
