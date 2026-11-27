@@ -58,6 +58,29 @@ before(async () => {
 
 after(async () => { await d?.quit(); server?.kill(); });
 
+// Diagnose (besteht immer): misst, was nach Antippen eines Feldes und einer Taste geschieht. Ausgabe als
+// „# Diagnose“-Zeile im Protokoll (CI: Annotation). Dient der Einordnung von Befunden unter iOS.
+test('W00 Diagnose: Fokus, sichtbarer Bereich, Zeitverlauf einer Taste', async () => {
+  await leeren();
+  const vorher = await d.executeScript('return [innerHeight, Math.round(visualViewport ? visualViewport.height : -1)]');
+  await d.findElement(By.css('math-field#c')).click();
+  await warte(400);
+  const nachFeld = await d.executeScript(`
+    const t = document.querySelector('button.key[aria-label="7"]'); t.scrollIntoView({ block: 'center' });
+    const r = t.getBoundingClientRect();
+    const oben = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    return { aktiv: document.activeElement && (document.activeElement.id || document.activeElement.tagName),
+      fokusC: document.getElementById('c').hasFocus(), innerHeight: innerHeight,
+      visualViewport: Math.round(visualViewport ? visualViewport.height : -1),
+      taste7: { y: Math.round(r.top), h: Math.round(r.height), sichtbar: r.top >= 0 && r.bottom <= innerHeight },
+      anPositionTaste7: oben ? (oben.getAttribute('aria-label') || oben.id || oben.tagName) : null };`);
+  await d.findElement(By.css('button.key[aria-label="7"]')).click();
+  const zeitverlauf = {};
+  let t = 0;
+  for (const ms of [0, 100, 500, 1500]) { await warte(ms - t); t = ms; zeitverlauf[`${ms}ms`] = await wert('c'); }
+  console.log(`# Diagnose ${ZIEL}: ${JSON.stringify({ vorher, nachFeld, zeitverlauf })}`);
+});
+
 test('W01 MathLive geladen, festgelegte Version, 27 Tasten', async () => {
   assert.match(await d.findElement(By.id('status')).getText(), /bereit/);
   assert.equal(await d.executeScript("return customElements.get('math-field').version"), '0.107.1');

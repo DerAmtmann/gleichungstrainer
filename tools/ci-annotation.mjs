@@ -11,6 +11,8 @@ const bilanz = `bestanden ${zahl('pass')}, fehlgeschlagen ${zahl('fail')}`;
 // Eigenschaften einer GitHub-Annotation: Zeilenumbrüche als %0A, Prozent als %25
 const kodiere = (s) => s.replace(/%/g, '%25').replace(/\r/g, '').replace(/\n/g, '%0A');
 
+for (const z of zeilen.filter((z) => /^\s*# Diagnose /.test(z))) console.log(`::notice title=Diagnose ${ziel}::${kodiere(z.trim())}`);
+
 if (rc === '0') {
   console.log(`::notice title=${ziel}::${kodiere(`${umgebung} – ${bilanz}`)}`);
 } else {
