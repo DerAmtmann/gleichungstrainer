@@ -16,7 +16,14 @@ if (rc === '0') {
 } else {
   const fehlgeschlagen = zeilen.filter((z) => /^\s*✖ W\d/.test(z)).map((z) => z.trim().replace(/\s*\([\d.]+ms\)$/, ''));
   const ursachen = [...new Set(zeilen.filter((z) => /(Error|error|Exception|Unable|not supported|No such|failed)/.test(z) && !/^\s+at /.test(z))
-    .map((z) => z.trim()))].slice(0, 6);
-  const text = [`${umgebung} – ${bilanz}`, ...fehlgeschlagen.slice(0, 10), '— Ursache:', ...ursachen].join('\n').slice(0, 3500);
+    .map((z) => z.trim()))].slice(0, 4);
+  // Bei Vergleichsfehlern die Werte zeigen: Diff-Zeilen (+ erhalten / - erwartet) bzw. actual/expected
+  const werte = [];
+  zeilen.forEach((z, i) => {
+    if (/^\s*✖ W\d/.test(z)) werte.push(z.trim().replace(/\s*\([\d.]+ms\)$/, ''));
+    else if (/^\s*[+-] /.test(z) || /^\s*(actual|expected):/.test(z) || /statt /.test(z)) werte.push('   ' + z.trim());
+  });
+  const text = [`${umgebung} – ${bilanz}`, '— Ursache:', ...ursachen, '— Werte (+ erhalten, - erwartet):', ...[...new Set(werte)].slice(0, 40)]
+    .join('\n').slice(0, 3800);
   console.log(`::error title=${ziel}::${kodiere(text)}`);
 }
