@@ -8,7 +8,7 @@ name: Browsertests
 on:
   push:
     branches: [main]
-    paths: ['labor/**', 'tests/**', 'tools/**', 'package.json', 'package-lock.json', 'playwright.config.js', '.github/workflows/**']
+    paths: ['labor/**', 'tests/**', 'tools/**', 'package.json', 'package-lock.json', 'playwright*.config.js', '.github/workflows/**']
   workflow_dispatch:
 
 concurrency:
