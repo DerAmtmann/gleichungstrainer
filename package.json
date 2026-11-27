@@ -13,6 +13,9 @@
     "test:eingabe": "playwright test",
     "test:eingabe:chromium": "playwright test --project=chromium",
     "bericht": "node tools/bericht.mjs",
+    "android:start": "node tools/android.mjs start",
+    "android:stop": "node tools/android.mjs stop",
+    "test:android": "playwright test -c playwright.android.config.js",
     "test:webdriver": "node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/",
     "test": "npm run test:integritaet && playwright test; node tools/bericht.mjs"
   },

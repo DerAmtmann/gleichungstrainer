@@ -76,7 +76,31 @@ export class Labor {
   }
 }
 
-export const test = base.extend({
+// Android-Emulator (playwright.android.config.js setzt PW_ANDROID=1): Der Browserkontext ist das
+// ECHTE Chrome für Android im Emulator, gesteuert über adb (Playwright _android, experimentell).
+// Die Desktop-Browser werden dann nicht gestartet. Mit ANDROID_SERIAL wählbar, wenn mehrere Geräte hängen.
+const basis = !process.env.PW_ANDROID ? base : base.extend({
+  androidGeraet: [async ({}, use) => {
+    const { _android } = await import('playwright-core');
+    const geraete = await _android.devices();
+    const g = geraete.find((x) => !process.env.ANDROID_SERIAL || x.serial() === process.env.ANDROID_SERIAL);
+    if (!g) throw new Error('Kein Android-Gerät/Emulator über adb erreichbar');
+    // Der Laborserver läuft auf dem PC; adb reverse macht ihn im Gerät unter 127.0.0.1 erreichbar.
+    const { execFileSync } = await import('node:child_process');
+    const adb = process.env.ANDROID_HOME ? `${process.env.ANDROID_HOME}/platform-tools/adb` : 'adb';
+    const port = process.env.PORT || '8178';
+    execFileSync(adb, ['-s', g.serial(), 'reverse', `tcp:${port}`, `tcp:${port}`]);
+    await use(g);
+    await g.close();
+  }, { scope: 'worker' }],
+  context: async ({ androidGeraet, baseURL, locale, hasTouch }, use) => {
+    const ctx = await androidGeraet.launchBrowser({ baseURL, locale, hasTouch });
+    await use(ctx);
+    await ctx.close();
+  },
+});
+
+export const test = basis.extend({
   // ML_VERSION (Umgebungsvariable) erlaubt gezielte Vergleichsläufe, ohne die Konfiguration zu ändern.
   mlVersion: [process.env.ML_VERSION || ML_STANDARD, { option: true }],
 
