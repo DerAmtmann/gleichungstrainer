@@ -20,6 +20,13 @@ const AUS = 'berichte/geraete';
 const warte = (ms) => new Promise((r) => setTimeout(r, ms));
 const melde = (art, titel, text) => console.log(`::${art} title=${titel}::${String(text).replace(/%/g, '%25').replace(/\r?\n/g, '%0A')}`);
 
+// Fehler sichtbar machen (öffentliche Annotation), Kontonummern (12 Ziffern) geschwärzt
+process.on('uncaughtException', (e) => {
+  const text = `${e.stderr || ''} ${e.message || e}`.replace(/\b\d{12}\b/g, '************').slice(0, 1500);
+  melde('error', 'AWS', text);
+  process.exit(1);
+});
+
 function aws(...args) {
   const out = execFileSync('aws', ['devicefarm', ...args, '--region', REGION, '--output', 'json'], { encoding: 'utf8', maxBuffer: 64 << 20 });
   return out.trim() ? JSON.parse(out) : {};
