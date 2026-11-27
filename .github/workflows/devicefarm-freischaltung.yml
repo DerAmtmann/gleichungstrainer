@@ -1,0 +1,86 @@
+# Wartet auf die Freischaltung von AWS Device Farm (Support-Fall 2026-11-28) – ohne Zutun des Auftraggebers.
+# Täglich: prüft nur lesend, ob Device Farm erreichbar ist (kostenlos). Ist es freigeschaltet und wurde noch kein
+# Freischaltungs-Lauf gemeldet, startet einmalig der Standard-Gerätetest (Kostenschutz wie im Gerätetest-Workflow:
+# nur innerhalb der Freiminuten) und legt eine GitHub-Meldung (Issue) mit den Ergebnissen an → E-Mail an den Inhaber.
+name: Device-Farm-Freischaltung (täglich)
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+  # Änderung an dieser Datei: sofort einmal prüfen
+  push:
+    branches: [main]
+    paths: ['.github/workflows/devicefarm-freischaltung.yml']
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: geraetetest
+  cancel-in-progress: false
+
+env:
+  TITEL: 'Gerätetest auf echten Geräten: AWS Device Farm freigeschaltet – Ergebnisse'
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: us-west-2
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Schon gemeldet?
+        id: gemeldet
+        run: |
+          n=$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search "in:title \"$TITEL\"" --json number --jq length)
+          echo "anzahl=$n" >> "$GITHUB_OUTPUT"
+          [ "$n" -gt 0 ] && echo "::notice title=Freischaltung::Bereits gemeldet – nichts zu tun." || true
+      - name: Device Farm erreichbar? (nur lesend, kostenlos)
+        id: zugang
+        if: steps.gemeldet.outputs.anzahl == '0'
+        run: |
+          if aws devicefarm get-account-settings --region us-west-2 --output json > konto.json 2> fehler.txt; then
+            echo "frei=ja" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Freischaltung::Device Farm ist freigeschaltet – Gerätetest startet."
+          else
+            echo "frei=nein" >> "$GITHUB_OUTPUT"
+            grep -qi "service control policy" fehler.txt && echo "::notice title=Freischaltung::Noch gesperrt (Service Control Policy) – nächste Prüfung morgen." \
+              || echo "::warning title=Freischaltung::$(sed -E 's/[0-9]{12}/************/g' fehler.txt | head -c 400)"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.zugang.outputs.frei == 'ja'
+      - uses: actions/setup-node@v4
+        if: steps.zugang.outputs.frei == 'ja'
+        with: { node-version: 24 }
+      - name: Gerätetest (Standard, nur innerhalb der Freiminuten)
+        id: test
+        if: steps.zugang.outputs.frei == 'ja'
+        continue-on-error: true
+        run: |
+          npm ci --prefix geraetetest --no-audit --no-fund
+          node tools/baue-geraetepaket.mjs
+          KOSTEN_ERLAUBT=nein GERAETE=standard ZEITLIMIT_MIN=12 node tools/devicefarm.mjs 2>&1 | tee ausgabe.txt
+          exit ${PIPESTATUS[0]}
+      - name: Ergebnis als GitHub-Meldung (E-Mail an den Inhaber)
+        if: steps.zugang.outputs.frei == 'ja'
+        run: |
+          {
+            echo "AWS Device Farm ist für das Projekt freigeschaltet. Der Standard-Gerätetest (iPhone, iPad, Android; echte Touch-Bedienung) ist automatisch gelaufen."
+            echo
+            echo "Gesamtergebnis: **${{ steps.test.outcome == 'success' && 'alle Geräte bestanden' || 'mindestens ein Gerät mit Befund – Auswertung folgt' }}**"
+            echo
+            echo '```'
+            grep -E '^::(notice|error|warning)' ausgabe.txt | sed -E 's/^::(notice|error|warning) title=([^:]*)::/[\1] \2: /; s/%0A/\n    /g; s/%25/%/g'
+            echo '```'
+            echo
+            echo "Lauf: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > meldung.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITEL" --body-file meldung.md
+      - if: steps.zugang.outputs.frei == 'ja'
+        uses: actions/upload-artifact@v4
+        with: { name: geraetetest-freischaltung, path: berichte/geraete, retention-days: 30 }
