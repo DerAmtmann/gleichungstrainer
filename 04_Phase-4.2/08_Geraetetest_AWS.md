@@ -47,3 +47,9 @@ Danach Bescheid geben („Schritte erledigt“) – **ohne** die Schlüssel zu n
 
 ## Widerruf
 Zugang jederzeit löschbar: IAM → Users → `gleichungstrainer-geraetetest` → Access key deaktivieren/löschen; GitHub-Secrets löschen.
+
+## Befund 2026-11-27: Kontosperre im AWS-„Free plan“
+- Erster Start (`geraetetest-2026-11-27-1/-2`): Abbruch vor jedem Gerätestart mit `AccessDeniedException … devicefarm:GetAccountSettings … explicit deny in a service control policy`. Keine Kosten, keine Minuten verbraucht.
+- Konto: neues AWS-Konto im **kostenlosen Tarif** (120 USD Guthaben, 6 Monate), als Projekt mit Heimatregion eu-north-1 (Stockholm).
+- Regionsdiagnose (`geraetetest-diagnose-1`, nur lesend): Anfragen an eu-north-1 **und** us-west-2 werden nur wegen fehlender IAM-Berechtigung abgelehnt, **nicht** durch die Kontosperre → die Region ist offen; die Sperre gilt dem Dienst **Device Farm** selbst.
+- Folgerung: Im Free plan ist Device Farm nicht freigeschaltet (AWS: Free plan „Limited to select services only“, https://aws.amazon.com/free/). Nutzung erst nach Wechsel in den „Paid plan“ – **Entscheidung des Auftraggebers**.
