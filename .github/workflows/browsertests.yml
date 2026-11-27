@@ -10,6 +10,10 @@ on:
     branches: [main]
     paths: ['labor/**', 'tests/**', 'tools/**', 'package.json', 'package-lock.json', 'playwright*.config.js', '.github/workflows/**']
   workflow_dispatch:
+  # Wöchentlich (Montag 05:17 UTC): erkennt Störungen durch neue Browser-/Betriebssystemversionen,
+  # auch wenn am Trainer nichts geändert wurde.
+  schedule:
+    - cron: '17 5 * * 1'
 
 concurrency:
   group: browsertests-${{ github.ref }}
