@@ -1,0 +1,17 @@
+{
+  "name": "gleichungstrainer-geraetetest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Eingabetests auf realen Geräten (AWS Device Farm, Appium): echte Touch-Bedienung in Safari (iOS/iPadOS) und Chrome (Android)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 --test-reporter=spec geraete.test.mjs"
+  },
+  "dependencies": {
+    "webdriverio": "9.33.1"
+  },
+  "bundleDependencies": [
+    "webdriverio"
+  ]
+}

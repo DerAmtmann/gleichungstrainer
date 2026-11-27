@@ -10,3 +10,6 @@ playwright-report/
 .env
 .env.*
 *.local.json
+_site/
+berichte/geraetepaket/
+berichte/geraete/

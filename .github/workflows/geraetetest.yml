@@ -1,0 +1,65 @@
+# Tests auf REALEN Geräten (AWS Device Farm) – startet NUR manuell (Actions → „Gerätetest“ → Run workflow).
+# Kosten: nutzt die einmaligen 1.000 Freiminuten. Das Skript bricht vor dem Start ab, wenn die Freiminuten
+# für den ungünstigsten Fall nicht reichen – Kosten nur mit ausdrücklicher Eingabe kosten_erlaubt = ja.
+# Zugangsdaten: Repository-Secrets AWS_ACCESS_KEY_ID und AWS_SECRET_ACCESS_KEY (IAM-Benutzer nur mit Device-Farm-Rechten).
+name: Gerätetest (reale Geräte, manuell)
+
+on:
+  # Start durch Hochladen einer Markierung „geraetetest-…“ (Standardauswahl, nie kostenpflichtig) ...
+  push:
+    tags: ['geraetetest-*']
+  # ... oder manuell mit Auswahl
+  workflow_dispatch:
+    inputs:
+      geraete:
+        description: 'Geräte: standard (iPhone + iPad + Android) | iphone | ipad | android'
+        default: standard
+        type: choice
+        options: [standard, iphone, ipad, android]
+      zeitlimit_min:
+        description: 'Zeitlimit je Gerät in Minuten (Obergrenze der Abrechnung)'
+        default: '12'
+      kosten_erlaubt:
+        description: 'Kostenpflichtige Minuten zulassen, falls Freiminuten nicht reichen (nur nach Freigabe des Auftraggebers)'
+        default: nein
+        type: choice
+        options: [nein, ja]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: geraetetest
+  cancel-in-progress: false
+
+jobs:
+  device-farm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: us-west-2
+      GERAETE: ${{ inputs.geraete || 'standard' }}
+      ZEITLIMIT_MIN: ${{ inputs.zeitlimit_min || '12' }}
+      # Kosten nur bei manuellem Start mit ausdrücklicher Auswahl „ja“, nie bei Markierungs-Start
+      KOSTEN_ERLAUBT: ${{ github.event_name == 'workflow_dispatch' && inputs.kosten_erlaubt || 'nein' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Zugangsdaten vorhanden?
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error title=Zugang::Repository-Secrets AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY fehlen"; exit 1; fi
+      - name: Testkopie erreichbar?
+        run: curl --silent --fail --output /dev/null https://deramtmann.github.io/gleichungstrainer/labor/ML-0.1.3/ || { echo "::error title=Pages::Testkopie auf GitHub Pages nicht erreichbar"; exit 1; }
+      - name: Testpaket bauen
+        run: |
+          npm ci --prefix geraetetest --no-audit --no-fund
+          node tools/baue-geraetepaket.mjs
+      - name: Gerätetest auf AWS Device Farm
+        run: node tools/devicefarm.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: geraetetest-ergebnisse, path: berichte/geraete, retention-days: 30 }

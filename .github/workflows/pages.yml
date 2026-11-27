@@ -1,0 +1,45 @@
+# Veröffentlicht eine Testkopie des Eingabelabors auf GitHub Pages
+# (https://deramtmann.github.io/gleichungstrainer/) – öffentliche Adresse für Tests auf realen Geräten.
+# Kostenlos für öffentliche Repositories. Voraussetzung (einmalig durch den Auftraggeber):
+# Repository → Settings → Pages → Source: „GitHub Actions“.
+name: Pages (Labor-Testkopie)
+
+on:
+  push:
+    branches: [main]
+    paths: ['labor/**', 'tools/baue-pages.mjs', 'package-lock.json', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bauen-und-veroeffentlichen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run test:integritaet
+      - name: Testkopie bauen und unter dem Unterpfad prüfen
+        run: |
+          node tools/baue-pages.mjs --basis=/gleichungstrainer --ziel=_site --serve=8179 &
+          sleep 2
+          # Google Chrome ist auf ubuntu-latest vorinstalliert; selenium-manager besorgt den passenden Treiber
+          PORT=8179 SERVER_LAEUFT=1 LABOR_URL=/gleichungstrainer/labor/ML-0.1.3/ ZIEL=chrome \
+            node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/kern.test.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

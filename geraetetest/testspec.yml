@@ -1,0 +1,85 @@
+# AWS Device Farm – Testspezifikation (benutzerdefinierte Testumgebung) für die Gerätetests.
+# Aufbau nach den AWS-Beispielen „Appium (Both Platforms)“ (Node 24, Appium 3, vorsignierter WebDriverAgent).
+# Getestet wird die öffentliche Testkopie des Labors (GitHub Pages) in Safari (iOS/iPadOS) bzw. Chrome (Android).
+version: 0.1
+
+android_test_host: amazon_linux_2023
+ios_test_host: macos_tahoe
+
+phases:
+  install:
+    commands:
+      - devicefarm-cli use node 24
+      - devicefarm-cli use appium 3
+      - node --version
+      - appium --version
+      - export APPIUM_BASE_PATH=
+      # Testpaket: npm-pack-Archiv mit mitgelieferten Abhängigkeiten (bundleDependencies) auspacken
+      - cd $DEVICEFARM_TEST_PACKAGE_PATH
+      - tar -xzf *.tgz
+      - ls package
+
+  pre_test:
+    commands:
+      - |-
+        if [ $(echo $DEVICEFARM_DEVICE_PLATFORM_NAME | tr '[:upper:]' '[:lower:]') = "ios" ]; then
+          # Ab iOS 17 UDID unverändert; bis iOS 16 ohne Bindestriche (AWS-Beispiel)
+          if [ $(echo $DEVICEFARM_DEVICE_OS_VERSION | cut -d . -f 1) -le 16 ]; then
+            DEVICEFARM_DEVICE_UDID_FOR_APPIUM=$(echo $DEVICEFARM_DEVICE_UDID | tr -d "-")
+          else
+            DEVICEFARM_DEVICE_UDID_FOR_APPIUM=$DEVICEFARM_DEVICE_UDID
+          fi
+          appium --base-path=$APPIUM_BASE_PATH --log-timestamp \
+            --log-no-colors --relaxed-security --default-capabilities \
+            "{\"appium:deviceName\": \"$DEVICEFARM_DEVICE_NAME\", \
+            \"platformName\": \"iOS\", \
+            \"browserName\": \"Safari\", \
+            \"appium:udid\": \"$DEVICEFARM_DEVICE_UDID_FOR_APPIUM\", \
+            \"appium:platformVersion\": \"$DEVICEFARM_DEVICE_OS_VERSION\", \
+            \"appium:derivedDataPath\": \"$DEVICEFARM_APPIUM_WDA_DERIVED_DATA_PATH\", \
+            \"appium:usePrebuiltWDA\": true, \
+            \"appium:nativeWebTap\": true, \
+            \"appium:automationName\": \"XCUITest\"}" \
+            >> $DEVICEFARM_LOG_DIR/appium.log 2>&1 &
+        else
+          appium --base-path=$APPIUM_BASE_PATH --log-timestamp \
+            --log-no-colors --relaxed-security --default-capabilities \
+            "{\"appium:deviceName\": \"$DEVICEFARM_DEVICE_NAME\", \
+            \"platformName\": \"Android\", \
+            \"browserName\": \"Chrome\", \
+            \"appium:udid\": \"$DEVICEFARM_DEVICE_UDID\", \
+            \"appium:platformVersion\": \"$DEVICEFARM_DEVICE_OS_VERSION\", \
+            \"appium:chromedriverExecutableDir\": \"$DEVICEFARM_CHROMEDRIVER_EXECUTABLE_DIR\", \
+            \"appium:automationName\": \"UiAutomator2\"}" \
+            >> $DEVICEFARM_LOG_DIR/appium.log 2>&1 &
+        fi
+      - |-
+        appium_initialization_time=0;
+        until curl --silent --fail "http://0.0.0.0:4723${APPIUM_BASE_PATH}/status"; do
+          if [[ $appium_initialization_time -gt 60 ]]; then
+            echo "Appium wurde nicht innerhalb von 60 Sekunden bereit. Abbruch.";
+            exit 1;
+          fi;
+          appium_initialization_time=$((appium_initialization_time + 1));
+          echo "Warte auf Appium ($appium_initialization_time s) ...";
+          sleep 1;
+        done;
+
+  test:
+    commands:
+      - cd $DEVICEFARM_TEST_PACKAGE_PATH/package
+      - mkdir -p $DEVICEFARM_SCREENSHOT_PATH
+      - >-
+        BILDER=$DEVICEFARM_SCREENSHOT_PATH APPIUM_URL=http://127.0.0.1:4723
+        node --test --test-concurrency=1
+        --test-reporter=spec --test-reporter-destination=stdout
+        --test-reporter=junit --test-reporter-destination=$DEVICEFARM_LOG_DIR/junit.xml
+        geraete.test.mjs 2>&1 | tee $DEVICEFARM_LOG_DIR/test-ausgabe.txt;
+        exit ${PIPESTATUS[0]}
+
+  post_test:
+    commands:
+      - echo "Gerät $DEVICEFARM_DEVICE_NAME ($DEVICEFARM_DEVICE_PLATFORM_NAME $DEVICEFARM_DEVICE_OS_VERSION) fertig"
+
+artifacts:
+  - $DEVICEFARM_LOG_DIR
