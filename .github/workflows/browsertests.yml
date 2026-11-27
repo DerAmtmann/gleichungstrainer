@@ -75,16 +75,25 @@ jobs:
       - name: safaridriver aktivieren
         run: sudo safaridriver --enable
       - name: Umgebung
-        run: sw_vers; node --version; /Applications/Safari.app/Contents/MacOS/Safari --version 2>/dev/null || defaults read /Applications/Safari.app/Contents/Info CFBundleShortVersionString; xcrun simctl list devices available | grep -E 'iPhone|iPad' | head -6 || true
+        # Nur lesen, nichts starten (das Safari-Programm selbst würde den Schritt blockieren)
+        timeout-minutes: 5
+        run: |
+          sw_vers; node --version
+          echo "Safari $(defaults read /Applications/Safari.app/Contents/Info CFBundleShortVersionString)"
+          echo "::notice title=Umgebung::macOS $(sw_vers -productVersion), Safari $(defaults read /Applications/Safari.app/Contents/Info CFBundleShortVersionString), $(uname -m)"
+          xcrun simctl list devices available | grep -E 'iPhone|iPad' | head -6 || true
       - name: Safari (macOS, echt)
+        timeout-minutes: 8
         run: bash tools/ci-webdriver.sh safari
       - name: Safari im iPhone-Simulator (noch nicht verifiziert)
         if: always()
         continue-on-error: true
+        timeout-minutes: 12
         run: bash tools/ci-webdriver.sh safari-iphone-sim
       - name: Safari im iPad-Simulator (noch nicht verifiziert)
         if: always()
         continue-on-error: true
+        timeout-minutes: 12
         run: bash tools/ci-webdriver.sh safari-ipad-sim
       - if: always()
         uses: actions/upload-artifact@v4
