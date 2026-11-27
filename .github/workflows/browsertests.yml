@@ -88,13 +88,21 @@ jobs:
       - name: Safari im iPhone-Simulator (noch nicht verifiziert)
         if: always()
         continue-on-error: true
-        timeout-minutes: 12
-        run: bash tools/ci-webdriver.sh safari-iphone-sim
+        timeout-minutes: 15
+        run: |
+          export SIM_UDID=$(bash tools/ci-simulator.sh iPhone)
+          bash tools/ci-webdriver.sh safari-iphone-sim; rc=$?
+          xcrun simctl shutdown "$SIM_UDID" || true
+          exit $rc
       - name: Safari im iPad-Simulator (noch nicht verifiziert)
         if: always()
         continue-on-error: true
-        timeout-minutes: 12
-        run: bash tools/ci-webdriver.sh safari-ipad-sim
+        timeout-minutes: 15
+        run: |
+          export SIM_UDID=$(bash tools/ci-simulator.sh iPad)
+          bash tools/ci-webdriver.sh safari-ipad-sim; rc=$?
+          xcrun simctl shutdown "$SIM_UDID" || true
+          exit $rc
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: 'bericht-${{ matrix.mac }}', path: berichte/ci-macos, retention-days: 14 }

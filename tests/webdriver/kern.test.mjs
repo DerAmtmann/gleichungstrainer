@@ -20,9 +20,14 @@ function faehigkeiten() {
     case 'chrome': return { browserName: 'chrome' };
     case 'edge': return { browserName: 'MicrosoftEdge' };
     case 'safari': return { browserName: 'safari' };
-    // Apple safaridriver: Safari im Simulator (Xcode-Simulator muss installiert sein)
-    case 'safari-iphone-sim': return { browserName: 'safari', platformName: 'iOS', 'safari:useSimulator': true, 'safari:deviceType': 'iPhone' };
-    case 'safari-ipad-sim': return { browserName: 'safari', platformName: 'iOS', 'safari:useSimulator': true, 'safari:deviceType': 'iPad' };
+    // Apple safaridriver: Safari im Simulator (Xcode-Simulator muss installiert sein). SIM_UDID wählt ein
+    // bereits gestartetes Gerät (tools/ci-simulator.sh); sonst sucht safaridriver selbst (oft Zeitüberlauf).
+    case 'safari-iphone-sim':
+    case 'safari-ipad-sim': return {
+      browserName: 'safari', platformName: 'iOS', 'safari:useSimulator': true,
+      'safari:deviceType': ZIEL === 'safari-ipad-sim' ? 'iPad' : 'iPhone',
+      ...(process.env.SIM_UDID ? { 'safari:deviceUDID': process.env.SIM_UDID } : {}),
+    };
     default: throw new Error(`Unbekanntes ZIEL: ${ZIEL}`);
   }
 }
