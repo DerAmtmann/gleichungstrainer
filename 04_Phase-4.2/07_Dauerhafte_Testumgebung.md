@@ -14,6 +14,16 @@ Für höchstens 8 € im Monat gibt es kein Abo mit realen Geräten; das günsti
 | 3. GitHub Actions (Cloud) | **echtes Safari auf macOS**, **Safari im iOS-/iPadOS-Simulator** (laut Apple safaridriver vorgesehen, praktisch noch zu prüfen), **echtes Edge und Chrome auf Windows** | echte Browser auf echten Betriebssystemen; iOS als Simulator | 0 € bei öffentlichem Repository; privat: 12 $ Freikontingent/Monat (~190 macOS-Minuten). **Ohne hinterlegtes Zahlungsmittel wird die Nutzung beim Erreichen des Kontingents gesperrt, nicht berechnet** |
 | 4. Reale Geräte punktuell | echte iPhones/iPads/Android-Geräte, echte Touch-Bedienung | real | AWS Device Farm: 1.000 Minuten einmalig frei, danach 0,17 $/Minute. Budgetrahmen 8 €/Monat ≈ 45 Gerätminuten/Monat im Mittel. AWS-Budgetalarm bei 5 € einrichten. |
 
+## Umsetzungsstand (2026-11-26)
+| Baustein | Stand | Nachweis |
+|---|---|---|
+| git, Repository | eingerichtet, 2 Commits (lokal) | `git log` |
+| Echtes Edge 158 / Chrome 157 (lokal installiert) | in Playwright-Matrix, **168/168 bestanden** | `berichte/lauf-10-edge-chrome/` |
+| WebDriver-Kerntests (für Safari) | geschrieben, lokal in echtem Chrome und Edge **je 10/10 bestanden** | `npm run test:webdriver` |
+| GitHub-Actions-Workflow (Linux, Windows, macOS/Safari, iOS-Simulator) | geschrieben, **noch nie ausgeführt** – wartet auf GitHub-Repository | `.github/workflows/browsertests.yml` |
+| Android-Emulator | JDK 21 und Android-Kommandozeilenwerkzeuge unter `%USERPROFILE%\Android` installiert (nicht unter `AppData`: die als App-Paket installierte Claude-App wird dort von Windows in einen privaten Paketordner umgeleitet, den andere Programme nicht sehen); **wartet** auf Lizenzzustimmung (Android SDK) und Hypervisor-Aktivierung (Admin) | – |
+| AWS Device Farm | nicht begonnen (erst vor Schülerfreigabe) | – |
+
 ## Was dauerhaft bleibt
 - Eine gemeinsame Testsuite-Struktur, wiederverwendbar für alle Trainer (MathLive-Eingabe, Tastatur, Responsivität); trainerspezifische Fachtests getrennt.
 - Ein Befehl startet Stufen 1–2 lokal; Stufe 3 läuft automatisch bei jeder Änderung in GitHub; Stufe 4 nur auf ausdrückliche Freigabe vor einer Veröffentlichung.
