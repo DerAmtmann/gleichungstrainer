@@ -74,11 +74,20 @@ test('W00 Diagnose: Fokus, sichtbarer Bereich, Zeitverlauf einer Taste', async (
       visualViewport: Math.round(visualViewport ? visualViewport.height : -1),
       taste7: { y: Math.round(r.top), h: Math.round(r.height), sichtbar: r.top >= 0 && r.bottom <= innerHeight },
       anPositionTaste7: oben ? (oben.getAttribute('aria-label') || oben.id || oben.tagName) : null };`);
+  // Ereignisse an der Taste mitschreiben (nur beobachten, nichts verhindern)
+  await d.executeScript(`window.__ev = []; const t = document.querySelector('button.key[aria-label="7"]'); const t0 = performance.now();
+    for (const n of ['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup','click'])
+      t.addEventListener(n, (e) => window.__ev.push(n + (e.defaultPrevented ? '(verhindert)' : '') + '@' + Math.round(performance.now() - t0)), { passive: true });`);
   await d.findElement(By.css('button.key[aria-label="7"]')).click();
   const zeitverlauf = {};
   let t = 0;
   for (const ms of [0, 100, 500, 1500]) { await warte(ms - t); t = ms; zeitverlauf[`${ms}ms`] = await wert('c'); }
-  console.log(`# Diagnose ${ZIEL}: ${JSON.stringify({ vorher, nachFeld, zeitverlauf })}`);
+  const ereignisse = await d.executeScript('return window.__ev');
+  // Gegenprobe: Taste per Skript auslösen (umgeht die Touch-Verarbeitung) – wirkt die Eingabelogik selbst?
+  await leeren(); await d.executeScript("document.getElementById('c').focus()"); await warte(300);
+  await d.executeScript("document.querySelector('button.key[aria-label=\"8\"]').click()"); await warte(300);
+  const skriptKlick = await wert('c');
+  console.log(`# Diagnose ${ZIEL}: ${JSON.stringify({ vorher, nachFeld, zeitverlauf, ereignisseBeiTipp: ereignisse, skriptKlickTaste8: skriptKlick })}`);
 });
 
 test('W01 MathLive geladen, festgelegte Version, 27 Tasten', async () => {
