@@ -89,8 +89,10 @@ jobs:
         if: always()
         continue-on-error: true
         timeout-minutes: 15
+        shell: bash {0}   # ohne -e: jede Phase meldet ihr Ergebnis, auch nach einem Fehler
         run: |
-          export SIM_UDID=$(bash tools/ci-simulator.sh iPhone)
+          SIM_UDID=$(bash tools/ci-simulator.sh iPhone) || exit 1
+          export SIM_UDID
           bash tools/ci-webdriver.sh safari-iphone-sim; rc=$?
           xcrun simctl shutdown "$SIM_UDID" || true
           exit $rc
@@ -98,8 +100,10 @@ jobs:
         if: always()
         continue-on-error: true
         timeout-minutes: 15
+        shell: bash {0}   # ohne -e: jede Phase meldet ihr Ergebnis, auch nach einem Fehler
         run: |
-          export SIM_UDID=$(bash tools/ci-simulator.sh iPad)
+          SIM_UDID=$(bash tools/ci-simulator.sh iPad) || exit 1
+          export SIM_UDID
           bash tools/ci-webdriver.sh safari-ipad-sim; rc=$?
           xcrun simctl shutdown "$SIM_UDID" || true
           exit $rc

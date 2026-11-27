@@ -54,7 +54,7 @@ before(async () => {
     if (/bereit/.test(await d.findElement(By.id('status')).getText())) break;
     await warte(200);
   }
-});
+}, { timeout: 240_000 }); // Sitzungsaufbau (v. a. Simulator) darf nicht unbegrenzt hängen
 
 after(async () => { await d?.quit(); server?.kill(); });
 
