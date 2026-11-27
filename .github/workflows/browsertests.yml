@@ -85,7 +85,7 @@ jobs:
       - name: Safari (macOS, echt)
         timeout-minutes: 8
         run: bash tools/ci-webdriver.sh safari
-      - name: Safari im iPhone-Simulator (noch nicht verifiziert)
+      - name: Safari im iPhone-Simulator (nur Diagnose, Tipps im Simulator wirkungslos)
         if: always()
         continue-on-error: true
         timeout-minutes: 15
@@ -96,7 +96,7 @@ jobs:
           bash tools/ci-webdriver.sh safari-iphone-sim; rc=$?
           xcrun simctl shutdown "$SIM_UDID" || true
           exit $rc
-      - name: Safari im iPad-Simulator (noch nicht verifiziert)
+      - name: Safari im iPad-Simulator (nur Diagnose, Tipps im Simulator wirkungslos)
         if: always()
         continue-on-error: true
         timeout-minutes: 15
