@@ -17,7 +17,8 @@ const REAKTION_MS = 150;
 
 function faehigkeiten() {
   switch (ZIEL) {
-    case 'chrome': return { browserName: 'chrome' };
+    // HEADLESS=1: ohne Bildschirm (z. B. Linux-Cloud-Rechner)
+    case 'chrome': return { browserName: 'chrome', ...(process.env.HEADLESS ? { 'goog:chromeOptions': { args: ['--headless=new', '--window-size=1280,900'] } } : {}) };
     case 'edge': return { browserName: 'MicrosoftEdge' };
     case 'safari': return { browserName: 'safari' };
     // Apple safaridriver: Safari im Simulator (Xcode-Simulator muss installiert sein). SIM_UDID wählt ein

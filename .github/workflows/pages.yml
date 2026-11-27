@@ -37,8 +37,12 @@ jobs:
           node tools/baue-pages.mjs --basis=/gleichungstrainer --ziel=_site --serve=8179 &
           sleep 2
           # Google Chrome ist auf ubuntu-latest vorinstalliert; selenium-manager besorgt den passenden Treiber
-          PORT=8179 SERVER_LAEUFT=1 LABOR_URL=/gleichungstrainer/labor/ML-0.1.3/ ZIEL=chrome \
-            node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/kern.test.mjs
+          # ohne Bildschirm: Chrome headless
+          HEADLESS=1 PORT=8179 SERVER_LAEUFT=1 LABOR_URL=/gleichungstrainer/labor/ML-0.1.3/ ZIEL=chrome \
+            node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/kern.test.mjs > pruefung.log 2>&1; rc=$?
+          cat pruefung.log
+          node tools/ci-annotation.mjs pages-pruefung pruefung.log $rc
+          exit $rc
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
       - id: deploy
