@@ -1,6 +1,6 @@
 # Veröffentlicht eine Testkopie des Eingabelabors auf GitHub Pages
 # (https://deramtmann.github.io/gleichungstrainer/) – öffentliche Adresse für Tests auf realen Geräten.
-# Kostenlos für öffentliche Repositories. Voraussetzung (einmalig durch den Auftraggeber):
+# Kostenlos für öffentliche Repositories. Eingerichtet am 2026-11-27 (Auftraggeber):
 # Repository → Settings → Pages → Source: „GitHub Actions“.
 name: Pages (Labor-Testkopie)
 
