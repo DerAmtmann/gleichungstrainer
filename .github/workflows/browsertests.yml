@@ -58,8 +58,14 @@ jobs:
         with: { name: bericht-windows, path: berichte/ci-windows, retention-days: 14 }
 
   macos-safari:
-    name: macOS – echtes Safari, iPhone-/iPad-Simulator
-    runs-on: macos-latest
+    name: macOS (${{ matrix.mac }}) – echtes Safari, iPhone-/iPad-Simulator
+    # Zwei getrennte Rechnerpools: Apple-Silicon-Macs sind bei GitHub häufig ausgelastet
+    # („not acquired … capacity constraints“). Läuft einer nicht an, liefert der andere Ergebnisse.
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-latest, macos-15-intel]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -82,4 +88,4 @@ jobs:
         run: bash tools/ci-webdriver.sh safari-ipad-sim
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: bericht-macos, path: berichte/ci-macos, retention-days: 14 }
+        with: { name: 'bericht-${{ matrix.mac }}', path: berichte/ci-macos, retention-days: 14 }
