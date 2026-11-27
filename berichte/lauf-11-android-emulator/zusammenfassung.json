@@ -1,0 +1,1178 @@
+{
+  "umgebung": {
+    "lauf": "lauf-11-android-emulator",
+    "datum": "2026-11-27T14:41:29.130Z",
+    "dauerS": 1148,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.107.1",
+      "vergleich": [
+        "0.111.4",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "android-emulator-chrome",
+      "art": "Android-Emulator mit echtem Chrome für Android (kein reales Gerät)",
+      "gesamt": 84,
+      "pass": 67,
+      "fail": 14,
+      "flaky": 3,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 7166,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-android-emulator-chrome/test-finished-2.png",
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 8963,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-android-emulator-chrome/test-finished-2.png",
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 8034,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-android-emulator-chrome/test-finished-1.png",
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 8436,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-android-emulator-chrome/test-finished-2.png",
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 9219,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 10444,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 8740,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 7801,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 8307,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 8197,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 7776,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 11121,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 9473,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 10271,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 10917,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 10075,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 8788,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 8563,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 8587,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 9847,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 8281,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 9752,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 9291,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 9347,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 10944,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 9706,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-android-emulator-chrome/test-finished-2.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 9972,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 11034,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 10408,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 9654,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 10490,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 9778,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 9366,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-android-emulator-chrome/test-finished-1.png",
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 10399,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-android-emulator-chrome/test-finished-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 10141,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-android-emulator-chrome/test-finished-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 10210,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-android-emulator-chrome/test-finished-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 9838,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-android-emulator-chrome/test-finished-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 11893,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-android-emulator-chrome/test-finished-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "FAIL",
+      "dauerMs": 9930,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"2{,}5x-1{,}75\" Received: \"2{,}5x\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "FAIL",
+      "dauerMs": 11721,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"0{,}5\" Received: \"\"",
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 10318,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-android-emulator-chrome/test-finished-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 11045,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-android-emulator-chrome/test-finished-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "FAIL",
+      "dauerMs": 10360,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"x^3-4x^2+7\" Received: \"x^3-\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "FAIL",
+      "dauerMs": 10663,
+      "fehler": "Error: expect(received).toMatch(expected)  Expected pattern: /^\\\\frac\\{\\(?x\\^3-2x\\)?\\}\\{\\(?x\\^2\\+1\\)?\\}$/ Received string:  \"\\\\frac{(x^2+1)}{\\\\placeholder{}}\"",
+      "hinweise": [
+        "LaTeX: (\\frac{x^3}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "FAIL",
+      "dauerMs": 10283,
+      "fehler": "Error: expect(received).toContain(expected) // indexOf  Expected value: \"x^2\" Received array: [\"x^23\", \"x^{23}\"]",
+      "hinweise": [
+        "x^23 ergibt: x^2"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 11638,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-android-emulator-chrome/test-finished-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 10838,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-android-emulator-chrome/test-finished-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 11277,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-android-emulator-chrome/test-finished-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "FAIL",
+      "dauerMs": 10252,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"3x-7=2x+5\" Received: \"3x-7=\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "FAIL",
+      "dauerMs": 10501,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"3\\\\cdot4\" Received: \"\\\\cdot\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "FAIL",
+      "dauerMs": 11571,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"3x+5=11\" Received: \"x5=\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "FAIL",
+      "dauerMs": 11192,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"3x7+5\" Received: \"3x\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "FAIL",
+      "dauerMs": 11137,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"-3x+5\" Received: \"3x+5\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 11266,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "FAIL",
+      "dauerMs": 11039,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"x+5\" Received: \"\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 11222,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-android-emulator-chrome/test-finished-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 13660,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--android-emulator-chrome/test-finished-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 11083,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 12272,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 12113,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-android-emulator-chrome/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 11283,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "FLAKY",
+      "dauerMs": 11638,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"13\" Received: \"1\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1/test-finished-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 12173,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-android-emulator-chrome/test-finished-1.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "FLAKY",
+      "dauerMs": 12538,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"129345\" Received: \"1293\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1/test-finished-2.png",
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 11190,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-android-emulator-chrome/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 13220,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-android-emulator-chrome/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 12589,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-android-emulator-chrome/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 12738,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-android-emulator-chrome/test-finished-2.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 11796,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome/test-finished-2.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 12216,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-android-emulator-chrome/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 13752,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-emulator-chrome/test-finished-2.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 13567,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-android-emulator-chrome/test-finished-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 13957,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-android-emulator-chrome/test-finished-2.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 12631,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-emulator-chrome/test-finished-2.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 13561,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-android-emulator-chrome/test-finished-1.png",
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 12509,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-android-emulator-chrome/test-finished-1.png",
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "FLAKY",
+      "dauerMs": 19700,
+      "fehler": "Error: browserContext.close: Target page, context or browser has been closed",
+      "hinweise": [
+        "Kopierergebnis: 15:58:20 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-android-emulator-chrome-retry1/test-finished-1.png",
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-android-emulator-chrome-retry1/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 10830,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-android-emulator-chrome/test-finished-1.png",
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 12197,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-android-emulator-chrome/test-finished-2.png",
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-android-emulator-chrome/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 11539,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-android-emulator-chrome/test-finished-1.png",
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 12470,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-android-emulator-chrome/test-finished-1.png",
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-android-emulator-chrome/test-finished-2.png"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "FAIL",
+      "dauerMs": 12825,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"12x+34-56x+78=90x-12+34x-56+78x-90+12x-34\" Received: \"\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "FAIL",
+      "dauerMs": 13460,
+      "fehler": "TypeError: Cannot read properties of null (reading 'height')",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1/error-context.md",
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "android-emulator-chrome",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "FAIL",
+      "dauerMs": 12039,
+      "fehler": "Error: expect(received).toBe(expected) // Object.is equality  Expected: \"3z+(4{,}5-z)=y\" Received: \"3z+\"",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1/test-failed-1.png",
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1/test-failed-2.png",
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1/error-context.md",
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1/trace.zip"
+      ]
+    }
+  ]
+}
