@@ -1,0 +1,2509 @@
+<testsuites id="" name="" tests="84" failures="19" skipped="0" errors="1" time="1335.2043899999999">
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="4" failures="0" skipped="0" time="61.586" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version" classname="tests\eingabe\01-laden-und-layout.spec.js" time="14.157">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv" classname="tests\eingabe\01-laden-und-layout.spec.js" time="14.617">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite" classname="tests\eingabe\01-laden-und-layout.spec.js" time="15.361">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="17.451">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="29" failures="0" skipped="0" time="428.261" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-7" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.046">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-8" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.05">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-9" classname="tests\eingabe\02-einzeltasten.spec.js" time="14.952">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-4" classname="tests\eingabe\02-einzeltasten.spec.js" time="16.647">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-5" classname="tests\eingabe\02-einzeltasten.spec.js" time="15.701">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-6" classname="tests\eingabe\02-einzeltasten.spec.js" time="15.976">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-1" classname="tests\eingabe\02-einzeltasten.spec.js" time="15.172">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-2" classname="tests\eingabe\02-einzeltasten.spec.js" time="16.347">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-3" classname="tests\eingabe\02-einzeltasten.spec.js" time="15.78">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-0" classname="tests\eingabe\02-einzeltasten.spec.js" time="12.727">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-+" classname="tests\eingabe\02-einzeltasten.spec.js" time="14.139">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-−" classname="tests\eingabe\02-einzeltasten.spec.js" time="14.628">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-·" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.648">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-÷" classname="tests\eingabe\02-einzeltasten.spec.js" time="14.38">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-(" classname="tests\eingabe\02-einzeltasten.spec.js" time="14.252">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-)" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.376">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruch" classname="tests\eingabe\02-einzeltasten.spec.js" time="12.791">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel" classname="tests\eingabe\02-einzeltasten.spec.js" time="11.823">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-x" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.146">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-y" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.776">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-z" classname="tests\eingabe\02-einzeltasten.spec.js" time="12.695">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-T" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.842">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.814">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-=" classname="tests\eingabe\02-einzeltasten.spec.js" time="13.446">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}" classname="tests\eingabe\02-einzeltasten.spec.js" time="16.078">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="21.15">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)" classname="tests\eingabe\02-einzeltasten.spec.js" time="20.607">
+<properties>
+<property name="value (roh)" value="\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein" classname="tests\eingabe\02-einzeltasten.spec.js" time="18.265">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\03-ausdruecke.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="18" failures="8" skipped="0" time="318.729" errors="0">
+<testcase name="A – Testausdrücke › A01 3x−7=2x+5 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="17.908">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen" classname="tests\eingabe\03-ausdruecke.spec.js" time="16.351">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="15.008">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A04 −7/3 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="15.483">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A05 2,5x−1,75 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="16.788">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)" classname="tests\eingabe\03-ausdruecke.spec.js" time="27.294">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:47:3 › A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste) 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2{,}5x-1{,}75"
+    Received: "2{,}{,}"
+
+      48 |     await labor.aktiviere('c');
+      49 |     await page.keyboard.type('2,5x-1,75');
+    > 50 |     expect(await labor.latex('c')).toBe('2{,}5x-1{,}75');
+         |                                    ^
+      51 |   });
+      52 |
+      53 |   test('A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:50:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2{,}5x-1{,}75"
+    Received: ""
+
+      48 |     await labor.aktiviere('c');
+      49 |     await page.keyboard.type('2,5x-1,75');
+    > 50 |     expect(await labor.latex('c')).toBe('2{,}5x-1{,}75');
+         |                                    ^
+      51 |   });
+      52 |
+      53 |   test('A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:50:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="33.154">
+<properties>
+<property name="Komma-Verhalten" value="{&quot;0,5&quot;:&quot;&quot;,&quot;,5&quot;:&quot;,5&quot;,&quot;x,5&quot;:&quot;x,5&quot;,&quot;3,0&quot;:&quot;3{,}0&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:53:3 › A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "0{,}5"
+    Received: ""
+
+      61 |     }
+      62 |     test.info().annotations.push({ type: 'Komma-Verhalten', description: JSON.stringify(ergebnisse) });
+    > 63 |     expect(ergebnisse['0,5']).toBe('0{,}5');
+         |                               ^
+      64 |     expect(ergebnisse['3,0']).toBe('3{,}0');
+      65 |   });
+      66 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:63:31
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "0{,}5"
+    Received: ""
+
+      61 |     }
+      62 |     test.info().annotations.push({ type: 'Komma-Verhalten', description: JSON.stringify(ergebnisse) });
+    > 63 |     expect(ergebnisse['0,5']).toBe('0{,}5');
+         |                               ^
+      64 |     expect(ergebnisse['3,0']).toBe('3{,}0');
+      65 |   });
+      66 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:63:31
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A07 −3(2x−5) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="16.797">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="16.419">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)" classname="tests\eingabe\03-ausdruecke.spec.js" time="19.708">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:81:3 › A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten) 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "x^3-4x^2+7"
+    Received: ""
+
+      82 |     await labor.aktiviere('c');
+      83 |     await page.keyboard.type('x^3-4x^2+7');
+    > 84 |     expect(await labor.latex('c')).toBe('x^3-4x^2+7');
+         |                                    ^
+      85 |   });
+      86 |
+      87 |   test('A10 (x³−2x)/(x²+1) physisch mit / ', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:84:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "x^3-4x^2+7"
+    Received: "x"
+
+      82 |     await labor.aktiviere('c');
+      83 |     await page.keyboard.type('x^3-4x^2+7');
+    > 84 |     expect(await labor.latex('c')).toBe('x^3-4x^2+7');
+         |                                    ^
+      85 |   });
+      86 |
+      87 |   test('A10 (x³−2x)/(x²+1) physisch mit / ', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:84:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / " classname="tests\eingabe\03-ausdruecke.spec.js" time="21.372">
+<properties>
+<property name="LaTeX" value="(\frac{(x^2+1)}{\placeholder{}}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toMatch(expected)" type="expect.toMatch">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:87:3 › A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit /  
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^\\frac\{\(?x\^3-2x\)?\}\{\(?x\^2\+1\)?\}$/
+    Received string:  "(\\frac{x}{(x^2+1)}"
+
+      91 |     test.info().annotations.push({ type: 'LaTeX', description: v });
+      92 |     // MathLive (smartFence=false) behält die eingegebenen Klammern in Zähler und Nenner.
+    > 93 |     expect(v).toMatch(/^\\frac\{\(?x\^3-2x\)?\}\{\(?x\^2\+1\)?\}$/);
+         |               ^
+      94 |   });
+      95 |
+      96 |   test('A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:93:15
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^\\frac\{\(?x\^3-2x\)?\}\{\(?x\^2\+1\)?\}$/
+    Received string:  "(\\frac{(x^2+1)}{\\placeholder{}}"
+
+      91 |     test.info().annotations.push({ type: 'LaTeX', description: v });
+      92 |     // MathLive (smartFence=false) behält die eingegebenen Klammern in Zähler und Nenner.
+    > 93 |     expect(v).toMatch(/^\\frac\{\(?x\^3-2x\)?\}\{\(?x\^2\+1\)?\}$/);
+         |               ^
+      94 |   });
+      95 |
+      96 |   test('A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:93:15
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="19.153">
+<properties>
+<property name="x^23 ergibt" value="x^2">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toContain(expected) // indexOf" type="expect.toContain">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:96:3 › A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "x^{}"
+    Received array: ["x^23", "x^{23}"]
+
+       99 |     const v = await labor.latex('c');
+      100 |     test.info().annotations.push({ type: 'x^23 ergibt', description: v });
+    > 101 |     expect(['x^23', 'x^{23}']).toContain(v);
+          |                                ^
+      102 |   });
+      103 |
+      104 |   test('A11 verschachtelter Bruch 1/(2/3) virtuell', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:101:32
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "x^2"
+    Received array: ["x^23", "x^{23}"]
+
+       99 |     const v = await labor.latex('c');
+      100 |     test.info().annotations.push({ type: 'x^23 ergibt', description: v });
+    > 101 |     expect(['x^23', 'x^{23}']).toContain(v);
+          |                                ^
+      102 |   });
+      103 |
+      104 |   test('A11 verschachtelter Bruch 1/(2/3) virtuell', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:101:32
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="9.761">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="9.77">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D" classname="tests\eingabe\03-ausdruecke.spec.js" time="9.92">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5" classname="tests\eingabe\03-ausdruecke.spec.js" time="18.021">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:132:3 › A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x-7=2x+5"
+    Received: ""
+
+      133 |     await labor.aktiviere('b');
+      134 |     await page.keyboard.type('3x-7=2x+5');
+    > 135 |     expect(await labor.latex('b')).toBe('3x-7=2x+5');
+          |                                    ^
+      136 |   });
+      137 |
+      138 |   test('A15 physisch * → ·, / → Bruch', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:135:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x-7=2x+5"
+    Received: ""
+
+      133 |     await labor.aktiviere('b');
+      134 |     await page.keyboard.type('3x-7=2x+5');
+    > 135 |     expect(await labor.latex('b')).toBe('3x-7=2x+5');
+          |                                    ^
+      136 |   });
+      137 |
+      138 |   test('A15 physisch * → ·, / → Bruch', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:135:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A15 physisch * → ·, / → Bruch" classname="tests\eingabe\03-ausdruecke.spec.js" time="17.961">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:138:3 › A – Testausdrücke › A15 physisch * → ·, / → Bruch 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3\\cdot4"
+    Received: "\\cdot"
+
+      139 |     await labor.aktiviere('c');
+      140 |     await page.keyboard.type('3*4');
+    > 141 |     expect(await labor.latex('c')).toBe('3\\cdot4');
+          |                                    ^
+      142 |     await page.keyboard.type('+3/4');
+      143 |     expect(await labor.latex('c')).toBe('3\\cdot4+\\frac{3}{4}');
+      144 |   });
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:141:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3\\cdot4"
+    Received: "\\cdot"
+
+      139 |     await labor.aktiviere('c');
+      140 |     await page.keyboard.type('3*4');
+    > 141 |     expect(await labor.latex('c')).toBe('3\\cdot4');
+          |                                    ^
+      142 |     await page.keyboard.type('+3/4');
+      143 |     expect(await labor.latex('c')).toBe('3\\cdot4+\\frac{3}{4}');
+      144 |   });
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:141:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks" classname="tests\eingabe\03-ausdruecke.spec.js" time="17.861">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\03-ausdruecke.spec.js:146:3 › A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x+5=11"
+    Received: "3x5="
+
+      151 |     await labor.drücke('5', '=');
+      152 |     await page.keyboard.type('11');
+    > 153 |     expect(await labor.latex('b')).toBe('3x+5=11');
+          |                                    ^
+      154 |   });
+      155 | });
+      156 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:153:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x+5=11"
+    Received: "x5="
+
+      151 |     await labor.drücke('5', '=');
+      152 |     await page.keyboard.type('11');
+    > 153 |     expect(await labor.latex('b')).toBe('3x+5=11');
+          |                                    ^
+      154 |   });
+      155 | });
+      156 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\03-ausdruecke.spec.js:153:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="13" failures="8" skipped="0" time="205.687" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="18.093">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:4:3 › C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x7+5"
+    Received: "3"
+
+       8 |     await page.keyboard.press('ArrowLeft');
+       9 |     await page.keyboard.type('7');
+    > 10 |     expect(await labor.latex('c')).toBe('3x7+5');
+         |                                    ^
+      11 |   });
+      12 |
+      13 |   test('C02 Pos1/Home setzt Cursor an den Anfang', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:10:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x7+5"
+    Received: ""
+
+       8 |     await page.keyboard.press('ArrowLeft');
+       9 |     await page.keyboard.type('7');
+    > 10 |     expect(await labor.latex('c')).toBe('3x7+5');
+         |                                    ^
+      11 |   });
+      12 |
+      13 |   test('C02 Pos1/Home setzt Cursor an den Anfang', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:10:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="17.733">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:13:3 › C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "-3x+5"
+    Received: "3x"
+
+      16 |     await page.keyboard.press('Home');
+      17 |     await page.keyboard.type('-');
+    > 18 |     expect(await labor.latex('c')).toBe('-3x+5');
+         |                                    ^
+      19 |   });
+      20 |
+      21 |   test('C03 Rücktaste physisch einzeln und wiederholt bis leer', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:18:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "-3x+5"
+    Received: ""
+
+      16 |     await page.keyboard.press('Home');
+      17 |     await page.keyboard.type('-');
+    > 18 |     expect(await labor.latex('c')).toBe('-3x+5');
+         |                                    ^
+      19 |   });
+      20 |
+      21 |   test('C03 Rücktaste physisch einzeln und wiederholt bis leer', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:18:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="17.399">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:21:3 › C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x+"
+    Received: "3"
+
+      23 |     await page.keyboard.type('3x+5');
+      24 |     await page.keyboard.press('Backspace');
+    > 25 |     expect(await labor.latex('c')).toBe('3x+');
+         |                                    ^
+      26 |     for (let i = 0; i < 5; i++) await page.keyboard.press('Backspace');
+      27 |     expect(await labor.latex('c')).toBe('');
+      28 |   });
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:25:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x+"
+    Received: ""
+
+      23 |     await page.keyboard.type('3x+5');
+      24 |     await page.keyboard.press('Backspace');
+    > 25 |     expect(await labor.latex('c')).toBe('3x+');
+         |                                    ^
+      26 |     for (let i = 0; i < 5; i++) await page.keyboard.press('Backspace');
+      27 |     expect(await labor.latex('c')).toBe('');
+      28 |   });
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:25:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="18.567">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:30:3 › C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "x+5"
+    Received: ""
+
+      33 |     await page.keyboard.press('Home');
+      34 |     await page.keyboard.press('Delete');
+    > 35 |     expect(await labor.latex('c')).toBe('x+5');
+         |                                    ^
+      36 |   });
+      37 |
+      38 |   test('C05 Rücktaste im Nenner löscht nur dort', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:35:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "x+5"
+    Received: ""
+
+      33 |     await page.keyboard.press('Home');
+      34 |     await page.keyboard.press('Delete');
+    > 35 |     expect(await labor.latex('c')).toBe('x+5');
+         |                                    ^
+      36 |   });
+      37 |
+      38 |   test('C05 Rücktaste im Nenner löscht nur dort', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:35:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="9.426">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="10.172">
+<properties>
+<property name="Rücktasten bis leer" value="4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="18.48">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:62:3 › C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x"
+    Received: ""
+
+      66 |     await page.keyboard.press('Shift+ArrowLeft');
+      67 |     await page.keyboard.press('Backspace');
+    > 68 |     expect(await labor.latex('c')).toBe('3x');
+         |                                    ^
+      69 |   });
+      70 |
+      71 |   test('C08 Alles auswählen und überschreiben', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:68:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x"
+    Received: ""
+
+      66 |     await page.keyboard.press('Shift+ArrowLeft');
+      67 |     await page.keyboard.press('Backspace');
+    > 68 |     expect(await labor.latex('c')).toBe('3x');
+         |                                    ^
+      69 |   });
+      70 |
+      71 |   test('C08 Alles auswählen und überschreiben', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:68:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="18.477">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome-retry1\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-emulator-chrome-retry1\test-finished-1.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="8.809">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="19.269">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:87:3 › C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x5"
+    Received: "x"
+
+      90 |     await page.keyboard.press('ArrowLeft');
+      91 |     await labor.drücke('x');
+    > 92 |     expect(await labor.latex('c')).toBe('3x5');
+         |                                    ^
+      93 |   });
+      94 |
+      95 |   test('C11 Virtuelle Rücktaste in der Mitte', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:92:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x5"
+    Received: "x"
+
+      90 |     await page.keyboard.press('ArrowLeft');
+      91 |     await labor.drücke('x');
+    > 92 |     expect(await labor.latex('c')).toBe('3x5');
+         |                                    ^
+      93 |   });
+      94 |
+      95 |   test('C11 Virtuelle Rücktaste in der Mitte', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:92:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="19.087">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:95:3 › C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "13"
+    Received: ""
+
+       98 |     await page.keyboard.press('ArrowLeft');
+       99 |     await labor.drücke('Rücktaste');
+    > 100 |     expect(await labor.latex('c')).toBe('13');
+          |                                    ^
+      101 |   });
+      102 |
+      103 |   test('C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:100:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "13"
+    Received: ""
+
+       98 |     await page.keyboard.press('ArrowLeft');
+       99 |     await labor.drücke('Rücktaste');
+    > 100 |     expect(await labor.latex('c')).toBe('13');
+          |                                    ^
+      101 |   });
+      102 |
+      103 |   test('C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:100:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="9.917">
+<properties>
+<property name="LaTeX nach Rücknavigation" value="\frac{1}{20}+3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="20.258">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="Atom &quot;2&quot; lokalisierbar" type="expect.not.toBeNull">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\04-cursor-loeschen.spec.js:118:3 › C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren 
+
+    Error: Atom "2" lokalisierbar
+
+    expect(received).not.toBeNull()
+
+    Received: null
+
+      128 |       return null;
+      129 |     });
+    > 130 |     expect(r, 'Atom "2" lokalisierbar').not.toBeNull();
+          |                                             ^
+      131 |     if (labor.touch) await page.touchscreen.tap(r.x, r.y); else await page.mouse.click(r.x, r.y);
+      132 |     await page.keyboard.type('9');
+      133 |     expect(await labor.latex('c')).toBe('129345');
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:130:45
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "129345"
+    Received: "1293"
+
+      131 |     if (labor.touch) await page.touchscreen.tap(r.x, r.y); else await page.mouse.click(r.x, r.y);
+      132 |     await page.keyboard.type('9');
+    > 133 |     expect(await labor.latex('c')).toBe('129345');
+          |                                    ^
+      134 |   });
+      135 | });
+      136 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\04-cursor-loeschen.spec.js:133:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="10" failures="1" skipped="0" time="117.711" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld" classname="tests\eingabe\05-fokus.spec.js" time="10.213">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld" classname="tests\eingabe\05-fokus.spec.js" time="11.807">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="11.365">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="10.081">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler" classname="tests\eingabe\05-fokus.spec.js" time="19.02">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\05-fokus.spec.js:42:3 › F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x"
+    Received: ""
+
+      47 |     await page.evaluate(() => document.getElementById('b').addEventListener('change', () => window.__change()));
+      48 |     await page.keyboard.press('Enter');
+    > 49 |     expect(await labor.latex('b')).toBe('3x');
+         |                                    ^
+      50 |     test.info().annotations.push({ type: 'change-Ereignis bei Enter', description: String(change) });
+      51 |   });
+      52 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:49:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3x"
+    Received: ""
+
+      47 |     await page.evaluate(() => document.getElementById('b').addEventListener('change', () => window.__change()));
+      48 |     await page.keyboard.press('Enter');
+    > 49 |     expect(await labor.latex('b')).toBe('3x');
+         |                                    ^
+      50 |     test.info().annotations.push({ type: 'change-Ereignis bei Enter', description: String(change) });
+      51 |   });
+      52 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:49:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein" classname="tests\eingabe\05-fokus.spec.js" time="10.656">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="11.314">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="12.057">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="11.805">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="9.393">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\06-diagnose.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="6" failures="0" skipped="0" time="62.91" errors="0">
+<testcase name="D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren" classname="tests\eingabe\06-diagnose.spec.js" time="11.796">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen" classname="tests\eingabe\06-diagnose.spec.js" time="11.43">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren" classname="tests\eingabe\06-diagnose.spec.js" time="11.961">
+<properties>
+<property name="Kopierergebnis" value="16:29:06 Diagnose kopiert">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf" classname="tests\eingabe\06-diagnose.spec.js" time="11.564">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-android-emulator-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-android-emulator-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt" classname="tests\eingabe\06-diagnose.spec.js" time="8.179">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen" classname="tests\eingabe\06-diagnose.spec.js" time="7.98">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\07-responsive.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="3" failures="1" skipped="0" time="50.598" errors="1">
+<testcase name="R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße" classname="tests\eingabe\07-responsive.spec.js" time="9.015">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-android-emulator-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-android-emulator-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht" classname="tests\eingabe\07-responsive.spec.js" time="20.518">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\07-responsive.spec.js:52:3 › R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "12x+34-56x+78=90x-12+34x-56+78x-90+12x-34"
+    Received: ""
+
+      55 |     const m = await page.evaluate(() => ({ innerWidth, scrollWidth: document.scrollingElement.scrollWidth }));
+      56 |     expect(m.scrollWidth).toBeLessThanOrEqual(m.innerWidth);
+    > 57 |     expect(await labor.latex('b')).toBe('12x+34-56x+78=90x-12+34x-56+78x-90+12x-34');
+         |                                    ^
+      58 |   });
+      59 |
+      60 |   test('R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\07-responsive.spec.js:57:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "12x+34-56x+78=90x-12+34x-56+78x-90+12x-34"
+    Received: ""
+
+      55 |     const m = await page.evaluate(() => ({ innerWidth, scrollWidth: document.scrollingElement.scrollWidth }));
+      56 |     expect(m.scrollWidth).toBeLessThanOrEqual(m.innerWidth);
+    > 57 |     expect(await labor.latex('b')).toBe('12x+34-56x+78=90x-12+34x-56+78x-90+12x-34');
+         |                                    ^
+      58 |   });
+      59 |
+      60 |   test('R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich', async ({ labor, page }) => {
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\07-responsive.spec.js:57:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich" classname="tests\eingabe\07-responsive.spec.js" time="21.065">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<error message="Cannot read properties of null (reading &apos;height&apos;)" type="TypeError">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\07-responsive.spec.js:60:3 › R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich 
+
+    TypeError: Cannot read properties of null (reading 'height')
+
+      63 |     const box = await labor.feld('d').boundingBox();
+      64 |     const vp = page.viewportSize();
+    > 65 |     test.info().annotations.push({ type: 'Feld D', description: JSON.stringify({ y: Math.round(box.y), h: Math.round(box.height), vpH: vp.height }) });
+         |                                                                                                                                           ^
+      66 |     // Hinweis: Auf kleinen Viewports kann Feld D oberhalb des Sichtbereichs liegen, wenn die
+      67 |     // Tastatur unten bedient wird – das wird hier gemessen und berichtet.
+      68 |     expect(box.y + box.height).toBeGreaterThan(-1);
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\07-responsive.spec.js:65:139
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TypeError: Cannot read properties of null (reading 'height')
+
+      63 |     const box = await labor.feld('d').boundingBox();
+      64 |     const vp = page.viewportSize();
+    > 65 |     test.info().annotations.push({ type: 'Feld D', description: JSON.stringify({ y: Math.round(box.y), h: Math.round(box.height), vpH: vp.height }) });
+         |                                                                                                                                           ^
+      66 |     // Hinweis: Auf kleinen Viewports kann Feld D oberhalb des Sichtbereichs liegen, wenn die
+      67 |     // Tastatur unten bedient wird – das wird hier gemessen und berichtet.
+      68 |     expect(box.y + box.height).toBeGreaterThan(-1);
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\07-responsive.spec.js:65:139
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\08-qwertz.spec.js" timestamp="2026-11-27T15:08:40.749Z" hostname="android-emulator-chrome" tests="1" failures="1" skipped="0" time="20.818" errors="0">
+<testcase name="Q01 QWERTZ-Tastencodes (Chromium/CDP)" classname="tests\eingabe\08-qwertz.spec.js" time="20.818">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [android-emulator-chrome] › tests\eingabe\08-qwertz.spec.js:14:1 › Q01 QWERTZ-Tastencodes (Chromium/CDP) 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3z+(4{,}5-z)=y"
+    Received: ""
+
+      24 |     if (k.shift) await cdp.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Shift', code: 'ShiftLeft', windowsVirtualKeyCode: 16 });
+      25 |   }
+    > 26 |   expect(await labor.latex('b')).toBe('3z+(4{,}5-z)=y');
+         |                                  ^
+      27 | });
+      28 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\08-qwertz.spec.js:26:34
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "3z+(4{,}5-z)=y"
+    Received: ""
+
+      24 |     if (k.shift) await cdp.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Shift', code: 'ShiftLeft', windowsVirtualKeyCode: 16 });
+      25 |   }
+    > 26 |   expect(await labor.latex('b')).toBe('3z+(4{,}5-z)=y');
+         |                                  ^
+      27 | });
+      28 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\08-qwertz.spec.js:26:34
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-12-android-emulator\artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-emulator-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

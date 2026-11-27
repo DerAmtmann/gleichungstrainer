@@ -1,0 +1,5256 @@
+{
+  "umgebung": {
+    "lauf": "lauf-12-regression-desktop",
+    "datum": "2026-11-27T15:08:41.567Z",
+    "dauerS": 689,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.107.1",
+      "vergleich": [
+        "0.111.4",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "chromium",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 84,
+      "pass": 84,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "firefox",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 84,
+      "pass": 83,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 1
+    },
+    {
+      "projekt": "webkit",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 84,
+      "pass": 83,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 1
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "art": "SIMULIERT (Emulation, kein reales Gerät)",
+      "gesamt": 84,
+      "pass": 82,
+      "fail": 2,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "art": "SIMULIERT (Emulation, kein reales Gerät)",
+      "gesamt": 84,
+      "pass": 83,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 1
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 3339,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 10598,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 4523,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 4608,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version",
+      "status": "PASS",
+      "dauerMs": 6476,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 3816,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 12161,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 4643,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 2856,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv",
+      "status": "PASS",
+      "dauerMs": 6920,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 3539,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 10583,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 4123,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 4437,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite",
+      "status": "PASS",
+      "dauerMs": 6650,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 3579,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 19089,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 14097,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 3939,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/01-laden-und-layout.spec.js",
+      "titel": "L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen",
+      "status": "PASS",
+      "dauerMs": 5749,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 2250,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 8642,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 7031,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 2470,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-7",
+      "status": "PASS",
+      "dauerMs": 6660,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 2058,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 8500,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 8397,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 1876,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-8",
+      "status": "PASS",
+      "dauerMs": 7009,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 2100,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 7942,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 7672,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 3587,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-9",
+      "status": "PASS",
+      "dauerMs": 7145,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 2090,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 10414,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 5935,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 3067,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-4",
+      "status": "PASS",
+      "dauerMs": 6337,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 1942,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 6892,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 4885,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 2801,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-5",
+      "status": "PASS",
+      "dauerMs": 11415,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 1941,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 6390,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 6170,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 2399,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-6",
+      "status": "PASS",
+      "dauerMs": 6556,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 1794,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 6127,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 7481,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 3093,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-1",
+      "status": "PASS",
+      "dauerMs": 6457,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 2084,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 6773,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 8484,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 2976,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-2",
+      "status": "PASS",
+      "dauerMs": 6709,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 3268,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 5458,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 10001,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 3136,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-3",
+      "status": "PASS",
+      "dauerMs": 4826,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 1911,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 6831,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 8812,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 3847,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-0",
+      "status": "PASS",
+      "dauerMs": 7033,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 2500,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 6623,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 7741,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 4101,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-+",
+      "status": "PASS",
+      "dauerMs": 6598,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 2290,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 5114,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 6442,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 4681,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-−",
+      "status": "PASS",
+      "dauerMs": 6616,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 2026,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 4475,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 6965,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 4249,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-·",
+      "status": "PASS",
+      "dauerMs": 6433,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 2483,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 4612,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 7614,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 3998,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-÷",
+      "status": "PASS",
+      "dauerMs": 11086,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 2568,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 4264,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 7546,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 3280,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-(",
+      "status": "PASS",
+      "dauerMs": 7082,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 3241,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 5860,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 12465,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 3081,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-)",
+      "status": "PASS",
+      "dauerMs": 6783,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 3465,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 5758,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 7532,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 2877,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruch",
+      "status": "PASS",
+      "dauerMs": 7356,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 3632,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 5685,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 7214,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 2607,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel",
+      "status": "PASS",
+      "dauerMs": 4811,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 3547,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 6200,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 7299,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 2704,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-x",
+      "status": "PASS",
+      "dauerMs": 6326,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 2263,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 5646,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 6635,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 2786,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-y",
+      "status": "PASS",
+      "dauerMs": 5704,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 3313,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 5668,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 6359,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 3542,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-z",
+      "status": "PASS",
+      "dauerMs": 6806,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 2290,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 5894,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 7171,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 2852,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-T",
+      "status": "PASS",
+      "dauerMs": 8574,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 2012,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 5589,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 8045,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 3184,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen",
+      "status": "PASS",
+      "dauerMs": 7807,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 2003,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 4360,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 8525,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 2820,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge",
+      "status": "PASS",
+      "dauerMs": 7710,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 2902,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 4043,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 6800,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 2535,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-=",
+      "status": "PASS",
+      "dauerMs": 7123,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 3207,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 4195,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 8011,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 2425,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}",
+      "status": "PASS",
+      "dauerMs": 5703,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 4990,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 6189,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 7920,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 5565,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei",
+      "status": "PASS",
+      "dauerMs": 12620,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 3223,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 7056,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 8293,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 4046,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)",
+      "status": "PASS",
+      "dauerMs": 5115,
+      "fehler": null,
+      "hinweise": [
+        "value (roh): \\frac73"
+      ],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 2590,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 5893,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 6093,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 3719,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/02-einzeltasten.spec.js",
+      "titel": "K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein",
+      "status": "PASS",
+      "dauerMs": 3670,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 3363,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 7196,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 11159,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 5208,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A01 3x−7=2x+5 virtuell",
+      "status": "PASS",
+      "dauerMs": 14914,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 2728,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 8076,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 11155,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 3352,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen",
+      "status": "PASS",
+      "dauerMs": 7475,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 2903,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 7079,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 8597,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 3060,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen",
+      "status": "PASS",
+      "dauerMs": 6476,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 3740,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 10862,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 7628,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 3021,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A04 −7/3 virtuell",
+      "status": "PASS",
+      "dauerMs": 8109,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 4096,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 10868,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 16581,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 3753,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A05 2,5x−1,75 virtuell",
+      "status": "PASS",
+      "dauerMs": 8295,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 4898,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 6996,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 6774,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 2949,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)",
+      "status": "PASS",
+      "dauerMs": 6401,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 4816,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 9791,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 12033,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}",
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 6261,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren",
+      "status": "PASS",
+      "dauerMs": 11123,
+      "fehler": null,
+      "hinweise": [
+        "Komma-Verhalten: {\"0,5\":\"0{,}5\",\",5\":\",5\",\"x,5\":\"x,5\",\"3,0\":\"3{,}0\"}",
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 4149,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 6068,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 11228,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 5484,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A07 −3(2x−5) virtuell",
+      "status": "PASS",
+      "dauerMs": 8622,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 4482,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 6768,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 14106,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 5590,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell",
+      "status": "PASS",
+      "dauerMs": 13722,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 2490,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 5693,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 6768,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 3712,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)",
+      "status": "PASS",
+      "dauerMs": 7217,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 3250,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 5840,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 9729,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 3406,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / ",
+      "status": "PASS",
+      "dauerMs": 9219,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX: \\frac{(x^3-2x)}{(x^2+1)}"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 2173,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 4669,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 6783,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 2314,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren",
+      "status": "PASS",
+      "dauerMs": 8230,
+      "fehler": null,
+      "hinweise": [
+        "x^23 ergibt: x^23"
+      ],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 2706,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 5198,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 9973,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 3012,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell",
+      "status": "PASS",
+      "dauerMs": 8698,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 3703,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 5881,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 9190,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 3337,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen",
+      "status": "PASS",
+      "dauerMs": 6221,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 3439,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 3412,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 7795,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 2887,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D",
+      "status": "PASS",
+      "dauerMs": 12132,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 3147,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 3681,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 6788,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 2517,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5",
+      "status": "PASS",
+      "dauerMs": 10641,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 2660,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 3607,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 8084,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 2659,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A15 physisch * → ·, / → Bruch",
+      "status": "PASS",
+      "dauerMs": 9093,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 2806,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 6155,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 8638,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 3353,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/03-ausdruecke.spec.js",
+      "titel": "A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks",
+      "status": "PASS",
+      "dauerMs": 8867,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 2143,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 5086,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 8919,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 2443,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links",
+      "status": "PASS",
+      "dauerMs": 11823,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 2030,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 4998,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 7978,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 3057,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang",
+      "status": "PASS",
+      "dauerMs": 9025,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 2725,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 4897,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 7207,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 4025,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer",
+      "status": "PASS",
+      "dauerMs": 11352,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 2633,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 4605,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 7111,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 2783,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts",
+      "status": "PASS",
+      "dauerMs": 8912,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 3154,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 5683,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 9005,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 2983,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort",
+      "status": "PASS",
+      "dauerMs": 5874,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 4093,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 5335,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 12821,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 4598,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)",
+      "status": "PASS",
+      "dauerMs": 9455,
+      "fehler": null,
+      "hinweise": [
+        "Rücktasten bis leer: 4"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 3591,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 4647,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 7984,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 2662,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen",
+      "status": "PASS",
+      "dauerMs": 6427,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 3655,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 5280,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 7869,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 3038,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben",
+      "status": "PASS",
+      "dauerMs": 3861,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 3525,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 4232,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 9725,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 2786,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl",
+      "status": "PASS",
+      "dauerMs": 7551,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 2519,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 4298,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 9605,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 3352,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition",
+      "status": "PASS",
+      "dauerMs": 9451,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 2216,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 4604,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 7638,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 3404,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte",
+      "status": "PASS",
+      "dauerMs": 8696,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 2713,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 6846,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 10710,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 3988,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück",
+      "status": "PASS",
+      "dauerMs": 9714,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX nach Rücknavigation: \\frac{1}{20}+3"
+      ],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 2319,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 6915,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 7067,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 3779,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/04-cursor-loeschen.spec.js",
+      "titel": "C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren",
+      "status": "PASS",
+      "dauerMs": 7974,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 2158,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 6259,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 12036,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 4469,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld",
+      "status": "PASS",
+      "dauerMs": 5185,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 3962,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 7717,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 12693,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 4829,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld",
+      "status": "PASS",
+      "dauerMs": 10317,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 4935,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 6989,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 14741,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 4745,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort",
+      "status": "PASS",
+      "dauerMs": 7495,
+      "fehler": null,
+      "hinweise": [
+        "Umgebungsartefakt (kein Produktfehler): 1× AudioContext fehlt in dieser Engine-Umgebung"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 2558,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 5537,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 5118,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 3230,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt",
+      "status": "PASS",
+      "dauerMs": 4013,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 2181,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 5166,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 7291,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 2491,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler",
+      "status": "PASS",
+      "dauerMs": 3658,
+      "fehler": null,
+      "hinweise": [
+        "change-Ereignis bei Enter: true"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 2301,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 5913,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 12328,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 2738,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein",
+      "status": "PASS",
+      "dauerMs": 5767,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 4031,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 6970,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 13022,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "FAIL",
+      "dauerMs": 7336,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 5× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-retry1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-retry1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-android-pixel7-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 17393,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 4694,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 14361,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 14791,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 4532,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 11454,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 4055,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 8015,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 13998,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 5768,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld",
+      "status": "PASS",
+      "dauerMs": 12689,
+      "fehler": null,
+      "hinweise": [
+        "Ergebnis: 5 Wechsel: 0× im falschen Feld, 0× verloren"
+      ],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 1858,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 30470,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 6506,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "FAIL",
+      "dauerMs": 3531,
+      "fehler": "Error: expect(received).toEqual(expected) // deep equality  - Expected  - 1 + Received  + 1    Object {",
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-retry1/test-failed-1.png",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-retry1/error-context.md",
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-android-pixel7-retry1/trace.zip"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/05-fokus.spec.js",
+      "titel": "F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld",
+      "status": "PASS",
+      "dauerMs": 6852,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 2864,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 11595,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 14408,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 3540,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren",
+      "status": "PASS",
+      "dauerMs": 9395,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 2851,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 24360,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 12299,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 2396,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen",
+      "status": "PASS",
+      "dauerMs": 9346,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 2713,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 16:09:42 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 2795,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 16:12:12 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 7796,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 16:15:29 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 3846,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 16:17:02 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren",
+      "status": "PASS",
+      "dauerMs": 7763,
+      "fehler": null,
+      "hinweise": [
+        "Kopierergebnis: 16:19:56 Diagnose kopiert"
+      ],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 2007,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 4015,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 6807,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 3443,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf",
+      "status": "PASS",
+      "dauerMs": 8331,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 945,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 1770,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 3643,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 1899,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt",
+      "status": "PASS",
+      "dauerMs": 6404,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 997,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 2724,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 7582,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 1771,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/06-diagnose.spec.js",
+      "titel": "D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen",
+      "status": "PASS",
+      "dauerMs": 5594,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 4412,
+      "fehler": null,
+      "hinweise": [
+        "Hinweis Zielgröße < 44 px: phone-320x568: min. 37.5×48.0 px"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 4822,
+      "fehler": null,
+      "hinweise": [
+        "Hinweis Zielgröße < 44 px: phone-320x568: min. 37.5×48.0 px"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 15919,
+      "fehler": null,
+      "hinweise": [
+        "Hinweis Zielgröße < 44 px: phone-320x568: min. 37.5×48.0 px"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 1949,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße",
+      "status": "PASS",
+      "dauerMs": 7583,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 4331,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 4879,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 12811,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 2608,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht",
+      "status": "PASS",
+      "dauerMs": 8688,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 4190,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":34,\"h\":63,\"vpH\":720}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 4057,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":34,\"h\":62,\"vpH\":720}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 5524,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":36,\"h\":61,\"vpH\":720}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 2850,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":493,\"h\":63,\"vpH\":839}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/07-responsive.spec.js",
+      "titel": "R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich",
+      "status": "PASS",
+      "dauerMs": 4654,
+      "fehler": null,
+      "hinweise": [
+        "Feld D: {\"y\":20,\"h\":61,\"vpH\":664}"
+      ],
+      "anhaenge": [
+        "artefakte/07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-sim-ios-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "chromium",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "PASS",
+      "dauerMs": 4029,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "firefox",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "SKIPPED",
+      "dauerMs": 3050,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "webkit",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "SKIPPED",
+      "dauerMs": 4734,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-android-pixel7",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "PASS",
+      "dauerMs": 3494,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--sim-android-pixel7/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "sim-ios-iphone14",
+      "datei": "tests/eingabe/08-qwertz.spec.js",
+      "titel": "Q01 QWERTZ-Tastencodes (Chromium/CDP)",
+      "status": "SKIPPED",
+      "dauerMs": 3612,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "artefakte/08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--sim-ios-iphone14/test-finished-1.png"
+      ]
+    }
+  ]
+}

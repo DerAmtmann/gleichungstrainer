@@ -49,6 +49,9 @@ export class Labor {
     const f = this.feld(id);
     if (this.touch) await f.tap(); else await f.click();
     await expect(this.page.locator('#active')).toHaveText(id.toUpperCase());
+    // Erst tippen, wenn das Feld den Fokus tatsächlich besitzt (sichtbarer Cursor). Auf langsamen
+    // Geräten (Android-Emulator) folgt der Fokus dem Tap verzögert; Eingaben davor gehen verloren.
+    await expect.poll(() => this.hatFokus(id), { timeout: 5_000 }).toBe(true);
     await this.page.waitForTimeout(REAKTION_MS);
   }
 
@@ -90,11 +93,16 @@ const basis = !process.env.PW_ANDROID ? base : base.extend({
     const adb = process.env.ANDROID_HOME ? `${process.env.ANDROID_HOME}/platform-tools/adb` : 'adb';
     const port = process.env.PORT || '8178';
     execFileSync(adb, ['-s', g.serial(), 'reverse', `tcp:${port}`, `tcp:${port}`]);
+    // Chrome zeigt sonst bei jedem Start den Dialog „Chrome notifications make things easier“,
+    // der den Tastaturfokus des Fensters übernimmt (Tippen auf die Seite funktioniert weiter).
+    execFileSync(adb, ['-s', g.serial(), 'shell', 'pm', 'grant', 'com.android.chrome', 'android.permission.POST_NOTIFICATIONS']);
     await use(g);
     await g.close();
   }, { scope: 'worker' }],
   context: async ({ androidGeraet, baseURL, locale, hasTouch }, use) => {
-    const ctx = await androidGeraet.launchBrowser({ baseURL, locale, hasTouch });
+    // Übersetzungsleiste abschalten: Das Emulator-Android ist englisch, die Seite deutsch – auf
+    // deutschen Schülergeräten erscheint die Leiste nicht; sie würde nur Tippziele verdecken.
+    const ctx = await androidGeraet.launchBrowser({ baseURL, locale, hasTouch, args: ['--disable-features=Translate,TranslateUI'] });
     await use(ctx);
     await ctx.close();
   },
