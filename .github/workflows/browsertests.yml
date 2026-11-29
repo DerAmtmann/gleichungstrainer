@@ -52,6 +52,13 @@ jobs:
           tail -n 80 strategie.log
           node tools/ci-annotation.mjs strategie strategie.log $rc
           exit $rc
+      - name: Lösungsabschluss (Phase 9, Endform, Rundung, Lösungsmenge)
+        shell: bash {0}
+        run: |
+          npm run test:abschluss > abschluss.log 2>&1; rc=$?
+          tail -n 80 abschluss.log
+          node tools/ci-annotation.mjs abschluss abschluss.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit
       - if: always()

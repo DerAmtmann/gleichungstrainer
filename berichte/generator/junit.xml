@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="G00 Realisierbarkeit: jede vorgeschriebene Kategorienkombination ist erzeugbar (vollständige Aufzählung)" time="2.881989" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="G1 Level 1: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.316266" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="G2 Level 2: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.287945" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="G3 Level 3: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.440185" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="G4 Level 4: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.514553" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="G5 Level 5: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="1.273621" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S01 Lösungstypen je Level 90/5/5 (§9, §28.1)" time="0.000346" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S02 Klammertypen je Level 40/30/20/10, bezogen auf einzelne Klammern (§11, §28.2)" time="0.000187" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S03 Klammerfaktoren innerhalb der Typen A/B gleich verteilt (Entwurfsvorgabe)" time="0.000281" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S04 Variablen x/y/z und Seitenwahl gleich verteilt" time="0.000239" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S05 Lösungsarten bei eindeutigen Aufgaben je 1/3 (Entwurf; keine verbindliche Vorgabe, §28.3)" time="0.000143" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S06 Variabilität: Reihenfolgen, Vorzeichen, Positionen ohne grobe Einseitigkeit (§12)" time="0.000274" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="S07 Reproduzierbarkeit und Laufzeit" time="0.005600" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
-	<testcase name="P01 korrekte Beispiele aus Original §10 werden angenommen" time="0.005032" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
-	<testcase name="P02 falsche Struktur je Level" time="0.000697" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
-	<testcase name="P03 Zahlenbereiche" time="0.000612" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
-	<testcase name="P04 Schreibkonventionen: Faktor/Koeffizient 1, Dezimalzahlen, führendes Plus" time="0.000524" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
-	<testcase name="P05 Lösung: Typ, Wert, Bereich, Art" time="0.000368" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
-	<testcase name="P06 Lösungsarten nach §8" time="0.000169" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
-	<testcase name="P07 fremde Variable und Nichtlinearität" time="0.000365" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="G00 Realisierbarkeit: jede vorgeschriebene Kategorienkombination ist erzeugbar (vollständige Aufzählung)" time="2.884476" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="G1 Level 1: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.394127" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="G2 Level 2: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.336733" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="G3 Level 3: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.475552" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="G4 Level 4: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="0.555286" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="G5 Level 5: 10000 Aufgaben einzeln geprüft (Struktur, Zahlenbereiche, Lösung, Darstellung)" time="1.299787" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S01 Lösungstypen je Level 90/5/5 (§9, §28.1)" time="0.000926" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S02 Klammertypen je Level 40/30/20/10, bezogen auf einzelne Klammern (§11, §28.2)" time="0.000166" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S03 Klammerfaktoren innerhalb der Typen A/B gleich verteilt (Entwurfsvorgabe)" time="0.000398" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S04 Variablen x/y/z und Seitenwahl gleich verteilt" time="0.000362" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S05 Lösungsarten bei eindeutigen Aufgaben je 1/3 (Entwurf; keine verbindliche Vorgabe, §28.3)" time="0.000192" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S06 Variabilität: Reihenfolgen, Vorzeichen, Positionen ohne grobe Einseitigkeit (§12)" time="0.000246" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="S07 Reproduzierbarkeit und Laufzeit" time="0.004887" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\generator.test.mjs"/>
+	<testcase name="P01 korrekte Beispiele aus Original §10 werden angenommen" time="0.004728" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="P02 falsche Struktur je Level" time="0.000708" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="P03 Zahlenbereiche" time="0.000528" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="P04 Schreibkonventionen: Faktor/Koeffizient 1, Dezimalzahlen, führendes Plus" time="0.000471" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="P05 Lösung: Typ, Wert, Bereich, Art" time="0.000369" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="P06 Lösungsarten nach §8" time="0.000187" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
+	<testcase name="P07 fremde Variable und Nichtlinearität" time="0.000316" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\generator\pruefer.test.mjs"/>
 	<!-- tests 20 -->
 	<!-- suites 0 -->
 	<!-- pass 20 -->
@@ -27,5 +27,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 5981.8583 -->
+	<!-- duration_ms 6203.5664 -->
 </testsuites>

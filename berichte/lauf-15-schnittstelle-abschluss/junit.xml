@@ -1,0 +1,1114 @@
+<testsuites id="" name="" tests="72" failures="0" skipped="0" errors="0" time="119.400337">
+<testsuite name="tests\schnittstelle\abschluss-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-chromium" tests="3" failures="0" skipped="0" time="11.486" errors="0">
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S16 eindeutige Lösung: gekürzter Bruch physisch, ungekürzter Hinweis, gerundete Dezimalzahl virtuell" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="4.37">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="x=0{,}67">
+</property>
+<property name="LaTeX b" value="x=0{,}66">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-0913a-undete-Dezimalzahl-virtuell-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S17 unlösbar: Aussage, ℝ falsch, ∅ (⚡-Taste) richtig" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="3.614">
+<properties>
+<property name="LaTeX a" value="-3x">
+</property>
+<property name="LaTeX b" value="5=7">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-8cece--ℝ-falsch-∅-⚡-Taste-richtig-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S18 allgemeingültig: ℝ-Taste richtig, Variable z" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="3.502">
+<properties>
+<property name="LaTeX a" value="-2z">
+</property>
+<property name="LaTeX b" value="1=1">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-a5107--ℝ-Taste-richtig-Variable-z-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\kern-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-chromium" tests="11" failures="0" skipped="0" time="25.737" errors="0">
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.668">
+<properties>
+<property name="LaTeX b" value="3x-7=2x+5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.1">
+<properties>
+<property name="LaTeX b" value="-3(2x-5)=x+1">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.188">
+<properties>
+<property name="LaTeX b" value="\frac{2x+3}{5}=7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \frac73)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="1.623">
+<properties>
+<property name="LaTeX b" value="3x=\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.483">
+<properties>
+<property name="LaTeX b" value="2{,}5x-1{,}75=0">
+</property>
+<property name="LaTeX c" value="0{,}5x=1{,}25">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.386">
+<properties>
+<property name="LaTeX b" value="3\cdot y-(y-4)=10">
+</property>
+<property name="LaTeX c" value="2\cdot(z+1)=2z+2">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="1.834">
+<properties>
+<property name="LaTeX b" value="3x+5=3x+7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.627">
+<properties>
+<property name="LaTeX b" value="\frac{=3}{\placeholder{}}">
+</property>
+<property name="LaTeX c" value="x^2=4">
+</property>
+<property name="LaTeX a" value="\sqrt{x=2}">
+</property>
+<property name="LaTeX a" value="\sqrt{x}=2">
+</property>
+<property name="LaTeX d" value="x+y=4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="1.282">
+<properties>
+<property name="LaTeX b" value="x=,5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.022">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX a" value="-5x-6">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX a" value="\cdot(-2)">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX a" value="\div x">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ" classname="tests\schnittstelle\kern-mathlive.spec.js" time="1.524">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\schritt-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-chromium" tests="4" failures="0" skipped="0" time="16.095" errors="0">
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="4.06">
+<properties>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=9">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=15">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="4.881">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x+12=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x-4=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="18=-3(2x-4)">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="2.89">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="z=\frac46">
+</property>
+<property name="LaTeX a" value="\cdot(-1)">
+</property>
+<property name="LaTeX b" value="z=-3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="4.264">
+<properties>
+<property name="LaTeX a" value="\div0">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX b" value="0=0">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="x+y=4">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX b" value="x=\frac{\placeholder{}}{\placeholder{}}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\abschluss-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-firefox" tests="3" failures="0" skipped="0" time="34.04" errors="0">
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S16 eindeutige Lösung: gekürzter Bruch physisch, ungekürzter Hinweis, gerundete Dezimalzahl virtuell" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="11.726">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="x=0{,}67">
+</property>
+<property name="LaTeX b" value="x=0{,}66">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-0913a-undete-Dezimalzahl-virtuell-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S17 unlösbar: Aussage, ℝ falsch, ∅ (⚡-Taste) richtig" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="10.215">
+<properties>
+<property name="LaTeX a" value="-3x">
+</property>
+<property name="LaTeX b" value="5=7">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-8cece--ℝ-falsch-∅-⚡-Taste-richtig-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S18 allgemeingültig: ℝ-Taste richtig, Variable z" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="12.099">
+<properties>
+<property name="LaTeX a" value="-2z">
+</property>
+<property name="LaTeX b" value="1=1">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-a5107--ℝ-Taste-richtig-Variable-z-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\kern-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-firefox" tests="11" failures="0" skipped="0" time="57.402" errors="0">
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="9.913">
+<properties>
+<property name="LaTeX b" value="3x-7=2x+5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="5.07">
+<properties>
+<property name="LaTeX b" value="-3(2x-5)=x+1">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.41">
+<properties>
+<property name="LaTeX b" value="\frac{2x+3}{5}=7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \frac73)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.22">
+<properties>
+<property name="LaTeX b" value="3x=\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch" classname="tests\schnittstelle\kern-mathlive.spec.js" time="6.174">
+<properties>
+<property name="LaTeX b" value="2{,}5x-1{,}75=0">
+</property>
+<property name="LaTeX c" value="0{,}5x=1{,}25">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y" classname="tests\schnittstelle\kern-mathlive.spec.js" time="5.163">
+<properties>
+<property name="LaTeX b" value="3\cdot y-(y-4)=10">
+</property>
+<property name="LaTeX c" value="2\cdot(z+1)=2z+2">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.261">
+<properties>
+<property name="LaTeX b" value="3x+5=3x+7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="7.83">
+<properties>
+<property name="LaTeX b" value="\frac{=3}{\placeholder{}}">
+</property>
+<property name="LaTeX c" value="x^2=4">
+</property>
+<property name="LaTeX a" value="\sqrt{x=2}">
+</property>
+<property name="LaTeX a" value="\sqrt{x}=2">
+</property>
+<property name="LaTeX d" value="x+y=4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.445">
+<properties>
+<property name="LaTeX b" value="x=,5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="6.303">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX a" value="-5x-6">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX a" value="\cdot(-2)">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX a" value="\div x">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.613">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\schritt-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-firefox" tests="4" failures="0" skipped="0" time="26.31" errors="0">
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="6.218">
+<properties>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=9">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=15">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="8.082">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x+12=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x-4=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="18=-3(2x-4)">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="4.785">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="z=\frac46">
+</property>
+<property name="LaTeX a" value="\cdot(-1)">
+</property>
+<property name="LaTeX b" value="z=-3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="7.225">
+<properties>
+<property name="LaTeX a" value="\div0">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX b" value="0=0">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="x+y=4">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX b" value="x=\frac{\placeholder{}}{\placeholder{}}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\abschluss-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-webkit" tests="3" failures="0" skipped="0" time="27.874" errors="0">
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S16 eindeutige Lösung: gekürzter Bruch physisch, ungekürzter Hinweis, gerundete Dezimalzahl virtuell" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="9.247">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="x=0{,}67">
+</property>
+<property name="LaTeX b" value="x=0{,}66">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-0913a-undete-Dezimalzahl-virtuell-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S17 unlösbar: Aussage, ℝ falsch, ∅ (⚡-Taste) richtig" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="12.475">
+<properties>
+<property name="LaTeX a" value="-3x">
+</property>
+<property name="LaTeX b" value="5=7">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-8cece--ℝ-falsch-∅-⚡-Taste-richtig-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S18 allgemeingültig: ℝ-Taste richtig, Variable z" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="6.152">
+<properties>
+<property name="LaTeX a" value="-2z">
+</property>
+<property name="LaTeX b" value="1=1">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-a5107--ℝ-Taste-richtig-Variable-z-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\kern-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-webkit" tests="11" failures="0" skipped="0" time="66.308" errors="0">
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.913">
+<properties>
+<property name="LaTeX b" value="3x-7=2x+5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="6.486">
+<properties>
+<property name="LaTeX b" value="-3(2x-5)=x+1">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick" classname="tests\schnittstelle\kern-mathlive.spec.js" time="5.631">
+<properties>
+<property name="LaTeX b" value="\frac{2x+3}{5}=7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \frac73)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.523">
+<properties>
+<property name="LaTeX b" value="3x=\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch" classname="tests\schnittstelle\kern-mathlive.spec.js" time="6.646">
+<properties>
+<property name="LaTeX b" value="2{,}5x-1{,}75=0">
+</property>
+<property name="LaTeX c" value="0{,}5x=1{,}25">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y" classname="tests\schnittstelle\kern-mathlive.spec.js" time="7.495">
+<properties>
+<property name="LaTeX b" value="3\cdot y-(y-4)=10">
+</property>
+<property name="LaTeX c" value="2\cdot(z+1)=2z+2">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.77">
+<properties>
+<property name="LaTeX b" value="3x+5=3x+7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="10.162">
+<properties>
+<property name="LaTeX b" value="\frac{=3}{\placeholder{}}">
+</property>
+<property name="LaTeX c" value="x^2=4">
+</property>
+<property name="LaTeX a" value="\sqrt{x=2}">
+</property>
+<property name="LaTeX a" value="\sqrt{x}=2">
+</property>
+<property name="LaTeX d" value="x+y=4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.181">
+<properties>
+<property name="LaTeX b" value="x=,5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="10.033">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX a" value="-5x-6">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX a" value="\cdot(-2)">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX a" value="\div x">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.468">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\schritt-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-webkit" tests="4" failures="0" skipped="0" time="44.078" errors="0">
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="9.529">
+<properties>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=9">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=15">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="13.929">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x+12=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x-4=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="18=-3(2x-4)">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="6.758">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="z=\frac46">
+</property>
+<property name="LaTeX a" value="\cdot(-1)">
+</property>
+<property name="LaTeX b" value="z=-3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="13.862">
+<properties>
+<property name="LaTeX a" value="\div0">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX b" value="0=0">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="x+y=4">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX b" value="x=\frac{\placeholder{}}{\placeholder{}}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\abschluss-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-sim-iphone14" tests="3" failures="0" skipped="0" time="18.898" errors="0">
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S16 eindeutige Lösung: gekürzter Bruch physisch, ungekürzter Hinweis, gerundete Dezimalzahl virtuell" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="7.628">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="x=0{,}67">
+</property>
+<property name="LaTeX b" value="x=0{,}66">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-0913a-undete-Dezimalzahl-virtuell-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S17 unlösbar: Aussage, ℝ falsch, ∅ (⚡-Taste) richtig" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="5.534">
+<properties>
+<property name="LaTeX a" value="-3x">
+</property>
+<property name="LaTeX b" value="5=7">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-8cece--ℝ-falsch-∅-⚡-Taste-richtig-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Lösungsabschluss mit MathLive-Eingaben › S18 allgemeingültig: ℝ-Taste richtig, Variable z" classname="tests\schnittstelle\abschluss-mathlive.spec.js" time="5.736">
+<properties>
+<property name="LaTeX a" value="-2z">
+</property>
+<property name="LaTeX b" value="1=1">
+</property>
+<property name="LaTeX d" value="\varnothing">
+</property>
+<property name="LaTeX d" value="\mathbb{R}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\abschluss-mathlive-S-–-Lös-a5107--ℝ-Taste-richtig-Variable-z-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\kern-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-sim-iphone14" tests="11" failures="0" skipped="0" time="57.302" errors="0">
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.418">
+<properties>
+<property name="LaTeX b" value="3x-7=2x+5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="5.243">
+<properties>
+<property name="LaTeX b" value="-3(2x-5)=x+1">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick" classname="tests\schnittstelle\kern-mathlive.spec.js" time="5.089">
+<properties>
+<property name="LaTeX b" value="\frac{2x+3}{5}=7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \frac73)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.509">
+<properties>
+<property name="LaTeX b" value="3x=\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch" classname="tests\schnittstelle\kern-mathlive.spec.js" time="6.413">
+<properties>
+<property name="LaTeX b" value="2{,}5x-1{,}75=0">
+</property>
+<property name="LaTeX c" value="0{,}5x=1{,}25">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y" classname="tests\schnittstelle\kern-mathlive.spec.js" time="6.276">
+<properties>
+<property name="LaTeX b" value="3\cdot y-(y-4)=10">
+</property>
+<property name="LaTeX c" value="2\cdot(z+1)=2z+2">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell" classname="tests\schnittstelle\kern-mathlive.spec.js" time="4.361">
+<properties>
+<property name="LaTeX b" value="3x+5=3x+7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="8.163">
+<properties>
+<property name="LaTeX b" value="\frac{=3}{\placeholder{}}">
+</property>
+<property name="LaTeX c" value="x^2=4">
+</property>
+<property name="LaTeX a" value="\sqrt{x=2}">
+</property>
+<property name="LaTeX a" value="\sqrt{x}=2">
+</property>
+<property name="LaTeX d" value="x+y=4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03" classname="tests\schnittstelle\kern-mathlive.spec.js" time="2.637">
+<properties>
+<property name="LaTeX b" value="x=,5">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)" classname="tests\schnittstelle\kern-mathlive.spec.js" time="8.073">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX a" value="-5x-6">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX a" value="\cdot(-2)">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX a" value="\div x">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ" classname="tests\schnittstelle\kern-mathlive.spec.js" time="3.12">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\schnittstelle\schritt-mathlive.spec.js" timestamp="2026-11-29T20:10:59.416Z" hostname="schnittstelle-sim-iphone14" tests="4" failures="0" skipped="0" time="31.066" errors="0">
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="8.591">
+<properties>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=9">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="3x=15">
+</property>
+<property name="LaTeX a" value="-6">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="9.583">
+<properties>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x+12=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="-6x-4=18">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="18=-3(2x-4)">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="5.851">
+<properties>
+<property name="LaTeX a" value="\div6">
+</property>
+<property name="LaTeX b" value="z=\frac46">
+</property>
+<property name="LaTeX a" value="\cdot(-1)">
+</property>
+<property name="LaTeX b" value="z=-3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig" classname="tests\schnittstelle\schritt-mathlive.spec.js" time="7.041">
+<properties>
+<property name="LaTeX a" value="\div0">
+</property>
+<property name="LaTeX b" value="x=3">
+</property>
+<property name="LaTeX a" value="\cdot0">
+</property>
+<property name="LaTeX b" value="0=0">
+</property>
+<property name="LaTeX a" value="T">
+</property>
+<property name="LaTeX b" value="x+y=4">
+</property>
+<property name="LaTeX a" value="\div3">
+</property>
+<property name="LaTeX b" value="x=\frac{\placeholder{}}{\placeholder{}}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

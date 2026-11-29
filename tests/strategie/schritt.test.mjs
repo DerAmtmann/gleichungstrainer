@@ -204,7 +204,7 @@ describe('Lösungsverlauf (§16, §23)', () => {
     assert.equal(e.code, 'A01');
     assert.equal(weg, vorFehler, 'Ablehnung liefert denselben Zustand');
     ({ ergebnis: e, weg } = versucheSchritt(weg, '-2x+2', 'x=3'));
-    assert.equal(e.code, 'P01');
+    assert.deepEqual([e.code, e.schrittCode, e.belohnung, weg.zustand], ['P03', 'P01', true, 'abgeschlossen']);
     assert.equal(weg.schritte.length, 3);
     assert.equal(anfang.schritte.length, 1, 'früherer Zustand unverändert');
     assert.equal(vorFehler.schritte.length, 2);

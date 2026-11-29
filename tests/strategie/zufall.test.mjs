@@ -14,7 +14,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { erzeugeAufgaben } from '../../src/generator/generator.js';
-import { pruefeSchritt, starteLoesungsweg, versucheSchritt } from '../../src/strategie/index.js';
+import { pruefeSchritt, starteLoesungsweg, versucheSchritt, gibLoesungsmenge } from '../../src/strategie/index.js';
 import { TEXTE } from '../../src/rueckmeldung/texte.js';
 import {
   zufall, F, fAdd, fNeg, fMul, fNull, fGleich, fIst, sAdd, sMul, sDiv, sGleich, loesung, gleicheMenge,
@@ -23,7 +23,7 @@ import {
 
 const ANZAHL = Number(process.env.SCHRITT_ANZAHL ?? 2000); // je Level
 const SEED = 20261129;
-const statistik = { aufgaben: 0, schritte: 0, akzeptiert: 0, gegenproben: 0, codes: {}, fehlK01: 0, fehlK01Basis: 0, dauerMs: 0 };
+const statistik = { abschluesse: {}, aufgaben: 0, schritte: 0, akzeptiert: 0, gegenproben: 0, codes: {}, fehlK01: 0, fehlK01Basis: 0, dauerMs: 0 };
 const zaehle = (c) => { statistik.codes[c] = (statistik.codes[c] ?? 0) + 1; };
 
 const seiteAusGrund = (s) => [F(s.a), F(s.b)];
@@ -93,7 +93,9 @@ function schrittMitGegenproben(weg, L, R, op, v, w, kontext) {
   return weiter();
 }
 
+let belohnungen = 0;
 function uebernehme(weg, L, R, L2, R2, op, folge, tausch, kontext) {
+  if (weg.zustand === 'abgeschlossen') return { weg, L, R }; // durch einen Umweg bereits gelöst
   const t0 = performance.now();
   const { ergebnis, weg: neu } = versucheSchritt(weg, op.latex, folge);
   statistik.dauerMs = Math.max(statistik.dauerMs, performance.now() - t0);
@@ -101,7 +103,8 @@ function uebernehme(weg, L, R, L2, R2, op, folge, tausch, kontext) {
   // Ein reiner Seitenwechsel ohne Wertänderung (z. B. ·k auf 0=0) ist kein Fortschritt
   if (sGleich(L2, L) && sGleich(R2, R) && !tausch && ergebnis.code === 'O04') return { weg, L, R };
   assert.equal(ergebnis.ok, true, `${kontext}: korrekter Schritt abgelehnt: ${op.latex} → ${folge} (${ergebnis.code} ${ergebnis.detail})`);
-  assert.equal(ergebnis.code, 'P01');
+  assert.equal(ergebnis.schrittCode, 'P01');
+  if (ergebnis.belohnung) { belohnungen++; assert.equal(ergebnis.code, 'P03', `${kontext}: Abschluss ${folge}`); }
   assert.ok(gleicheMenge(loesung(L, R), loesung(L2, R2)), 'Referenz: Äquivalenzumformung');
   statistik.akzeptiert++;
   return { weg: neu, L: tausch ? R2 : L2, R: tausch ? L2 : R2 };
@@ -136,6 +139,7 @@ for (const level of [1, 2, 3, 4, 5]) {
       const v = aufgabe.variable, kontext = `L${level} #${nr} ${aufgabe.latex}`;
       statistik.aufgaben++;
       let weg = starteLoesungsweg(aufgabe);
+      belohnungen = 0;
       let L = seiteAusGrund(aufgabe.grundgleichung.links), R = seiteAusGrund(aufgabe.grundgleichung.rechts);
 
       // 1a. Klammerfehler (Level 3–5): eine Klammer einer Seite falsch aufgelöst, andere Seite unverändert → K01
@@ -168,10 +172,11 @@ for (const level of [1, 2, 3, 4, 5]) {
       const folgeT = gleichungLatex(L, R, v, w, tausch);
       const rT = versucheSchritt(weg, 'T', folgeT);
       statistik.schritte++; zaehle(rT.ergebnis.code);
+      if (rT.ergebnis.belohnung) belohnungen++;
       if (rT.ergebnis.code === 'O04') {
         assert.equal(folgeT, weg.schritte[weg.schritte.length - 1].latex.replace(/\s/g, ''), `${kontext}: O04 nur bei identischer Gleichung`);
       } else {
-        assert.equal(rT.ergebnis.code, 'P02', `${kontext}: T → ${folgeT} (${rT.ergebnis.code} ${rT.ergebnis.detail})`);
+        assert.equal(rT.ergebnis.schrittCode, 'P02', `${kontext}: T → ${folgeT} (${rT.ergebnis.code} ${rT.ergebnis.detail})`);
         statistik.akzeptiert++;
         weg = rT.weg; if (tausch) [L, R] = [R, L];
       }
@@ -189,6 +194,16 @@ for (const level of [1, 2, 3, 4, 5]) {
         assert.ok(fNull(L[0]) && fNull(R[0]), `${kontext}: Variable entfernt`);
         assert.equal(typ, aufgabe.loesung.typ, `${kontext}: Lösungstyp`);
         assert.equal(akt.analyse.typ, typ);
+        // Phase 9: Lösungsmenge angeben – zuerst falsch (korrigierbar, L04), dann richtig (P05/P06)
+        assert.equal(weg.zustand, 'loesungsmenge', `${kontext}: Lösungsmengenfeld`);
+        const falsch = gibLoesungsmenge(weg, typ === 'unloesbar' ? 'L=\\mathbb{R}' : 'L=\\varnothing');
+        assert.equal(falsch.ergebnis.code, 'L04'); assert.equal(falsch.weg, weg);
+        const richtig = gibLoesungsmenge(weg, typ === 'unloesbar' ? '\\varnothing' : '\\mathbb{R}');
+        assert.equal(richtig.ergebnis.code, typ === 'unloesbar' ? 'P05' : 'P06');
+        assert.equal(richtig.ergebnis.belohnung, true); belohnungen++;
+        assert.equal(belohnungen, 1, `${kontext}: Belohnung genau einmal`);
+        assert.equal(versucheSchritt(richtig.weg, 'T', '0=0').ergebnis.detail, 'aufgabe_abgeschlossen');
+        statistik.abschluesse[typ] = (statistik.abschluesse[typ] ?? 0) + 1;
         continue;
       }
       // b) Konstante von der Variablenseite
@@ -206,6 +221,9 @@ for (const level of [1, 2, 3, 4, 5]) {
       assert.ok(fIst(S[1], aufgabe.loesung.wert), `${kontext}: Lösung ${S[1]} ≠ Generator ${aufgabe.loesung.wert}`);
       const akt = weg.schritte[weg.schritte.length - 1].gleichung;
       assert.ok(akt.analyse.loesung.gleich(aufgabe.loesung.wert));
+      assert.equal(weg.zustand, 'abgeschlossen', `${kontext}: P03 erwartet, Endform ${weg.schritte[weg.schritte.length - 1].latex}`);
+      assert.equal(belohnungen, 1, `${kontext}: Belohnung genau einmal`);
+      statistik.abschluesse.eindeutig = (statistik.abschluesse.eindeutig ?? 0) + 1;
     }
   });
 }
@@ -213,7 +231,7 @@ for (const level of [1, 2, 3, 4, 5]) {
 function versucheMitT(weg, folge, kontext) {
   const r = versucheSchritt(weg, 'T', folge);
   statistik.schritte++; zaehle(r.ergebnis.code);
-  assert.equal(r.ergebnis.code, 'P02', `${kontext}: ausmultipliziert ${folge} → ${r.ergebnis.code}`);
+  assert.equal(r.ergebnis.schrittCode, 'P02', `${kontext}: ausmultipliziert ${folge} → ${r.ergebnis.code}`);
   statistik.akzeptiert++;
   return r;
 }

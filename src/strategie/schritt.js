@@ -11,9 +11,10 @@
 //   Keine Veränderung: strukturell identische Folgegleichung oder neutrale Operation +0, ·1, ÷1 → O04.
 //
 // Prüfreihenfolge: E01/E02 (Felder leer) → Operation lesen (O03, E03–E10) → Folgegleichung lesen
-// (E03–E08) → O04 → Annahme → Diagnose. Rundungen sind hier NICHT zugelassen: Die eng begrenzte
-// Ausnahme beim abschließenden Isolieren gehört zum Lösungsabschluss (M8, Phase 9).
-import { leseGleichung, leseOperation, wendeAn, CODES, KernFehler } from '../kern/index.js';
+// (E03–E08) → O04 → Annahme → Rundungsausnahme (M8, nur Äquivalenzumformung) → Diagnose.
+// Gerundete Werte werden sonst nie angenommen; insbesondere ist T kein Rundungsschlupfloch.
+import { leseGleichung, leseOperation, wendeAn, zahlZuLatex, CODES, KernFehler } from '../kern/index.js';
+import { rundungsausnahme } from '../abschluss/index.js';
 import { diagnoseAequivalenz, diagnoseTermumformung } from './diagnose.js';
 
 const leer = (s) => !String(s ?? '').replace(/\\[,;:! ]|\\quad|\\qquad|\s|\{\}/g, '').length;
@@ -77,6 +78,20 @@ export function pruefeSchritt({ vorher, operation, folge, variable }) {
     };
   }
 
+  if (op.art !== 'termumformung') {
+    const r = rundungsausnahme(soll, neu);
+    if (r?.code === 'P04') {
+      // Exakter Wert wird gespeichert, die gerundete Eingabe nur zur Anzeige (danach ≈ statt =).
+      const xLinks = neu.links.ast.art === 'variable';
+      const exaktLatex = xLinks ? `${variable}=${zahlZuLatex(r.exakt)}` : `${zahlZuLatex(r.exakt)}=${variable}`;
+      return {
+        ok: true, code: 'P04', art: op.art, operation: op, gleichung: leseGleichung(exaktLatex, variable),
+        vertauscht: xLinks !== (soll.links.a.gleich(1) && soll.links.b.istNull()),
+        nurSeitenwechsel: false, gerundet: { exakt: r.exakt, wert: r.gerundet, eingabe: neu },
+      };
+    }
+    if (r?.code === 'Z03') return { ok: false, code: 'Z03', detail: 'falsch_gerundet', feld: 'gleichung' };
+  }
   const d = op.art === 'termumformung' ? diagnoseTermumformung(alt, neu) : diagnoseAequivalenz(alt, op, neu);
   return { ok: false, code: d.code, detail: d.detail, feld: 'gleichung' };
 }

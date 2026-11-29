@@ -4,6 +4,7 @@
 // keine Vermutung aus der bloßen Anwesenheit einer Klammer). Sonst folgt die allgemeinere Meldung.
 // Die Diagnose entscheidet nie über Annahme/Ablehnung – das tut ausschließlich schritt.js.
 import { Affin, Rational, werteAus, wendeAn, zaehleKlammern, gleicheLoesungsmenge } from '../kern/index.js';
+import { nahe, vorzeitigGerundet } from '../abschluss/index.js';
 
 const MAX_INNERE_GLIEDER = 4; // 4^4 = 256 Varianten je Klammer – genügt für alle Schülerterme dieser Level
 
@@ -148,6 +149,8 @@ function diagnoseTermSeite(alt, neu) {
   if (neu.wert.gleich(alt.wert)) return null;
   if (zaehleKlammern(neu.ast) < zaehleKlammern(alt.ast) && enthaeltWert(klammerFehlerwerte(alt.ast), neu.wert)) return 'K01';
   if (enthaeltWert(ungleichartigWerte(alt.ast), neu.wert)) return 'T02';
+  // Gerundet bei einer Termumformung: Der Wert der Seite verändert sich (kein Rundungsschlupfloch)
+  if (hatDezimal(neu.ast) && nahe(alt.wert, neu.wert)) return 'O02';
   const d = neu.wert.minus(alt.wert);
   // T01 nur, wenn tatsächlich zusammengefasst wurde (weniger Summanden dieser Art) und der Fehler
   // ausschließlich in dieser Art liegt.
@@ -227,6 +230,10 @@ export function diagnoseAequivalenz(alt, op, neu) {
   }
   if (codes.includes('K01')) return { code: 'K01', detail: 'klammer_beim_umformen' };
   if (alt.analyse.typ === 'eindeutig' && gleicheLoesungsmenge(A, N)) return { code: 'O01', detail: 'andere_operation' };
+  // Z02: ein nicht abbrechender Wert wurde im Zwischenschritt gerundet
+  for (const [a, n] of [[erwartet.links, neu.links], [erwartet.rechts, neu.rechts], [erwartet.links, neu.rechts], [erwartet.rechts, neu.links]]) {
+    if (hatDezimal(n.ast) && vorzeitigGerundet(a, n.wert)) return { code: 'Z02', detail: 'vorzeitig_gerundet' };
+  }
   return { code: OP_CODE(op), detail: 'rechenfehler' };
 }
 
