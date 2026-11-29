@@ -1,0 +1,1019 @@
+{
+  "umgebung": {
+    "lauf": "lauf-14-schnittstelle-schritt",
+    "datum": "2026-11-29T19:33:27.598Z",
+    "dauerS": 112,
+    "betriebssystem": "Windows_NT 10.0.26200 (x64)",
+    "node": "v26.13.0",
+    "playwright": "1.65.1",
+    "mathlive": {
+      "standard": "0.107.1",
+      "vergleich": [
+        "0.111.4",
+        "0.101.0"
+      ]
+    },
+    "browser": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "webkit": "27.2"
+    },
+    "befehl": "npx playwright test (Konfiguration: playwright.config.js)"
+  },
+  "projekte": [
+    {
+      "projekt": "schnittstelle-chromium",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 15,
+      "pass": 15,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 15,
+      "pass": 15,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "art": "lokale Browser-Engine (Playwright-Build, Windows)",
+      "gesamt": 15,
+      "pass": 13,
+      "fail": 0,
+      "flaky": 2,
+      "skipped": 0
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "art": "SIMULIERT (Emulation, kein reales Gerät)",
+      "gesamt": 15,
+      "pass": 15,
+      "fail": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  ],
+  "tests": [
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell",
+      "status": "PASS",
+      "dauerMs": 3013,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x-7=2x+5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell",
+      "status": "PASS",
+      "dauerMs": 8601,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x-7=2x+5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell",
+      "status": "FLAKY",
+      "dauerMs": 4215,
+      "fehler": "Test timeout of 30000ms exceeded.",
+      "hinweise": [
+        "LaTeX b: 3x-7=2x+5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-webkit-retry1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S01 Grundgleichung virtuell",
+      "status": "PASS",
+      "dauerMs": 2897,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x-7=2x+5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c35cf-S01-Grundgleichung-virtuell-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell",
+      "status": "PASS",
+      "dauerMs": 2972,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: -3(2x-5)=x+1"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell",
+      "status": "PASS",
+      "dauerMs": 10505,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: -3(2x-5)=x+1"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell",
+      "status": "FLAKY",
+      "dauerMs": 10799,
+      "fehler": "Test timeout of 30000ms exceeded.",
+      "hinweise": [
+        "LaTeX b: -3(2x-5)=x+1"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-webkit-retry1/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S02 Klammer mit negativem Faktor virtuell",
+      "status": "PASS",
+      "dauerMs": 3185,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: -3(2x-5)=x+1"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-be960-t-negativem-Faktor-virtuell-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick",
+      "status": "PASS",
+      "dauerMs": 2884,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{2x+3}{5}=7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick",
+      "status": "PASS",
+      "dauerMs": 9338,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{2x+3}{5}=7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick",
+      "status": "PASS",
+      "dauerMs": 5033,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{2x+3}{5}=7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S03 Bruch virtuell, Nenner per Tap/Klick",
+      "status": "PASS",
+      "dauerMs": 3055,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{2x+3}{5}=7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-01058-rtuell-Nenner-per-Tap-Klick-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \\frac73)",
+      "status": "PASS",
+      "dauerMs": 2517,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x=\\frac73"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \\frac73)",
+      "status": "PASS",
+      "dauerMs": 5383,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x=\\frac73"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \\frac73)",
+      "status": "PASS",
+      "dauerMs": 2677,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x=\\frac73"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S04 einstelliger Bruch physisch (MathLive-Kurzform \\frac73)",
+      "status": "PASS",
+      "dauerMs": 1961,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x=\\frac73"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-6e3aa-h-MathLive-Kurzform-frac73--schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch",
+      "status": "PASS",
+      "dauerMs": 2680,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 2{,}5x-1{,}75=0",
+        "LaTeX c: 0{,}5x=1{,}25"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch",
+      "status": "PASS",
+      "dauerMs": 3748,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 2{,}5x-1{,}75=0",
+        "LaTeX c: 0{,}5x=1{,}25"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch",
+      "status": "PASS",
+      "dauerMs": 4161,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 2{,}5x-1{,}75=0",
+        "LaTeX c: 0{,}5x=1{,}25"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S05 Dezimalkomma virtuell und physisch",
+      "status": "PASS",
+      "dauerMs": 3362,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 2{,}5x-1{,}75=0",
+        "LaTeX c: 0{,}5x=1{,}25"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0735d-komma-virtuell-und-physisch-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y",
+      "status": "PASS",
+      "dauerMs": 2595,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3\\cdot y-(y-4)=10",
+        "LaTeX c: 2\\cdot(z+1)=2z+2"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y",
+      "status": "PASS",
+      "dauerMs": 4641,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3\\cdot y-(y-4)=10",
+        "LaTeX c: 2\\cdot(z+1)=2z+2"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y",
+      "status": "PASS",
+      "dauerMs": 4435,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3\\cdot y-(y-4)=10",
+        "LaTeX c: 2\\cdot(z+1)=2z+2"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S06 Malpunkt virtuell und physisch (*), Minusklammer, Variable y",
+      "status": "PASS",
+      "dauerMs": 3451,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3\\cdot y-(y-4)=10",
+        "LaTeX c: 2\\cdot(z+1)=2z+2"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-b4cb0-sch-Minusklammer-Variable-y-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell",
+      "status": "PASS",
+      "dauerMs": 1946,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x+5=3x+7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell",
+      "status": "PASS",
+      "dauerMs": 3749,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x+5=3x+7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell",
+      "status": "PASS",
+      "dauerMs": 3047,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x+5=3x+7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S07 unlösbar virtuell",
+      "status": "PASS",
+      "dauerMs": 3125,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: 3x+5=3x+7"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-1ff06-lesen-S07-unlösbar-virtuell-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03",
+      "status": "PASS",
+      "dauerMs": 3524,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{=3}{\\placeholder{}}",
+        "LaTeX c: x^2=4",
+        "LaTeX a: \\sqrt{x=2}",
+        "LaTeX a: \\sqrt{x}=2",
+        "LaTeX d: x+y=4"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03",
+      "status": "PASS",
+      "dauerMs": 6043,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{=3}{\\placeholder{}}",
+        "LaTeX c: x^2=4",
+        "LaTeX a: \\sqrt{x=2}",
+        "LaTeX a: \\sqrt{x}=2",
+        "LaTeX d: x+y=4"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03",
+      "status": "PASS",
+      "dauerMs": 5743,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{=3}{\\placeholder{}}",
+        "LaTeX c: x^2=4",
+        "LaTeX a: \\sqrt{x=2}",
+        "LaTeX a: \\sqrt{x}=2",
+        "LaTeX d: x+y=4"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S08 Fehlerfälle: leerer Bruch E03, Potenz E06, Wurzel E06, fremde Variable E05, Komma ohne Ziffer E03",
+      "status": "PASS",
+      "dauerMs": 6260,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: \\frac{=3}{\\placeholder{}}",
+        "LaTeX c: x^2=4",
+        "LaTeX a: \\sqrt{x=2}",
+        "LaTeX a: \\sqrt{x}=2",
+        "LaTeX d: x+y=4"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-0c8b2-e-E05-Komma-ohne-Ziffer-E03-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03",
+      "status": "PASS",
+      "dauerMs": 1249,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: x=,5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03",
+      "status": "PASS",
+      "dauerMs": 3115,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: x=,5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03",
+      "status": "PASS",
+      "dauerMs": 1883,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: x=,5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S09 Komma ohne vorangehende Ziffer physisch → E03",
+      "status": "PASS",
+      "dauerMs": 2522,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX b: x=,5"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-d98be-hende-Ziffer-physisch-→-E03-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)",
+      "status": "PASS",
+      "dauerMs": 3511,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX a: -5x-6",
+        "LaTeX a: \\div3",
+        "LaTeX a: \\cdot(-2)",
+        "LaTeX a: \\cdot0",
+        "LaTeX a: \\div x"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)",
+      "status": "PASS",
+      "dauerMs": 6012,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX a: -5x-6",
+        "LaTeX a: \\div3",
+        "LaTeX a: \\cdot(-2)",
+        "LaTeX a: \\cdot0",
+        "LaTeX a: \\div x"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)",
+      "status": "PASS",
+      "dauerMs": 6802,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX a: -5x-6",
+        "LaTeX a: \\div3",
+        "LaTeX a: \\cdot(-2)",
+        "LaTeX a: \\cdot0",
+        "LaTeX a: \\div x"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S10 Operationen aus Feld A: T, −5x−6, ÷3, ·(−2)",
+      "status": "PASS",
+      "dauerMs": 7133,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX a: -5x-6",
+        "LaTeX a: \\div3",
+        "LaTeX a: \\cdot(-2)",
+        "LaTeX a: \\cdot0",
+        "LaTeX a: \\div x"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-f2d48-aus-Feld-A-T-−5x−6-÷3-·-−2--schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ",
+      "status": "PASS",
+      "dauerMs": 1358,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ",
+      "status": "PASS",
+      "dauerMs": 3229,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ",
+      "status": "PASS",
+      "dauerMs": 2499,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/kern-mathlive.spec.js",
+      "titel": "S – MathLive-LaTeX wird vom Kern exakt gelesen › S11 Lösungsmenge aus Feld D: ⚡ → ∅, ℝ",
+      "status": "PASS",
+      "dauerMs": 2162,
+      "fehler": null,
+      "hinweise": [],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/kern-mathlive-S-–-MathLive-c2529-ngsmenge-aus-Feld-D-⚡-→-∅-ℝ-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation",
+      "status": "PASS",
+      "dauerMs": 3613,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: -6",
+        "LaTeX b: 3x=9",
+        "LaTeX a: -6",
+        "LaTeX b: 3x=15",
+        "LaTeX a: -6",
+        "LaTeX b: x=3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation",
+      "status": "PASS",
+      "dauerMs": 7241,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: -6",
+        "LaTeX b: 3x=9",
+        "LaTeX a: -6",
+        "LaTeX b: 3x=15",
+        "LaTeX a: -6",
+        "LaTeX b: x=3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation",
+      "status": "PASS",
+      "dauerMs": 7229,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: -6",
+        "LaTeX b: 3x=9",
+        "LaTeX a: -6",
+        "LaTeX b: 3x=15",
+        "LaTeX a: -6",
+        "LaTeX b: x=3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S12 Äquivalenzumformung −6 richtig, einseitig, falsche Operation",
+      "status": "PASS",
+      "dauerMs": 8296,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: -6",
+        "LaTeX b: 3x=9",
+        "LaTeX a: -6",
+        "LaTeX b: 3x=15",
+        "LaTeX a: -6",
+        "LaTeX b: x=3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-8c94f-einseitig-falsche-Operation-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel",
+      "status": "PASS",
+      "dauerMs": 4524,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX b: -6x+12=18",
+        "LaTeX a: T",
+        "LaTeX b: -6x-4=18",
+        "LaTeX a: T",
+        "LaTeX b: 18=-3(2x-4)"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel",
+      "status": "PASS",
+      "dauerMs": 7969,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX b: -6x+12=18",
+        "LaTeX a: T",
+        "LaTeX b: -6x-4=18",
+        "LaTeX a: T",
+        "LaTeX b: 18=-3(2x-4)"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel",
+      "status": "PASS",
+      "dauerMs": 8666,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX b: -6x+12=18",
+        "LaTeX a: T",
+        "LaTeX b: -6x-4=18",
+        "LaTeX a: T",
+        "LaTeX b: 18=-3(2x-4)"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S13 Termumformung T: Klammer richtig und falsch aufgelöst, Seitenwechsel",
+      "status": "PASS",
+      "dauerMs": 9327,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: T",
+        "LaTeX b: -6x+12=18",
+        "LaTeX a: T",
+        "LaTeX b: -6x-4=18",
+        "LaTeX a: T",
+        "LaTeX b: 18=-3(2x-4)"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-48993-sch-aufgelöst-Seitenwechsel-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z",
+      "status": "PASS",
+      "dauerMs": 2896,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div6",
+        "LaTeX b: z=\\frac46",
+        "LaTeX a: \\cdot(-1)",
+        "LaTeX b: z=-3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z",
+      "status": "PASS",
+      "dauerMs": 5840,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div6",
+        "LaTeX b: z=\\frac46",
+        "LaTeX a: \\cdot(-1)",
+        "LaTeX b: z=-3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z",
+      "status": "PASS",
+      "dauerMs": 5231,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div6",
+        "LaTeX b: z=\\frac46",
+        "LaTeX a: \\cdot(-1)",
+        "LaTeX b: z=-3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S14 Division mit Bruchergebnis, Multiplikation mit negativer Zahl, Variable z",
+      "status": "PASS",
+      "dauerMs": 5519,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div6",
+        "LaTeX b: z=\\frac46",
+        "LaTeX a: \\cdot(-1)",
+        "LaTeX b: z=-3"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-7a92b-t-negativer-Zahl-Variable-z-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-chromium",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig",
+      "status": "PASS",
+      "dauerMs": 4201,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div0",
+        "LaTeX b: x=3",
+        "LaTeX a: \\cdot0",
+        "LaTeX b: 0=0",
+        "LaTeX a: T",
+        "LaTeX b: x+y=4",
+        "LaTeX a: \\div3",
+        "LaTeX b: x=\\frac{\\placeholder{}}{\\placeholder{}}"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-chromium/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-firefox",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig",
+      "status": "PASS",
+      "dauerMs": 6743,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div0",
+        "LaTeX b: x=3",
+        "LaTeX a: \\cdot0",
+        "LaTeX b: 0=0",
+        "LaTeX a: T",
+        "LaTeX b: x+y=4",
+        "LaTeX a: \\div3",
+        "LaTeX b: x=\\frac{\\placeholder{}}{\\placeholder{}}"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-firefox/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-webkit",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig",
+      "status": "PASS",
+      "dauerMs": 8251,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div0",
+        "LaTeX b: x=3",
+        "LaTeX a: \\cdot0",
+        "LaTeX b: 0=0",
+        "LaTeX a: T",
+        "LaTeX b: x+y=4",
+        "LaTeX a: \\div3",
+        "LaTeX b: x=\\frac{\\placeholder{}}{\\placeholder{}}"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-webkit/test-finished-1.png"
+      ]
+    },
+    {
+      "projekt": "schnittstelle-sim-iphone14",
+      "datei": "tests/schnittstelle/schritt-mathlive.spec.js",
+      "titel": "S – Schrittprüfung mit MathLive-Eingaben › S15 Fehlerfälle über die Tastatur: ÷0, ·0, fremde Variable, unvollständig",
+      "status": "PASS",
+      "dauerMs": 6400,
+      "fehler": null,
+      "hinweise": [
+        "LaTeX a: \\div0",
+        "LaTeX b: x=3",
+        "LaTeX a: \\cdot0",
+        "LaTeX b: 0=0",
+        "LaTeX a: T",
+        "LaTeX b: x+y=4",
+        "LaTeX a: \\div3",
+        "LaTeX b: x=\\frac{\\placeholder{}}{\\placeholder{}}"
+      ],
+      "anhaenge": [
+        "../2026-11-29T19-33-27/artefakte/schritt-mathlive-S-–-Schri-63c06-emde-Variable-unvollständig-schnittstelle-sim-iphone14/test-finished-1.png"
+      ]
+    }
+  ]
+}

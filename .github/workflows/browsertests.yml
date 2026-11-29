@@ -45,6 +45,13 @@ jobs:
           tail -n 80 generator.log
           node tools/ci-annotation.mjs generator generator.log $rc
           exit $rc
+      - name: Schrittprüfung (Phase 8, 10.000 Lösungswege mit Gegenproben)
+        shell: bash {0}
+        run: |
+          npm run test:strategie > strategie.log 2>&1; rc=$?
+          tail -n 80 strategie.log
+          node tools/ci-annotation.mjs strategie strategie.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit
       - if: always()
