@@ -31,5 +31,8 @@ Während der Entwicklung gefundene und behobene Fehler – beide lagen im **Test
 Geändert wurden außerhalb des Kerns nur Testkonfiguration (neue Projekte `schnittstelle-*`), Berichtswerkzeug (Kennzeichnung `-sim-` als Simulation), npm-Skripte und CI. Labor und MathLive unverändert.
 Eingabetests Chromium/Firefox/WebKit (`berichte/lauf-13-regression-desktop/BERICHT.md`): **249 bestanden, 0 fehlgeschlagen, 1 FLAKY, 2 übersprungen** (wie bisher, umgebungsbedingt). FLAKY: `[webkit] K-Bruch`, Zeitüberschreitung im ersten Versuch unter Parallellast (bekannter Befund 7 aus Phase 4.2). Einzeln wiederholt (5×, seriell, ohne Wiederholungsversuch): 10/10 bestanden.
 
-## 5. Gate
+## 5. Cloud (GitHub Actions, Linux, Node 24)
+Erster Lauf (Commit f1d0efd): Kernschritt fehlgeschlagen ohne lesbare Ursache. Wahrscheinlich nimmt Node 24 bei `node --test` kein Verzeichnis an (gleicher Befund wie in Phase 4.2); lokal lief Node 26. Behoben durch eine explizite Dateiliste und eine öffentliche Ergebnis-Annotation. Zweiter Lauf (Commit 79eb5f8): Linux-Job **bestanden**, Annotation „kern – bestanden 54, fehlgeschlagen 0“. Im selben Job bestanden die Eingabetests und die Schnittstellentests in Chromium, Firefox und WebKit.
+
+## 6. Gate
 Phase 6 ist technisch abgeschlossen. Nächste wesentliche Phase: **Phase 7 Aufgabengenerator** – nur nach ausdrücklicher Freigabe.
