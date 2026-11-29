@@ -18,6 +18,8 @@ Das Original-CSS wird automatisch und byte-genau aus der Referenzdatei übernomm
 | `tests/oberflaeche/trainer.spec.js` O01–O09 und L (7 Bildschirmgrößen 320–1366 px), siehe unten | **78/78 bestanden, ohne Wiederholung**, 2 bewusst übersprungen (physische Tastatur auf simulierten Telefonen) – Lauf `berichte/lauf-16-oberflaeche` |
 | dieselben WebKit-Tests seriell, dreifach wiederholt (`--repeat-each=3`, ohne Wiederholung) | 93/93 bestanden |
 | `tests/webdriver/trainer.test.mjs` WT01–WT05 (für echtes Safari in der Cloud), lokal im echten Edge 158 | 5/5 bestanden |
+| **Cloud (GitHub Actions, Lauf 46311314588):** Trainer WT01–WT05 im **echten Safari** | **5/5 in Safari 26.6 (macOS 15.7, Intel) und 5/5 in Safari 27.2 (macOS 26.7, Apple Silicon)** |
+| Cloud: Linux (Kern, Generator, Schrittprüfung, Abschluss, Oberfläche in Chromium/Firefox/WebKit, Labor), Windows (echtes Edge und Chrome) | alle Jobs erfolgreich |
 | Regression Eingabelabor und Schnittstelle (Chromium, Firefox, WebKit) | 267 bestanden, 1 Wiederholung (WebKit L04, Zeitüberschreitung unter Parallellast – bekannt seit Phase 6) – Lauf `berichte/lauf-16-regression-labor` |
 | Regression Originale 11/11, Kern 54/54, Generator 20/20, Schrittprüfung 48/48, Abschluss 21/21 | bestanden |
 
@@ -40,7 +42,7 @@ Die Layouttests prüfen 320, 360, 390, 414, 768, 1024 und 1366 px Breite:
 - alle 27 Tasten im Bild;
 - kleinste Taste mindestens 40 px.
 
-Simulation: iPhone 14 und Pixel 7 sind Emulationen, keine realen Geräte. Das echte Safari unter macOS läuft erst im Cloud-Lauf. Reale Telefone sind nicht getestet, Phase 5 bleibt offen.
+Simulation: iPhone 14 und Pixel 7 sind Emulationen, keine realen Geräte. Das echte Safari unter macOS ist im Cloud-Lauf bestanden. Die iOS-Simulatoren dienen weiterhin nur der Diagnose: Ferngesteuerte Tipps wirken dort nicht (Befund seit Phase 4.2), daher schlagen dort wie bisher die Tippproben fehl. Reale Telefone sind nicht getestet, Phase 5 bleibt offen.
 
 **Umgebungsgrenze:** Playwright-WebKit unter Windows hat kein AudioContext; MathLive greift beim Löschen ungeprüft darauf zu (Befund seit Phase 4.2). Nur diese eine Meldung, nur in dieser Umgebung, ist von der Prüfung „keine Konsolenfehler“ ausgenommen und wird im Bericht vermerkt. Echtes Safari besitzt AudioContext.
 
