@@ -32,7 +32,12 @@ jobs:
       - run: npm ci
       - run: npm run test:integritaet
       - name: Mathematischer Kern (Phase 6, ohne Browser)
-        run: npm run test:kern
+        shell: bash {0}
+        run: |
+          npm run test:kern > kern.log 2>&1; rc=$?
+          tail -n 80 kern.log
+          node tools/ci-annotation.mjs kern kern.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit
       - if: always()

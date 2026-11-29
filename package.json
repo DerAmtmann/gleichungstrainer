@@ -18,7 +18,7 @@
     "test:android": "playwright test -c playwright.android.config.js",
     "test:webdriver": "node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/",
     "test": "npm run test:integritaet && npm run test:kern && playwright test; node tools/bericht.mjs",
-    "test:kern": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/kern/junit.xml tests/kern/",
+    "test:kern": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/kern/junit.xml tests/kern/rational.test.mjs tests/kern/gleichung.test.mjs tests/kern/zufall.test.mjs",
     "test:schnittstelle": "playwright test --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=schnittstelle-sim-iphone14"
   },
   "dependencies": {
