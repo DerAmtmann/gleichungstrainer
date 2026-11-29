@@ -38,6 +38,13 @@ jobs:
           tail -n 80 kern.log
           node tools/ci-annotation.mjs kern kern.log $rc
           exit $rc
+      - name: Aufgabengenerator (Phase 7, 10.000 Aufgaben je Level, Statistik)
+        shell: bash {0}
+        run: |
+          npm run test:generator > generator.log 2>&1; rc=$?
+          tail -n 80 generator.log
+          node tools/ci-annotation.mjs generator generator.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit
       - if: always()

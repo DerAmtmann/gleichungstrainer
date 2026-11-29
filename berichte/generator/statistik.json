@@ -1,0 +1,312 @@
+{
+  "seed": 20261129,
+  "jeLevel": 10000,
+  "Z": 4,
+  "laufzeiten": {
+    "L1": {
+      "mittelMs": 0.03471435000000774,
+      "medianMs": 0.02550000000064756,
+      "maxMs": 5.758899999999812
+    },
+    "L2": {
+      "mittelMs": 0.023144330000005264,
+      "medianMs": 0.01650000000063301,
+      "maxMs": 0.7223999999996522
+    },
+    "L3": {
+      "mittelMs": 0.03352217999999885,
+      "medianMs": 0.02370000000064465,
+      "maxMs": 1.3121999999993932
+    },
+    "L4": {
+      "mittelMs": 0.049668379999994884,
+      "medianMs": 0.03819999999996071,
+      "maxMs": 1.7224000000005617
+    },
+    "L5": {
+      "mittelMs": 0.12986071999999668,
+      "medianMs": 0.04839999999967404,
+      "maxMs": 5.060699999999997
+    }
+  },
+  "stat": {
+    "L1 Lösungstyp": {
+      "eindeutig": 8982,
+      "unloesbar": 515,
+      "allgemeingueltig": 503
+    },
+    "L1 Variable": {
+      "x": 3422,
+      "y": 3242,
+      "z": 3336
+    },
+    "L1 Lösungsart": {
+      "bruch": 2948,
+      "ganz": 3058,
+      "dezimal": 2976
+    },
+    "L1 Lösungsvorzeichen": {
+      "negativ": 4373,
+      "positiv": 4558,
+      "null": 51
+    },
+    "L1 Seite mit Einzelsummand": {
+      "links": 4706,
+      "rechts": 4791
+    },
+    "L1 Einzelsummand (eindeutig)": {
+      "Variablenterm": 4481,
+      "Konstante": 4501
+    },
+    "L1 Reihenfolge zweier Summanden": {
+      "Variable zuerst": 4715,
+      "Konstante zuerst": 4782
+    },
+    "L2 Lösungstyp": {
+      "eindeutig": 8966,
+      "allgemeingueltig": 496,
+      "unloesbar": 538
+    },
+    "L2 Variable": {
+      "y": 3326,
+      "x": 3364,
+      "z": 3310
+    },
+    "L2 Lösungsart": {
+      "ganz": 2989,
+      "dezimal": 2975,
+      "bruch": 3002
+    },
+    "L2 Lösungsvorzeichen": {
+      "negativ": 4470,
+      "positiv": 4440,
+      "null": 56
+    },
+    "L2 Reihenfolge zweier Summanden": {
+      "Variable zuerst": 9897,
+      "Konstante zuerst": 10103
+    },
+    "L3 Lösungstyp": {
+      "eindeutig": 8970,
+      "unloesbar": 526,
+      "allgemeingueltig": 504
+    },
+    "L3 Variable": {
+      "z": 3248,
+      "x": 3349,
+      "y": 3403
+    },
+    "L3 Lösungsart": {
+      "ganz": 2917,
+      "bruch": 3066,
+      "dezimal": 2987
+    },
+    "L3 Lösungsvorzeichen": {
+      "positiv": 4409,
+      "negativ": 4500,
+      "null": 61
+    },
+    "L3 Klammertyp": {
+      "B": 3090,
+      "C": 2022,
+      "A": 3939,
+      "D": 949
+    },
+    "L3 Klammerfaktor B": {
+      "-8": 345,
+      "-7": 349,
+      "-3": 362,
+      "-2": 325,
+      "-10": 345,
+      "-9": 344,
+      "-6": 331,
+      "-4": 317,
+      "-5": 372
+    },
+    "L3 Klammerinhalt Reihenfolge": {
+      "Konstante zuerst": 5013,
+      "Variable zuerst": 4987
+    },
+    "L3 Klammerinhalt Vorzeichen": {
+      "−Variable +Konstante": 2427,
+      "+Variable −Konstante": 2560,
+      "+Variable +Konstante": 2487,
+      "−Variable −Konstante": 2526
+    },
+    "L3 Klammerposition": {
+      "anfang": 3384,
+      "ende": 3386,
+      "mitte": 3230
+    },
+    "L3 Klammerseite": {
+      "rechts": 5026,
+      "links": 4974
+    },
+    "L3 Klammerfaktor C": {
+      "-1": 2022
+    },
+    "L3 Klammerfaktor A": {
+      "2": 426,
+      "3": 445,
+      "4": 440,
+      "5": 427,
+      "6": 465,
+      "7": 439,
+      "8": 454,
+      "9": 411,
+      "10": 432
+    },
+    "L3 Klammerfaktor D": {
+      "1": 949
+    },
+    "L4 Lösungstyp": {
+      "eindeutig": 8984,
+      "allgemeingueltig": 500,
+      "unloesbar": 516
+    },
+    "L4 Variable": {
+      "z": 3351,
+      "x": 3330,
+      "y": 3319
+    },
+    "L4 Lösungsart": {
+      "dezimal": 2967,
+      "bruch": 2989,
+      "ganz": 3028
+    },
+    "L4 Lösungsvorzeichen": {
+      "negativ": 4493,
+      "positiv": 4427,
+      "null": 64
+    },
+    "L4 Klammertyp": {
+      "A": 7934,
+      "B": 6155,
+      "D": 1951,
+      "C": 3960
+    },
+    "L4 Klammerfaktor A": {
+      "2": 872,
+      "3": 884,
+      "4": 842,
+      "5": 883,
+      "6": 875,
+      "7": 865,
+      "8": 912,
+      "9": 930,
+      "10": 871
+    },
+    "L4 Klammerinhalt Reihenfolge": {
+      "Variable zuerst": 9969,
+      "Konstante zuerst": 10031
+    },
+    "L4 Klammerinhalt Vorzeichen": {
+      "+Variable +Konstante": 5028,
+      "+Variable −Konstante": 4989,
+      "−Variable +Konstante": 4990,
+      "−Variable −Konstante": 4993
+    },
+    "L4 Klammerposition": {
+      "ende": 6696,
+      "anfang": 6686,
+      "allein": 4913,
+      "mitte": 1705
+    },
+    "L4 äußere Summanden je Seite": {
+      "Variable/Konstante": 5046,
+      "–/Konstante": 4872,
+      "–/–": 4913,
+      "Variable/–": 5169
+    },
+    "L4 Klammerfaktor B": {
+      "-10": 640,
+      "-8": 703,
+      "-7": 686,
+      "-4": 662,
+      "-9": 699,
+      "-3": 650,
+      "-2": 742,
+      "-6": 705,
+      "-5": 668
+    },
+    "L4 Klammerfaktor D": {
+      "1": 1951
+    },
+    "L4 Klammerfaktor C": {
+      "-1": 3960
+    },
+    "L5 Lösungstyp": {
+      "eindeutig": 8973,
+      "allgemeingueltig": 513,
+      "unloesbar": 514
+    },
+    "L5 Variable": {
+      "z": 3334,
+      "y": 3267,
+      "x": 3399
+    },
+    "L5 Lösungsart": {
+      "dezimal": 2960,
+      "bruch": 2984,
+      "ganz": 3029
+    },
+    "L5 Lösungsvorzeichen": {
+      "positiv": 4470,
+      "negativ": 4427,
+      "null": 76
+    },
+    "L5 Klammertyp": {
+      "C": 6095,
+      "B": 8978,
+      "A": 11977,
+      "D": 2950
+    },
+    "L5 Klammerfaktor C": {
+      "-1": 6095
+    },
+    "L5 Klammerinhalt Reihenfolge": {
+      "Variable zuerst": 15043,
+      "Konstante zuerst": 14957
+    },
+    "L5 Klammerinhalt Vorzeichen": {
+      "−Variable −Konstante": 7361,
+      "−Variable +Konstante": 7660,
+      "+Variable −Konstante": 7470,
+      "+Variable +Konstante": 7509
+    },
+    "L5 Klammerposition": {
+      "anfang": 8407,
+      "mitte": 13228,
+      "ende": 8365
+    },
+    "L5 Klammerfaktor B": {
+      "-5": 1006,
+      "-10": 962,
+      "-9": 1017,
+      "-3": 992,
+      "-4": 968,
+      "-6": 1019,
+      "-7": 1006,
+      "-2": 999,
+      "-8": 1009
+    },
+    "L5 Seite mit zwei Klammern": {
+      "links": 4923,
+      "rechts": 5077
+    },
+    "L5 Klammerfaktor A": {
+      "2": 1277,
+      "3": 1265,
+      "4": 1313,
+      "5": 1340,
+      "6": 1346,
+      "7": 1322,
+      "8": 1383,
+      "9": 1338,
+      "10": 1393
+    },
+    "L5 Klammerfaktor D": {
+      "1": 2950
+    }
+  }
+}
