@@ -1,0 +1,1985 @@
+<testsuites id="" name="" tests="252" failures="0" skipped="2" errors="0" time="242.201355">
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="4" failures="0" skipped="0" time="12.912" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version" classname="tests\eingabe\01-laden-und-layout.spec.js" time="2.423">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv" classname="tests\eingabe\01-laden-und-layout.spec.js" time="2.348">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite" classname="tests\eingabe\01-laden-und-layout.spec.js" time="5.462">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="2.679">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="29" failures="0" skipped="0" time="44.422" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-7" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.323">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-8" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.356">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-9" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.432">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-4" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.14">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-5" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.159">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-6" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.081">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-1" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.337">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-2" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.333">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-3" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.427">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-0" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.488">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-+" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.805">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-−" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.749">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-·" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.881">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-÷" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.716">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-(" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.556">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-)" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.504">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruch" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.438">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.474">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-x" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.468">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-y" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.435">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-z" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.476">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-T" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.583">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.702">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.665">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-=" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.682">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.909">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.317">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.68">
+<properties>
+<property name="value (roh)" value="\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein" classname="tests\eingabe\02-einzeltasten.spec.js" time="1.306">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\03-ausdruecke.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="18" failures="0" skipped="0" time="33.4" errors="0">
+<testcase name="A – Testausdrücke › A01 3x−7=2x+5 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.775">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.758">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.686">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A04 −7/3 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.073">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A05 2,5x−1,75 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.2">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.445">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.004">
+<properties>
+<property name="Komma-Verhalten" value="{&quot;0,5&quot;:&quot;0{,}5&quot;,&quot;,5&quot;:&quot;,5&quot;,&quot;x,5&quot;:&quot;x,5&quot;,&quot;3,0&quot;:&quot;3{,}0&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A07 −3(2x−5) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.814">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.242">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.586">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / " classname="tests\eingabe\03-ausdruecke.spec.js" time="1.422">
+<properties>
+<property name="LaTeX" value="\frac{(x^3-2x)}{(x^2+1)}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.374">
+<properties>
+<property name="x^23 ergibt" value="x^23">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.871">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.933">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.006">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.651">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A15 physisch * → ·, / → Bruch" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.821">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks" classname="tests\eingabe\03-ausdruecke.spec.js" time="1.739">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="13" failures="0" skipped="0" time="23.598" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.456">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.46">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.783">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.328">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.856">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.12">
+<properties>
+<property name="Rücktasten bis leer" value="4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.926">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.83">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.094">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.079">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.72">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.334">
+<properties>
+<property name="LaTeX nach Rücknavigation" value="\frac{1}{20}+3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="1.612">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="10" failures="0" skipped="0" time="25.292" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld" classname="tests\eingabe\05-fokus.spec.js" time="1.689">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.19">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="2.85">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="2.293">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler" classname="tests\eingabe\05-fokus.spec.js" time="1.793">
+<properties>
+<property name="change-Ereignis bei Enter" value="true">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein" classname="tests\eingabe\05-fokus.spec.js" time="1.73">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.081">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.65">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.641">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="1.375">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\06-diagnose.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="6" failures="0" skipped="0" time="9.34" errors="0">
+<testcase name="D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren" classname="tests\eingabe\06-diagnose.spec.js" time="2.48">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen" classname="tests\eingabe\06-diagnose.spec.js" time="2.107">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren" classname="tests\eingabe\06-diagnose.spec.js" time="1.697">
+<properties>
+<property name="Kopierergebnis" value="17:47:45 Diagnose kopiert">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf" classname="tests\eingabe\06-diagnose.spec.js" time="1.677">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt" classname="tests\eingabe\06-diagnose.spec.js" time="0.701">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen" classname="tests\eingabe\06-diagnose.spec.js" time="0.678">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\07-responsive.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="3" failures="0" skipped="0" time="8.903" errors="0">
+<testcase name="R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße" classname="tests\eingabe\07-responsive.spec.js" time="3.588">
+<properties>
+<property name="Hinweis Zielgröße &lt; 44 px" value="phone-320x568: min. 37.5×48.0 px">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht" classname="tests\eingabe\07-responsive.spec.js" time="2.701">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich" classname="tests\eingabe\07-responsive.spec.js" time="2.614">
+<properties>
+<property name="Feld D" value="{&quot;y&quot;:34,&quot;h&quot;:63,&quot;vpH&quot;:720}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\08-qwertz.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.725" errors="0">
+<testcase name="Q01 QWERTZ-Tastencodes (Chromium/CDP)" classname="tests\eingabe\08-qwertz.spec.js" time="2.725">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="4" failures="0" skipped="0" time="30.338" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version" classname="tests\eingabe\01-laden-und-layout.spec.js" time="6.796">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv" classname="tests\eingabe\01-laden-und-layout.spec.js" time="5.836">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite" classname="tests\eingabe\01-laden-und-layout.spec.js" time="8.921">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="8.785">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="29" failures="0" skipped="0" time="112.582" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-7" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.383">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-8" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.565">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-9" classname="tests\eingabe\02-einzeltasten.spec.js" time="5.049">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-4" classname="tests\eingabe\02-einzeltasten.spec.js" time="5.239">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-5" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.816">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-6" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.942">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-1" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.592">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-2" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.734">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-3" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.439">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-0" classname="tests\eingabe\02-einzeltasten.spec.js" time="5.013">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-+" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.607">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-−" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.193">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-·" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.332">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-÷" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.424">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-(" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.507">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-)" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.921">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruch" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.509">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.547">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-x" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.456">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-y" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.553">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-z" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.259">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-T" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.414">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.93">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.953">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-=" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.303">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.21">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.982">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.256">
+<properties>
+<property name="value (roh)" value="\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.454">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\03-ausdruecke.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="18" failures="0" skipped="0" time="70.666" errors="0">
+<testcase name="A – Testausdrücke › A01 3x−7=2x+5 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.263">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.029">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.022">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A04 −7/3 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.178">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A05 2,5x−1,75 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.068">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.31">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="7.133">
+<properties>
+<property name="Komma-Verhalten" value="{&quot;0,5&quot;:&quot;0{,}5&quot;,&quot;,5&quot;:&quot;,5&quot;,&quot;x,5&quot;:&quot;x,5&quot;,&quot;3,0&quot;:&quot;3{,}0&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A07 −3(2x−5) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.212">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.431">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.035">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / " classname="tests\eingabe\03-ausdruecke.spec.js" time="2.738">
+<properties>
+<property name="LaTeX" value="\frac{(x^3-2x)}{(x^2+1)}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.5">
+<properties>
+<property name="x^23 ergibt" value="x^23">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.1">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.852">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.74">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.033">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A15 physisch * → ·, / → Bruch" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.829">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.193">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="13" failures="0" skipped="0" time="47.192" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.573">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.639">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.634">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.601">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.115">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.211">
+<properties>
+<property name="Rücktasten bis leer" value="4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.49">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.126">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="5.234">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="5.836">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.657">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.938">
+<properties>
+<property name="LaTeX nach Rücknavigation" value="\frac{1}{20}+3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.138">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="10" failures="0" skipped="0" time="40.913" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld" classname="tests\eingabe\05-fokus.spec.js" time="2.981">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld" classname="tests\eingabe\05-fokus.spec.js" time="8.011">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="3.511">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="4.065">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler" classname="tests\eingabe\05-fokus.spec.js" time="2.396">
+<properties>
+<property name="change-Ereignis bei Enter" value="true">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein" classname="tests\eingabe\05-fokus.spec.js" time="2.282">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.172">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="5.063">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.446">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.986">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\06-diagnose.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="6" failures="0" skipped="0" time="17.951" errors="0">
+<testcase name="D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren" classname="tests\eingabe\06-diagnose.spec.js" time="3.563">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen" classname="tests\eingabe\06-diagnose.spec.js" time="4.329">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren" classname="tests\eingabe\06-diagnose.spec.js" time="3.018">
+<properties>
+<property name="Kopierergebnis" value="17:49:14 Diagnose kopiert">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf" classname="tests\eingabe\06-diagnose.spec.js" time="2.441">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt" classname="tests\eingabe\06-diagnose.spec.js" time="1.633">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen" classname="tests\eingabe\06-diagnose.spec.js" time="2.967">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\07-responsive.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="3" failures="0" skipped="0" time="11.091" errors="0">
+<testcase name="R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße" classname="tests\eingabe\07-responsive.spec.js" time="3.661">
+<properties>
+<property name="Hinweis Zielgröße &lt; 44 px" value="phone-320x568: min. 37.5×48.0 px">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht" classname="tests\eingabe\07-responsive.spec.js" time="4.312">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich" classname="tests\eingabe\07-responsive.spec.js" time="3.118">
+<properties>
+<property name="Feld D" value="{&quot;y&quot;:34,&quot;h&quot;:62,&quot;vpH&quot;:720}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\08-qwertz.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="firefox" tests="1" failures="0" skipped="1" time="2.016" errors="0">
+<testcase name="Q01 QWERTZ-Tastencodes (Chromium/CDP)" classname="tests\eingabe\08-qwertz.spec.js">
+<properties>
+<property name="skip" value="Nur in Chromium über CDP simulierbar">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="4" failures="0" skipped="0" time="27.728" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version" classname="tests\eingabe\01-laden-und-layout.spec.js" time="2.865">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv" classname="tests\eingabe\01-laden-und-layout.spec.js" time="17.857">
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.157">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.849">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="29" failures="0" skipped="0" time="141.892" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-7" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.499">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-8" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.027">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-9" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.656">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-4" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.975">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-5" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.878">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-6" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.941">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-1" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.048">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-2" classname="tests\eingabe\02-einzeltasten.spec.js" time="7.678">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-3" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.84">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-0" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.594">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-+" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.568">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-−" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.426">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-·" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.719">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-÷" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.802">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-(" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.498">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-)" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.851">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruch" classname="tests\eingabe\02-einzeltasten.spec.js" time="49.028">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-webkit\error-context.md]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-webkit\trace.zip]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-webkit-retry1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.787">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-x" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.854">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-y" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.019">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-z" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.677">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-T" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.737">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.051">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.708">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-=" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.937">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.207">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.35">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.592">
+<properties>
+<property name="value (roh)" value="\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein" classname="tests\eingabe\02-einzeltasten.spec.js" time="2.945">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\03-ausdruecke.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="18" failures="0" skipped="0" time="68.792" errors="0">
+<testcase name="A – Testausdrücke › A01 3x−7=2x+5 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.307">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.651">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.95">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A04 −7/3 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.882">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A05 2,5x−1,75 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.232">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.375">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.28">
+<properties>
+<property name="Komma-Verhalten" value="{&quot;0,5&quot;:&quot;0{,}5&quot;,&quot;,5&quot;:&quot;,5&quot;,&quot;x,5&quot;:&quot;x,5&quot;,&quot;3,0&quot;:&quot;3{,}0&quot;}">
+</property>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A07 −3(2x−5) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.896">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="5.22">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.906">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / " classname="tests\eingabe\03-ausdruecke.spec.js" time="3.566">
+<properties>
+<property name="LaTeX" value="\frac{(x^3-2x)}{(x^2+1)}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="2.893">
+<properties>
+<property name="x^23 ergibt" value="x^23">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.142">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.079">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.273">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.21">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A15 physisch * → ·, / → Bruch" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.099">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.831">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="13" failures="0" skipped="0" time="55.009" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.814">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.916">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.579">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.903">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="10.219">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="5.023">
+<properties>
+<property name="Rücktasten bis leer" value="4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="2.38">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.796">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.651">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.102">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.277">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.892">
+<properties>
+<property name="LaTeX nach Rücknavigation" value="\frac{1}{20}+3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.457">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="10" failures="0" skipped="0" time="54.478" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld" classname="tests\eingabe\05-fokus.spec.js" time="4.437">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld" classname="tests\eingabe\05-fokus.spec.js" time="8.287">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="5.673">
+<properties>
+<property name="Umgebungsartefakt (kein Produktfehler)" value="1× AudioContext fehlt in dieser Engine-Umgebung">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="3.613">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler" classname="tests\eingabe\05-fokus.spec.js" time="2.857">
+<properties>
+<property name="change-Ereignis bei Enter" value="true">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein" classname="tests\eingabe\05-fokus.spec.js" time="4.499">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="6.743">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="7.687">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="7.738">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="2.944">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\06-diagnose.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="6" failures="0" skipped="0" time="23.492" errors="0">
+<testcase name="D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren" classname="tests\eingabe\06-diagnose.spec.js" time="6.567">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen" classname="tests\eingabe\06-diagnose.spec.js" time="5.541">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren" classname="tests\eingabe\06-diagnose.spec.js" time="3.465">
+<properties>
+<property name="Kopierergebnis" value="17:50:57 Diagnose kopiert">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf" classname="tests\eingabe\06-diagnose.spec.js" time="3.212">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt" classname="tests\eingabe\06-diagnose.spec.js" time="2.427">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen" classname="tests\eingabe\06-diagnose.spec.js" time="2.28">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\07-responsive.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="3" failures="0" skipped="0" time="17.524" errors="0">
+<testcase name="R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße" classname="tests\eingabe\07-responsive.spec.js" time="8.029">
+<properties>
+<property name="Hinweis Zielgröße &lt; 44 px" value="phone-320x568: min. 37.5×48.0 px">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht" classname="tests\eingabe\07-responsive.spec.js" time="6.133">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich" classname="tests\eingabe\07-responsive.spec.js" time="3.362">
+<properties>
+<property name="Feld D" value="{&quot;y&quot;:36,&quot;h&quot;:61,&quot;vpH&quot;:720}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\08-qwertz.spec.js" timestamp="2026-11-29T16:47:06.922Z" hostname="webkit" tests="1" failures="0" skipped="1" time="2.042" errors="0">
+<testcase name="Q01 QWERTZ-Tastencodes (Chromium/CDP)" classname="tests\eingabe\08-qwertz.spec.js">
+<properties>
+<property name="skip" value="Nur in Chromium über CDP simulierbar">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

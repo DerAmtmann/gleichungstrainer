@@ -24,7 +24,7 @@ for (const b of ['chromium', 'firefox', 'webkit']) {
 }
 
 function art(projekt) {
-  if (projekt.startsWith('sim-')) return 'SIMULIERT (Emulation, kein reales Gerät)';
+  if (projekt.startsWith('sim-') || projekt.includes('-sim-')) return 'SIMULIERT (Emulation, kein reales Gerät)';
   if (projekt.startsWith('original-')) return 'Übergabeprüfung Original-Prototyp (CDN)';
   if (projekt === 'edge' || projekt === 'chrome') return 'ECHTER Markenbrowser (lokal installiert, Windows)';
   if (projekt.startsWith('android-')) return 'Android-Emulator mit echtem Chrome für Android (kein reales Gerät)';

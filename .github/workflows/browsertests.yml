@@ -8,7 +8,7 @@ name: Browsertests
 on:
   push:
     branches: [main]
-    paths: ['labor/**', 'tests/**', 'tools/**', 'package.json', 'package-lock.json', 'playwright*.config.js', '.github/workflows/**']
+    paths: ['labor/**', 'src/**', 'tests/**', 'tools/**', 'package.json', 'package-lock.json', 'playwright*.config.js', '.github/workflows/**']
   workflow_dispatch:
   # Wöchentlich (Montag 05:17 UTC): erkennt Störungen durch neue Browser-/Betriebssystemversionen,
   # auch wenn am Trainer nichts geändert wurde.
@@ -31,8 +31,10 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npm run test:integritaet
+      - name: Mathematischer Kern (Phase 6, ohne Browser)
+        run: npm run test:kern
       - run: npx playwright install --with-deps chromium firefox webkit
-      - run: npx playwright test --project=chromium --project=firefox --project=webkit
+      - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit
       - if: always()
         run: node tools/bericht.mjs ci-linux
       - if: always()

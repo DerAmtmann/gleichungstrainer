@@ -42,6 +42,11 @@ export default defineConfig({
     { name: 'chromium', ...eingabe, use: { ...devices['Desktop Chrome'] } },
     { name: 'firefox', ...eingabe, use: { ...devices['Desktop Firefox'] } },
     { name: 'webkit', ...eingabe, use: { ...devices['Desktop Safari'] } },
+    // Phase 6: Schnittstelle MathLive → mathematischer Kern (echte Eingabe, Kern in Node)
+    { name: 'schnittstelle-chromium', testDir: 'tests/schnittstelle', use: { ...devices['Desktop Chrome'] } },
+    { name: 'schnittstelle-firefox', testDir: 'tests/schnittstelle', use: { ...devices['Desktop Firefox'] } },
+    { name: 'schnittstelle-webkit', testDir: 'tests/schnittstelle', use: { ...devices['Desktop Safari'] } },
+    { name: 'schnittstelle-sim-iphone14', testDir: 'tests/schnittstelle', use: { ...devices['iPhone 14'] } },
     // Echte Markenbrowser, soweit auf dem Rechner installiert (temporäres Profil, keine Nutzerdaten).
     // Fehlt ein Browser, schlägt nur dieses Projekt fehl; mit OHNE_MARKENBROWSER=1 abschaltbar.
     ...(process.env.OHNE_MARKENBROWSER ? [] : [

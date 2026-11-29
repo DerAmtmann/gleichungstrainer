@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    20261129,
+    1,
+    42,
+    4711,
+    987654321
+  ],
+  "jeSeed": 4000,
+  "terme": 20000,
+  "gleichungen": 20000,
+  "typen": {
+    "eindeutig": 13251,
+    "unloesbar": 4704,
+    "allgemeingueltig": 2045
+  },
+  "fehlerfaelle": 2000
+}
