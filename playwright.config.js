@@ -47,6 +47,12 @@ export default defineConfig({
     { name: 'schnittstelle-firefox', testDir: 'tests/schnittstelle', use: { ...devices['Desktop Firefox'] } },
     { name: 'schnittstelle-webkit', testDir: 'tests/schnittstelle', use: { ...devices['Desktop Safari'] } },
     { name: 'schnittstelle-sim-iphone14', testDir: 'tests/schnittstelle', use: { ...devices['iPhone 14'] } },
+    // Phase 10: Trainer-Oberfläche (Design, Tastatur, Ablauf)
+    { name: 'oberflaeche-chromium', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Chrome'] } },
+    { name: 'oberflaeche-firefox', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Firefox'] } },
+    { name: 'oberflaeche-webkit', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Safari'] } },
+    { name: 'oberflaeche-sim-iphone14', testDir: 'tests/oberflaeche', use: { ...devices['iPhone 14'] } },
+    { name: 'oberflaeche-sim-pixel7', testDir: 'tests/oberflaeche', use: { ...devices['Pixel 7'] } },
     // Echte Markenbrowser, soweit auf dem Rechner installiert (temporäres Profil, keine Nutzerdaten).
     // Fehlt ein Browser, schlägt nur dieses Projekt fehl; mit OHNE_MARKENBROWSER=1 abschaltbar.
     ...(process.env.OHNE_MARKENBROWSER ? [] : [

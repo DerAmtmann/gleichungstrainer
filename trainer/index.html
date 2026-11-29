@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lineare Gleichungen Schritt für Schritt lösen</title>
+<!-- Phase 10: Aufbau und Texte aus der Referenzdatei P78/B201 (Original unverändert in 01_Originale).
+     Änderungen gegenüber dem Original sind in 09_Phase-10/01_Design_und_Tastatur.md begründet. -->
+<link rel="stylesheet" href="/src/design/original.css">
+<link rel="stylesheet" href="/src/design/trainer.css">
+</head>
+<body>
+<main>
+<h1>Lineare Gleichungen Schritt für Schritt lösen</h1>
+<p class="sub">Finde deinen eigenen Lösungsweg und prüfe nach jedem Schritt deine Äquivalenzumformung.</p>
+
+<div class="background-choice" aria-label="Hintergrundfarbe wählen">
+  <span class="background-choice-label">Hintergrundfarbe wählen:</span>
+  <div class="background-swatches">
+    <button type="button" class="bg-swatch active" data-bg="#f6f7f9" style="--swatch:#f6f7f9" aria-label="Hellgrau" title="Hellgrau"></button>
+    <button type="button" class="bg-swatch" data-bg="#f3f0fa" style="--swatch:#f3f0fa" aria-label="Lavendel" title="Lavendel"></button>
+    <button type="button" class="bg-swatch" data-bg="#eef5fb" style="--swatch:#eef5fb" aria-label="Pastellblau" title="Pastellblau"></button>
+    <button type="button" class="bg-swatch" data-bg="#eef7f1" style="--swatch:#eef7f1" aria-label="Pastellgrün" title="Pastellgrün"></button>
+    <button type="button" class="bg-swatch" data-bg="#fff5e8" style="--swatch:#fff5e8" aria-label="Pastellapricot" title="Pastellapricot"></button>
+    <button type="button" class="bg-swatch" data-bg="#fbeff2" style="--swatch:#fbeff2" aria-label="Pastellrosa" title="Pastellrosa"></button>
+  </div>
+  <span class="background-choice-hint">Wähle einen ruhigen Farbton für deinen Arbeitsplatz.</span>
+</div>
+
+<aside class="quick-guide" aria-label="Kurzanleitung">
+  <strong>So arbeitest du mit dem Gleichungstrainer:</strong>
+  <ol>
+    <li>Wähle ein Level: <strong>Level 1</strong> ist leicht, <strong>Level 5</strong> schwierig.</li>
+    <li>Gib beim schrittweisen Lösen rechts vom Umformungsstrich zuerst deine <strong>Äquivalenzumformung</strong> ein.</li>
+    <li>Machst du nur eine <strong>Termumformung</strong> (z. B. Klammern auflösen oder Terme zusammenfassen), schreibe dort <strong>T</strong>.</li>
+    <li>Gib danach die umgeformte Gleichung ein und klicke auf <strong>Schritt prüfen</strong>.</li>
+    <li>Gib die Lösung entweder als vollständig gekürzten Bruch oder als Dezimalzahl auf zwei Nachkommastellen gerundet ein.</li>
+    <li>Fällt die Variable weg, gib die <strong>Lösungsmenge</strong> an: <strong>∅</strong> (Taste ⚡) bedeutet „keine Zahl erfüllt die Gleichung“, <strong>ℝ</strong> bedeutet „jede reelle Zahl erfüllt die Gleichung“.</li>
+  </ol>
+  <div class="quick-guide-note"><strong>Hinweis:</strong> Unten findest du außerdem Eingabetasten für <strong>Brüche</strong>, das <strong>T</strong> für die Termumformung sowie <strong>∅</strong> und <strong>ℝ</strong> für die Lösungsmenge.</div>
+</aside>
+
+<div class="toolbar">
+<button class="lvl active" data-level="1">Level 1</button>
+<button class="lvl" data-level="2">Level 2</button>
+<button class="lvl" data-level="3">Level 3</button>
+<button class="lvl" data-level="4">Level 4</button>
+<button class="lvl" data-level="5">Level 5</button>
+<button id="newTask">Neue Aufgabe</button>
+</div>
+
+<section class="sheet">
+<div id="task" class="task" aria-live="polite"></div>
+<div id="successReward" class="success-reward" hidden aria-live="polite"></div>
+<div class="workrow nextrow" id="nextRow">
+  <div class="equation-entry">
+    <span class="equiv-sign" aria-hidden="true">⇔</span>
+    <math-field id="nextEq" class="mathfield" aria-label="neue Gleichung"></math-field>
+  </div>
+  <div></div>
+</div>
+<div class="mengenzeile" id="mengenZeile" hidden>
+  <p class="mengen-frage">Welche Bedeutung hat dein Ergebnis für die Lösungsmenge der Gleichung?</p>
+  <div class="mengen-eingabe">
+    <span class="mengen-L" aria-hidden="true">L&#8239;=</span>
+    <math-field id="menge" class="mathfield" aria-label="Lösungsmenge"></math-field>
+  </div>
+</div>
+<div id="feedback" class="feedback" role="status"></div>
+<button class="check" id="check" disabled>Schritt prüfen</button>
+<div class="keypad" id="mathKeypad">
+<div class="keypad-title">Mathematische Eingabe</div>
+</div>
+</section>
+<p id="ladefehler" class="feedback bad" hidden></p>
+</main>
+<script type="module" src="/src/oberflaeche/trainer.js"></script>
+</body>
+</html>

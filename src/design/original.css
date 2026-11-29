@@ -1,0 +1,721 @@
+/* Original-CSS der Referenzdatei P78/B201 – WÖRTLICH übernommen, nicht von Hand bearbeiten.
+   Quelle: 01_Originale/Gleichungstrainer_P78_B201(2).html
+   SHA-256: c70a5b79e61007c83106138d27ab7ea7778751cc7c2403ddf620b6bc196329f2
+   Erzeugt durch tools/baue-design.mjs. Anpassungen für MathLive und neue Elemente stehen getrennt
+   und begründet in src/design/trainer.css (wird danach geladen). */
+:root{--field-focus:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f9;color:#171717;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:26px;margin:0 0 6px}
+.sub{color:#555;margin:0 0 22px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+button{font:inherit;border:1px solid #cfd3d8;background:white;border-radius:9px;padding:9px 13px;cursor:pointer}
+button.active{background:#171717;color:white;border-color:#171717}
+.sheet{background:#fff;border:1px solid #ddd;border-radius:12px;padding:24px;min-height:210px}
+.task{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:29px;line-height:1.6;letter-spacing:.01em}
+.workrow{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:18px;align-items:center}.firstrow{margin-top:0}.nextrow{margin-top:12px}
+input{width:100%;font:inherit;font-size:20px;border:0;border-bottom:1.5px solid #777;padding:7px 4px;outline:none;background:transparent}
+.opwrap{display:grid;grid-template-columns:18px 1fr;align-items:center}
+.bar{font-family:serif;font-size:28px}
+.check{margin-top:18px}
+.feedback{min-height:24px;margin-top:12px;font-weight:600}
+.bad{color:#a21b1b}.good{color:#176b36}
+.note{font-size:14px;color:#666;margin-top:20px}
+@media(max-width:650px){.workrow{grid-template-columns:1fr}.task{font-size:24px}}
+
+.mathinput{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.15rem}
+.keypad{margin-top:14px;padding-top:12px;border-top:1px solid #e2e2e2}
+.keypad-title{font-size:.82rem;color:#777;margin-bottom:7px}
+.keypad-grid{display:grid;grid-template-columns:repeat(8,minmax(42px,1fr));gap:6px;max-width:620px}
+.mathkey{min-height:42px;padding:6px 8px;border:1px solid #cfcfcf;border-radius:7px;background:#fff;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.08rem;cursor:pointer}
+.mathkey:hover{background:#f4f4f4}.mathkey:active{transform:translateY(1px)}.mathkey.wide{grid-column:span 2}
+@media(max-width:650px){.keypad-grid{grid-template-columns:repeat(4,1fr)}.mathkey{min-height:46px}}
+
+.mathinput-wrap{position:relative;min-width:0}
+.mathinput-wrap .mathinput{
+  position:relative;z-index:2;width:100%;
+  color:transparent !important;
+  caret-color:#111;
+  background:transparent;
+}
+.mathinput-render{
+  position:absolute;z-index:1;inset:0;
+  display:flex;align-items:center;
+  pointer-events:none;
+  padding:inherit;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+  white-space:pre;
+  overflow:hidden;
+  color:#111;
+}
+.mathinput-wrap .mathinput::placeholder{color:transparent}
+.mathinput-placeholder{color:#888}
+
+.mathinput-render{gap:0}
+.mi{font-style:normal;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif}
+.mn{font-style:normal;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif}
+.mo{display:inline-block;font-style:normal;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;margin:0 .20em}
+.mo.paren{margin:0 .05em}
+
+.check{
+  display:block;
+  width:min(100%,620px);
+  margin:16px 0 6px !important;
+  min-height:48px;
+  border:0;
+  border-radius:9px;
+  background:#1f2937;
+  color:#fff;
+  font-size:1.02rem;
+  font-weight:700;
+  cursor:pointer;
+}
+.check:hover{background:#111827}
+.check:active{transform:translateY(1px)}
+.history-eq,.history-op{
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+}
+
+.mathinput-wrap .mathinput{
+  color:#111 !important;
+  caret-color:#111;
+  background:#fff;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+}
+.mathinput-render{display:none !important}
+
+.mathfield{
+  box-sizing:border-box;
+  min-height:43px;
+  width:100%;
+  padding:9px 11px;
+  border:1px solid #cfcfcf;
+  border-radius:7px;
+  background:#fff;
+  color:#111;
+  caret-color:#111;
+  outline:none;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:1.15rem;
+  line-height:1.35;
+  white-space:pre;
+  overflow-x:auto;
+}
+.mathfield:focus-visible{box-shadow:0 0 0 2px #2866a8;}
+.mathfield:focus{outline:3px solid var(--field-focus,#f6f7f9);outline-offset:2px}
+.mathfield:empty:before{
+  content:attr(data-placeholder);
+  color:#888;
+  pointer-events:none;
+}
+.mathfield .var{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-style:normal}
+
+.feedback{
+  width:min(100%,620px);
+  min-height:1.4em;
+  margin:14px 0 4px;
+}
+.feedback:empty{min-height:0;margin-top:6px}
+
+.step-right{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.step-right .mathfield{flex:1 1 210px}
+.term-transform{
+  min-height:43px;
+  padding:8px 12px;
+  border:1px solid #aeb4bc;
+  border-radius:7px;
+  background:#f7f7f7;
+  color:#222;
+  font:inherit;
+  font-weight:600;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.term-transform:hover{background:#eceff2}
+.term-transform:active{transform:translateY(1px)}
+
+.term-transform{
+  min-height:30px !important;
+  padding:4px 8px !important;
+  border-radius:6px !important;
+  font-size:.78rem !important;
+  font-weight:500 !important;
+  line-height:1.1 !important;
+}
+.history-op{
+  font-size:.86em;
+}
+
+.term-transform{
+  display:inline-flex !important;
+  align-items:center;
+  justify-content:center;
+  min-height:32px !important;
+  padding:5px 10px !important;
+  border:1px solid #8f969e !important;
+  border-radius:6px !important;
+  background:#f3f4f5 !important;
+  box-shadow:0 1px 1px rgba(0,0,0,.06);
+  font-size:.8rem !important;
+  font-weight:600 !important;
+  line-height:1 !important;
+}
+.term-transform:hover{background:#e8eaed !important}
+
+.term-transform{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  height:34px !important;
+  min-height:34px !important;
+  padding:0 12px !important;
+  border:1.5px solid #4b5563 !important;
+  border-radius:7px !important;
+  background:#fff !important;
+  color:#374151 !important;
+  box-shadow:none !important;
+  font-size:.82rem !important;
+  font-weight:700 !important;
+  line-height:1 !important;
+  cursor:pointer !important;
+}
+.term-transform:hover{
+  background:#f3f4f6 !important;
+  border-color:#1f2937 !important;
+}
+
+button.term-transform{
+  box-sizing:border-box !important;
+  display:inline-flex !important;
+  position:static !important;
+  width:auto !important;
+  min-width:150px !important;
+  max-width:none !important;
+  height:36px !important;
+  min-height:36px !important;
+  margin:0 !important;
+  padding:0 12px !important;
+  align-items:center !important;
+  justify-content:center !important;
+  flex:0 0 auto !important;
+  overflow:visible !important;
+  white-space:nowrap !important;
+  border:1px solid #9ca3af !important;
+  border-radius:8px !important;
+  background:#f9fafb !important;
+  color:#374151 !important;
+  box-shadow:0 1px 2px rgba(0,0,0,.08) !important;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif !important;
+  font-size:13px !important;
+  font-weight:600 !important;
+  line-height:1 !important;
+  text-align:center !important;
+  cursor:pointer !important;
+}
+button.term-transform:hover{
+  background:#f3f4f6 !important;
+  border-color:#6b7280 !important;
+}
+button.term-transform:focus-visible{
+  outline:2px solid #6b7280 !important;
+  outline-offset:2px !important;
+}
+
+.term-action{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:3px;
+  flex:0 0 auto;
+}
+.term-help{
+  max-width:250px;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:11px;
+  line-height:1.25;
+  font-weight:400;
+  color:#6b7280;
+}
+
+.mathfield .frac{
+  display:inline-flex;
+  flex-direction:column;
+  vertical-align:middle;
+  align-items:stretch;
+  justify-content:center;
+  margin:0 .12em;
+  line-height:1;
+}
+.mathfield .frac-part{
+  display:inline-block;
+  min-width:.8em;
+  min-height:1em;
+  padding:0 .12em;
+  text-align:center;
+  outline:none;
+}
+.mathfield .frac-num{border-bottom:1.2px solid currentColor;padding-bottom:.08em}
+.mathfield .frac-den{padding-top:.08em}
+.mathfield .frac-part:empty:before{content:"□";color:#9ca3af}
+.key-frac{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:stretch;
+  min-width:1.05em;
+  line-height:.72;
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:.82em;
+}
+.key-frac span:first-child{border-bottom:1px solid currentColor;padding:0 .1em .08em}
+.key-frac span:last-child{padding:.08em .1em 0}
+
+.mathfield .mixed{
+  display:inline-flex;
+  align-items:center;
+  vertical-align:middle;
+  margin:0 .12em;
+  line-height:1;
+}
+.mathfield .mixed-whole{
+  display:inline-block;
+  min-width:.8em;
+  min-height:1em;
+  padding:0 .08em;
+  text-align:center;
+}
+.mathfield .mixed-whole:empty:before{content:"□";color:#9ca3af}
+.key-mixed{
+  display:inline-flex;
+  align-items:center;
+  gap:.12em;
+  font-family:"Cambria Math","Times New Roman",serif;
+}
+.key-whole{font-size:.9em}
+
+.calc-keypad{
+  display:flex;
+  align-items:stretch;
+  gap:12px;
+}
+.number-pad{
+  display:grid;
+  grid-template-columns:repeat(3,52px);
+  grid-template-rows:repeat(4,48px);
+  gap:6px;
+  padding:7px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  background:#f9fafb;
+}
+.number-pad .mathkey{width:52px;height:48px}
+.number-pad .zero-key{grid-column:2}
+.operator-pad{
+  display:grid;
+  grid-template-columns:repeat(4,52px);
+  grid-auto-rows:48px;
+  gap:6px;
+}
+.operator-pad .mathkey{width:52px;height:48px}
+.operator-pad .mixed-key{grid-column:span 2;width:auto}
+.operator-pad .backspace-key{grid-column:span 2;width:auto}
+@media(max-width:620px){
+  .calc-keypad{flex-direction:column}
+  .operator-pad{grid-template-columns:repeat(4,52px)}
+}
+
+.operator-pad .variable-key{
+  grid-column:span 2;
+  width:auto;
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:27px;
+  font-weight:600;
+}
+
+.operator-pad{
+  padding:7px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  background:#f9fafb;
+}
+.operator-pad .variable-key{
+  font-weight:400 !important;
+}
+
+.display-frac{
+  display:inline-flex;
+  flex-direction:column;
+  vertical-align:middle;
+  align-items:stretch;
+  justify-content:center;
+  margin:0 .12em;
+  line-height:1;
+}
+.display-frac .frac-part{
+  display:block;
+  min-width:.8em;
+  padding:0 .12em;
+  text-align:center;
+}
+.display-frac .frac-num{
+  border-bottom:1.2px solid currentColor;
+  padding-bottom:.08em;
+}
+.display-frac .frac-den{padding-top:.08em}
+
+.operator-pad .mixed-key{
+  grid-column:auto !important;
+  width:52px !important;
+}
+.operator-pad .variable-key{
+  grid-column:auto !important;
+  width:52px !important;
+  font-weight:400 !important;
+}
+.operator-pad .backspace-key{
+  grid-column:span 2 !important;
+  width:auto !important;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:14px;
+  font-weight:600;
+}
+
+/* Geprüfte Äquivalenzumformung: exakt dieselbe Schriftwirkung wie im Eingabefeld */
+.usedop.history-op{
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif !important;
+  font-size:1.15rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+}
+.usedop.history-op .mn,
+.usedop.history-op .mi,
+.usedop.history-op .mo,
+.usedop.history-op .paren{
+  font-size:1em !important;
+  font-weight:400 !important;
+}
+
+.term-help{
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  max-width:none !important;
+}
+.term-help > span{
+  display:block !important;
+  white-space:nowrap !important;
+}
+
+/* Abstand für den früheren separaten Termumformungsbereich */
+.term-action{
+  margin-top:5px !important;
+}
+
+.background-choice{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:10px 0 16px;
+  font-size:13px;
+  color:#555;
+}
+.background-choice-label{font-weight:600;color:#444}
+.background-swatches{display:flex;align-items:center;gap:6px}
+.bg-swatch{
+  width:25px;
+  height:25px;
+  padding:0;
+  border:1px solid rgba(0,0,0,.18);
+  border-radius:50%;
+  background:var(--swatch);
+  cursor:pointer;
+  box-shadow:none;
+}
+.bg-swatch:hover{transform:scale(1.08)}
+.bg-swatch.active{
+  outline:2px solid #555;
+  outline-offset:2px;
+}
+.background-choice-hint{
+  color:#777;
+  font-size:12px;
+}
+
+.success-reward{
+  width:190px;
+  min-height:190px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:12px auto 0;
+}
+.success-reward[hidden]{display:none !important}
+@media(max-width:760px){
+  .success-reward{width:170px;min-height:170px}
+}
+
+.operator-pad .variable-key{
+  grid-column:auto !important;
+  width:52px !important;
+  font-size:inherit !important;
+  font-weight:400 !important;
+}
+.operator-pad .equals-key{
+  grid-column:span 2 !important;
+  width:auto !important;
+}
+.operator-pad .backspace-key{
+  grid-column:span 2 !important;
+  width:auto !important;
+}
+.operator-pad .term-key{
+  font-weight:600;
+}
+
+.solution-math{
+ display:inline-flex;
+ align-items:center;
+ vertical-align:middle;
+ font-family:"STIX Two Math","Cambria Math","Times New Roman",serif;
+ font-size:1.06em;
+}
+.solution-math .display-frac{margin:0 .12em;}
+
+/* Bruchtaste: Bruchsymbol als Ganzes exakt in der Taste zentrieren. */
+.operator-pad .fraction-key{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  padding:0 !important;
+}
+.operator-pad .fraction-key > .key-frac{
+  margin:0 !important;
+  position:static !important;
+  transform:none !important;
+  flex:0 0 auto;
+}
+.quick-guide{margin:14px 0 18px;padding:14px 16px;border:1px solid #dfe2e6;border-radius:10px;background:rgba(255,255,255,.72);color:#3d3d3d;font-size:14px;line-height:1.45}
+.quick-guide strong{color:#222}.quick-guide li::marker{font-weight:700;color:#222}.quick-guide ol{margin:7px 0 5px;padding-left:21px}.quick-guide li{margin:2px 0}.quick-guide-note{margin-top:6px;color:#5d5d5d;font-size:13px}
+
+/* Offline-Belohnung: vollständig im HTML, keine externen GIFs nötig. */
+.success-reward{
+  width:190px;
+  min-height:190px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:visible;
+}
+.success-reward[hidden]{display:none !important}
+.reward-burst{
+  position:relative;
+  width:170px;
+  height:170px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  animation:reward-pop .55s cubic-bezier(.2,.9,.3,1.25) both;
+}
+.reward-figure{
+  font-size:82px;
+  line-height:1;
+  filter:drop-shadow(0 5px 7px rgba(0,0,0,.12));
+  animation:reward-float 1.2s ease-in-out infinite alternate;
+}
+.reward-star{
+  position:absolute;
+  font-size:25px;
+  animation:reward-spark 1.15s ease-out infinite;
+}
+.reward-star.s1{left:12px;top:22px;animation-delay:0s}
+.reward-star.s2{right:9px;top:31px;animation-delay:.22s}
+.reward-star.s3{left:23px;bottom:19px;animation-delay:.42s}
+.reward-star.s4{right:20px;bottom:15px;animation-delay:.62s}
+@keyframes reward-pop{
+  0%{transform:scale(.25) rotate(-8deg);opacity:0}
+  70%{transform:scale(1.08) rotate(3deg);opacity:1}
+  100%{transform:scale(1) rotate(0);opacity:1}
+}
+@keyframes reward-float{
+  from{transform:translateY(4px) rotate(-3deg)}
+  to{transform:translateY(-7px) rotate(3deg)}
+}
+@keyframes reward-spark{
+  0%{transform:scale(.35) rotate(0);opacity:.15}
+  45%{transform:scale(1.25) rotate(90deg);opacity:1}
+  100%{transform:scale(.55) rotate(180deg);opacity:.25}
+}
+@media(max-width:760px){
+  .success-reward{width:170px;min-height:170px}
+  .reward-burst{width:155px;height:155px}
+  .reward-figure{font-size:72px}
+}
+
+.number-pad .zero-key{
+  grid-column:1 / 3 !important;
+  width:auto !important;
+}
+.number-pad .comma-key{
+  grid-column:3 !important;
+  width:auto !important;
+}
+
+/* Mobile Endkontrolle: nur Layout, keine Änderung der Mathematiklogik. */
+html,body{max-width:100%;overflow-x:hidden}
+.task,.history-eq,.history-op,.feedback{overflow-wrap:anywhere}
+.mathfield{max-width:100%}
+button,.mathkey{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+
+@media(max-width:650px){
+  main{padding:18px 10px 40px}
+  h1{font-size:23px;line-height:1.2}
+  .sub{margin-bottom:16px}
+  .sheet{padding:16px 12px;border-radius:10px}
+  .workrow{grid-template-columns:minmax(0,1fr);gap:8px}
+  .task{font-size:23px;line-height:1.5}
+  .quick-guide{padding:12px 13px}
+  .toolbar{gap:6px}
+  .toolbar button{min-height:44px}
+  .check{min-height:50px}
+  .calc-keypad{width:100%;align-items:flex-start}
+  .number-pad,.operator-pad{max-width:100%}
+  .mathfield{min-height:46px}
+}
+
+@media(max-width:390px){
+  main{padding-left:8px;padding-right:8px}
+  .sheet{padding-left:9px;padding-right:9px}
+  .task{font-size:21px}
+  .number-pad{
+    width:100%;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .number-pad .mathkey{width:100%;min-width:0}
+  .operator-pad{
+    width:100%;
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  }
+  .operator-pad .mathkey,
+  .operator-pad .variable-key,
+  .operator-pad .mixed-key{
+    width:100% !important;
+    min-width:0;
+    padding-left:4px;
+    padding-right:4px;
+  }
+  .operator-pad .equals-key,
+  .operator-pad .backspace-key{width:auto !important}
+  .mixed-key{font-size:.92rem}
+}
+
+
+.equation-entry,.history-equation{
+  display:grid;
+  grid-template-columns:1.35em minmax(0,1fr);
+  gap:.28em;
+  align-items:center;
+  min-width:0;
+}
+.history-equation.first-equation{
+  grid-template-columns:minmax(0,1fr);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.equation-entry{
+  display:grid;
+  grid-template-columns:18px minmax(0,1fr);
+  gap:6px;
+  align-items:center;
+  min-width:0;
+}
+.equation-entry > .equiv-sign{
+  display:block;
+  width:18px;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:16px;
+  font-style:normal;
+  font-weight:400;
+  line-height:1;
+  text-align:center;
+  color:#171717;
+}
+
+
+.history-equation{
+  display:grid;
+  grid-template-columns:18px minmax(0,1fr);
+  gap:6px;
+  align-items:center;
+  min-width:0;
+}
+.history-equation > .equiv-sign{
+  display:block;
+  width:18px;
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+  font-size:16px;
+  font-style:normal;
+  font-weight:400;
+  line-height:1;
+  text-align:center;
+  color:#171717;
+}
+.equiv-spacer{
+  display:block;
+  width:18px;
+}
+
+
+/* Prototyp P2: konsistente Referenzwerte des Nullstellentrainers */
+:root{--bg:#e4e8f0;--accent:#1f2937}
+body{background:var(--bg);font-family:Arial,system-ui,sans-serif;color:#171717}
+.sheet{background:#fff;border:1px solid #ddd;border-radius:12px}
+.mathfield{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif}
+.mathfield:focus-visible,.mathfield:focus-within{outline:2px solid #aeb9c9;outline-offset:2px}
+.historyline{position:relative}
+.historyline:not(:last-child) .history-equation:after{content:"✓";color:#188344;font:700 20px Arial,sans-serif;margin-left:12px}
+#check{background:#1f2937;color:white;border-radius:8px}
+@media(max-width:600px){.historyline{grid-template-columns:minmax(0,1fr) minmax(90px,35%)!important;gap:8px!important}.sheet{padding:14px 10px}}
+/* P2: visuelle Angleichung an den Nullstellentrainer; mobil lesbare Bedienung. */
+:root{--trainer-accent:#1f2937}
+body{background:#e4e8f0}
+.sheet{border-color:#dfe2e6;box-shadow:0 2px 12px rgba(31,41,55,.04)}
+.mathfield{border-color:#cbd2dc;border-radius:9px;min-height:47px}
+.mathfield:focus-visible{outline:2px solid #64748b;outline-offset:2px}
+.mathkey{border-radius:9px;border-color:#cbd2dc;min-height:46px}
+.mathkey:focus-visible,button:focus-visible{outline:3px solid #64748b;outline-offset:2px}
+.feedback.good{color:#176b36}.feedback.bad{color:#a21b1b}
+@media(max-width:650px){main{padding:18px 10px 45px}.sheet{padding:14px 10px}.keypad-grid{max-width:100%}.historyline{max-width:100%;overflow-x:auto}}
+/* P8: Referenzabgleich Nullstellentrainer: Verlauf scrollbar statt abgeschnitten,
+   sichtbarer Tastaturfokus und ruhige Bruchabstaende. */
+.historyline{max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.history-eq,.history-op{max-width:100%;overflow-wrap:anywhere}
+.mathkey:focus-visible,.check:focus-visible,.lvl:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.frac{vertical-align:middle}
+.frac-part:focus-visible{outline:2px solid #2563eb;outline-offset:2px;border-radius:3px}
+@media(max-width:390px){.sheet{min-width:0}.workrow{min-width:0}.mathfield{max-width:100%;min-width:0}}
+/* P13: Teilfeld-Fokus auch innerhalb verschachtelter Brueche erkennbar. */
+.mathfield .frac-part:focus{outline:2px solid #2866a8;outline-offset:2px;border-radius:2px;background:#f2f7ff}
+.mathfield .frac-part:focus-visible{outline:2px solid #2866a8;outline-offset:2px}
+/* Native MathML in the read-only history, matching the reference renderer. */
+.history-eq math.history-mathml{display:inline-block;vertical-align:middle;font-family:"Cambria Math","STIX Two Math",serif;font-size:1em;white-space:nowrap}
+.history-eq math.history-mathml mfrac{math-style:compact}
+.history-eq math.history-mathml mfrac mfrac{math-style:compact;font-size:.94em}

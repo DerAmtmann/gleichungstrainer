@@ -1,0 +1,68 @@
+/* M2 – Anpassungen zum Original-CSS (src/design/original.css, wörtlich übernommen).
+   Jede Regel ist begründet (Original §20: „Notwendige gestalterische Änderungen … nachvollziehbar
+   begründen“). MathLive wird nur über offizielle Mittel gestaltet: Gestaltung des Host-Elements,
+   dokumentierte CSS-Variablen und dokumentierte CSS-Parts – keine internen Editorstrukturen. */
+
+/* 1. MathLive-Eingabefelder übernehmen die Originalfelder (.mathfield): Rahmen, Radius, Höhe,
+      Schriftgröße kommen aus dem Original-CSS. Ergänzt wird nur, was MathLive als Host braucht. */
+math-field.mathfield{
+  display:block;
+  white-space:normal;        /* Original: pre (für contenteditable-Text); MathLive setzt selbst um */
+  --caret-color:#111;        /* Original: caret-color:#111 */
+  --selection-background-color:#dbe7f5;
+  --contains-highlight-background-color:transparent; /* kein blauer Kasten um Brüche */
+  --smart-fence-color:#111;
+  font-size:1.15rem;         /* Original .mathfield */
+  /* MathLive bringt eigene vertikale Innenabstände mit (gemessen: Inhalt 40 px statt 29 px).
+     Damit das Feld wie im Original 47 px hoch ist, wird der äußere Abstand oben/unten verringert. */
+  padding-top:3.5px;padding-bottom:3.5px;
+}
+/* Eigene Tastatur statt MathLive-Tastatur, kein MathLive-Menü (dokumentierte CSS-Parts) */
+math-field::part(virtual-keyboard-toggle),math-field::part(menu-toggle){display:none}
+
+/* 2. Statische Darstellung (Aufgabe, Verlauf, Lösung) mit schreibgeschützten MathLive-Feldern.
+      Sie sollen wie Text wirken: kein Rahmen, kein Hintergrund, keine Fokusmarkierung. */
+math-field.formel{
+  display:inline-block;
+  border:0;
+  padding:0;
+  background:transparent;
+  outline:none;
+  min-height:0;
+  /* Keine Breitenbegrenzung: Lange Gleichungen werden nicht abgeschnitten; die Verlaufszeile
+     scrollt dann waagerecht wie im Original (.historyline{overflow-x:auto}). */
+  max-width:none;
+  vertical-align:middle;
+  --contains-highlight-background-color:transparent;
+}
+math-field.formel:focus,math-field.formel:focus-within{outline:none}
+/* Schriftgröße wie im Original: Verlaufsgleichungen und Operationen 1.15rem (.history-eq/.history-op) */
+.history-eq math-field.formel,.usedop.history-op math-field.formel{font-size:inherit}
+
+/* 3. Operationsfeld rechts im Verlauf (Original: contenteditable #operation in .opwrap) */
+.opwrap math-field.mathfield{min-width:0}
+
+/* 4. Neue Taste Wurzel und Mengen-Tasten (Tastaturvorgabe), Optik der Originaltasten */
+.key-root{white-space:nowrap;font-family:"Cambria Math","Times New Roman",serif}
+.key-root span{border-top:1px solid currentColor;font-size:.82em;padding:0 .1em}
+.operator-pad .root-key,.operator-pad .fraction-key{display:flex;align-items:center;justify-content:center;padding:0}
+.number-pad .backspace-key{font-size:1.08rem;font-family:inherit}
+
+/* 5. Hinweise (richtiger, aber noch nicht fertiger Schritt): orange (Fehlerkatalog, Entwurf) */
+.feedback.hint{color:#9a4a00}
+
+/* 6. Lösungsmenge (§18.3): eigene Zeile in der Optik der Eingabezeile */
+.mengenzeile{margin-top:14px}
+.mengenzeile[hidden]{display:none}
+.mengen-frage{font-weight:600;margin:0 0 8px}
+.mengen-eingabe{display:grid;grid-template-columns:auto minmax(0,260px);gap:8px;align-items:center}
+.mengen-L{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.15rem}
+
+/* 7. Gelöster Zustand: Eingabezeile ausgeblendet (Original: style.display="none") */
+.nextrow[hidden]{display:none}
+.solution-math math-field.formel{font-size:1em}
+
+/* 8. Lange Gleichungen im Verlauf: Umbruch nach dem Gleichheitszeichen (Referenz brach Text um),
+      notfalls waagerechtes Scrollen nur innerhalb der Gleichungszelle – nie unter das Operationsfeld. */
+.history-eq{min-width:0;overflow-x:auto;overflow-y:hidden}
+.gleichung{display:inline-flex;flex-wrap:wrap;align-items:center;row-gap:2px;vertical-align:middle}
