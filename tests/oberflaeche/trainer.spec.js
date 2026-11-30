@@ -2,45 +2,7 @@
 // Tastaturvorgabe, Ablauf Schritt → Prüfung → Verlauf → Abschluss. Eingaben über echte Klicks/Tipps
 // bzw. echte Tastendrücke; gelesen wird über öffentliche MathLive-API (value, hasFocus) und das DOM
 // der Trainerseite (nicht über MathLive-Interna).
-import { test as base, expect } from '@playwright/test';
-
-const test = base.extend({
-  trainer: async ({ page }, use, testInfo) => {
-    const fehler = [];
-    page.on('pageerror', (e) => fehler.push(String(e)));
-    page.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
-    await page.goto('/trainer/');
-    await expect(page.locator('html[data-bereit="1"]')).toHaveCount(1, { timeout: 15_000 });
-    const touch = !!testInfo.project.use.hasTouch;
-    const t = {
-      page, touch, fehler,
-      async klick(loc) { if (touch) await loc.tap(); else await loc.click(); },
-      taste(name) { return page.locator(`#mathKeypad button[aria-label="${name}"]`); },
-      async drücke(...namen) { for (const n of namen) await t.klick(t.taste(n)); },
-      async feld(id) {
-        await t.klick(page.locator(`#${id}`));
-        await expect.poll(() => page.evaluate((i) => document.getElementById(i).hasFocus(), id)).toBe(true);
-        await page.waitForTimeout(150); // menschliche Reaktionszeit (Laborbefund F07)
-      },
-      /** Cursor ans Feldende (dokumentierter MathLive-Befehl), z. B. vor dem Löschen mit der Rücktaste */
-      ende: (id) => page.evaluate((i) => document.getElementById(i).executeCommand('moveToMathfieldEnd'), id),
-      wert: (id) => page.evaluate((i) => document.getElementById(i).value, id),
-      zustand: () => page.evaluate(() => window.trainerTest.zustand()),
-      aufgabe: (latex, v = 'x') => page.evaluate(([l, vv]) => window.trainerTest.setzeAufgabe(l, vv), [latex, v]),
-      async prüfen() { await t.klick(page.locator('#check')); },
-      feedback: () => page.locator('#feedback'),
-    };
-    await use(t);
-    // Bekannte Umgebungsgrenze (Phase 4.2, 02_MathLive_API_und_Version.md): Playwright-WebKit unter
-    // Windows hat kein AudioContext; MathLive greift beim Löschen ungeprüft darauf zu. Echtes Safari
-    // besitzt AudioContext. NUR diese Meldung, NUR in dieser Umgebung, wird ausgenommen und vermerkt.
-    const umgebung = testInfo.project.use.defaultBrowserType === 'webkit' && process.platform === 'win32';
-    const bekannt = (f) => umgebung && /Can't find variable: AudioContext/.test(f);
-    const ausgenommen = fehler.filter(bekannt);
-    if (ausgenommen.length) testInfo.annotations.push({ type: 'Umgebung', description: `${ausgenommen.length}× AudioContext fehlt (WebKit/Windows), ausgenommen` });
-    expect(fehler.filter((f) => !bekannt(f)), 'keine Seiten- oder Konsolenfehler').toEqual([]);
-  },
-});
+import { test, expect } from './fixture.js';
 
 test.describe('O – Trainer-Oberfläche', () => {
   test('O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung', async ({ trainer: t, page }) => {

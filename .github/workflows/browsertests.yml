@@ -60,6 +60,13 @@ jobs:
           tail -n 80 abschluss.log
           node tools/ci-annotation.mjs abschluss abschluss.log $rc
           exit $rc
+      - name: Belohnungen (Phase 11, Modul M10 gegen Referenzquelltext)
+        shell: bash {0}
+        run: |
+          npm run test:belohnung > belohnung.log 2>&1; rc=$?
+          tail -n 40 belohnung.log
+          node tools/ci-annotation.mjs belohnung belohnung.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=oberflaeche-chromium --project=oberflaeche-firefox --project=oberflaeche-webkit
       - if: always()

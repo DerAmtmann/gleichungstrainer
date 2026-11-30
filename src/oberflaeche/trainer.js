@@ -1,5 +1,5 @@
 // Oberfläche des Trainers (Phase 10): verbindet Design (M2), MathLive-Eingabe (M6), Tastatur (M7)
-// mit Generator (M3), Schrittprüfung (M5), Abschluss (M8) und Rückmeldetexten (M9).
+// mit Generator (M3), Schrittprüfung (M5), Abschluss (M8), Rückmeldetexten (M9) und Belohnungen (M10).
 // Enthält KEINE mathematische Prüfung – alle Entscheidungen kommen aus den Modulen.
 // Ablauf nach Original §15: Operation rechts vom Umformungsstrich, neue Gleichung, „Schritt prüfen“.
 import { ladeMathLive, richteEingabefeldEin, statischeFormel, statischeGleichung, wert, leere } from '../eingabe/mathfeld.js';
@@ -9,9 +9,11 @@ import { zufallsquelle, neuerSeed } from '../generator/zufall.js';
 import { starteLoesungsweg, versucheSchritt, gibLoesungsmenge } from '../strategie/index.js';
 import { zahlZuLatex } from '../kern/index.js';
 import { text, art } from '../rueckmeldung/texte.js';
+import { erstelleBelohnung } from '../belohnung/belohnungen.js';
 
 const $ = (id) => document.getElementById(id);
-const zustand = { level: 1, aufgabe: null, weg: null, bereit: false, belohnungen: 0 };
+const zustand = { level: 1, aufgabe: null, aufgabenNr: 0, weg: null, bereit: false, belohnungen: 0 };
+const belohnungen = erstelleBelohnung($('successReward'));
 
 // ---------------------------------------------------------------- Felder
 const opFeld = document.createElement('math-field');
@@ -88,20 +90,23 @@ function rueckmeldung(ergebnis) {
 }
 
 function belohnung() {
-  // Phase 11 übernimmt die Belohnungssequenzen des Originals in ein eigenes Modul (M10).
+  // M10 erhält nur die Kennung der vollständig gelösten Aufgabe; je Aufgabe höchstens eine Belohnung.
+  const figur = belohnungen.zeige(zustand.aufgabenNr);
+  if (figur === null) return;
   zustand.belohnungen++;
-  document.dispatchEvent(new CustomEvent('trainer-belohnung', { detail: { anzahl: zustand.belohnungen } }));
+  document.dispatchEvent(new CustomEvent('trainer-belohnung', { detail: { anzahl: zustand.belohnungen, figur } }));
 }
 
 // ---------------------------------------------------------------- Aktionen
 function neueAufgabe(vorgabe) {
   zustand.aufgabe = vorgabe ?? erzeugeAufgabe(zustand.level, zufallsquelle(neuerSeed()));
   zustand.weg = starteLoesungsweg(zustand.aufgabe);
+  zustand.aufgabenNr++;
   zustand.belohnungen = 0;
+  belohnungen.zuruecksetzen();
   for (const f of [opFeld, glFeld, mengeFeld]) leere(f);
   const fb = $('feedback');
   fb.className = 'feedback'; fb.textContent = ''; delete fb.dataset.code;
-  $('successReward').hidden = true;
   zeigeVerlauf();
   if (zustand.bereit) fokus.fokussiere(opFeld);
 }
