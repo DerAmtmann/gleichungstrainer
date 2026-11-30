@@ -54,7 +54,7 @@ Die Belohnungssequenz der Referenz ist als eigenständiges Modul M10 übernommen
 
 ## 3. Nicht getestet / Einschränkungen
 - Simulation: iPhone 14 und Pixel 7 sind Emulationen. Reale Telefone sind nicht getestet, Phase 5 bleibt offen.
-- Echtes Safari: Der Trainer-Test in der Cloud (WT01–WT05) läuft mit dieser Phase erneut. Die Belohnung selbst wird dort nicht eigens verglichen; sie besteht nur aus Original-CSS und Markup.
+- Echtes Safari: Im Cloud-Lauf 46363883830 waren alle Jobs erfolgreich, darunter der neue Schritt „Belohnungen“ unter Linux. Der Trainer-Test WT01–WT05 bestand 5/5 in Safari 26.6 (macOS 15.7, Intel) und 5/5 in Safari 27.2 (macOS 26.7, Apple Silicon); der Kerntest bestand jeweils 11/11. Die Belohnung selbst wird im echten Safari nicht eigens verglichen; sie besteht nur aus Original-CSS und Markup. Die iOS-Simulatoren dienen wie bisher nur der Diagnose.
 - Bewegungsreduktion („weniger Bewegung“ im System): Das Original hat dafür keine Regel, deshalb wurde keine ergänzt. Zur Prüfung in Phase 13 (Barrierefreiheit) vorgemerkt.
 - Beobachtung aus den Bildschirmfotos, nicht aus dieser Phase: Bei 390 px rutscht das ✓ hinter der ersten Verlaufsgleichung in eine eigene Zeile. Das liegt am Verlaufsraster aus Phase 10 und wird in Phase 12 geprüft.
 

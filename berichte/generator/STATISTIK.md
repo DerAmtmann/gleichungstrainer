@@ -104,6 +104,6 @@ Seed 20261129+Level, 10000 Aufgaben je Level, Toleranz Z = 4 (siehe Testkopf). A
 
 **L5 Klammerfaktor D** (n = 2950): 1 100.0 %
 
-**Laufzeit je Aufgabe:** L1: Median 0.02 ms, Max 5.0 ms · L2: Median 0.01 ms, Max 0.6 ms · L3: Median 0.02 ms, Max 1.2 ms · L4: Median 0.03 ms, Max 0.7 ms · L5: Median 0.03 ms, Max 1.2 ms
+**Laufzeit je Aufgabe:** L1: Median 0.02 ms, Max 5.5 ms · L2: Median 0.01 ms, Max 0.8 ms · L3: Median 0.02 ms, Max 1.4 ms · L4: Median 0.03 ms, Max 0.8 ms · L5: Median 0.03 ms, Max 1.0 ms
 
 **Verworfene Versuche:** 0 (Konstruktion ohne Verwerfen).
