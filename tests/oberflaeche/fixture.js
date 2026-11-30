@@ -4,11 +4,15 @@ import { test as base, expect } from '@playwright/test';
 
 
 export const test = base.extend({
-  trainer: async ({ page }, use, testInfo) => {
+  // Phase 12: dieselben Tests laufen gegen die Entwicklungsfassung (/trainer/) und die gebündelte Fassung (/dist/)
+  trainerPfad: ['/trainer/', { option: true }],
+  trainer: async ({ page, trainerPfad }, use, testInfo) => {
     const fehler = [];
     page.on('pageerror', (e) => fehler.push(String(e)));
     page.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
-    await page.goto('/trainer/');
+    const anfragen = [];
+    page.on('request', (r) => anfragen.push(new URL(r.url())));
+    await page.goto(trainerPfad);
     await expect(page.locator('html[data-bereit="1"]')).toHaveCount(1, { timeout: 15_000 });
     const touch = !!testInfo.project.use.hasTouch;
     const t = {
@@ -38,6 +42,11 @@ export const test = base.extend({
     const ausgenommen = fehler.filter(bekannt);
     if (ausgenommen.length) testInfo.annotations.push({ type: 'Umgebung', description: `${ausgenommen.length}× AudioContext fehlt (WebKit/Windows), ausgenommen` });
     expect(fehler.filter((f) => !bekannt(f)), 'keine Seiten- oder Konsolenfehler').toEqual([]);
+    // Gebündelte Fassung: lädt ausschließlich aus ihrem eigenen Verzeichnis (keine Quelltextmodule, kein node_modules, keine Fremdserver)
+    if (trainerPfad !== '/trainer/') {
+      const fremd = anfragen.filter((u) => !u.pathname.startsWith(trainerPfad) && !u.protocol.startsWith('data') && !u.protocol.startsWith('blob')).map(String);
+      expect(fremd, 'Anfragen außerhalb der gebündelten Fassung').toEqual([]);
+    }
   },
 });
 

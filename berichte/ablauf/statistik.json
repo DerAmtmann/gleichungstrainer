@@ -1,0 +1,18 @@
+{
+  "aufgaben": 10000,
+  "ereignisse": 72223,
+  "fehlversuche": 5249,
+  "veraltet": 1,
+  "nachAbschluss": 20000,
+  "typen": {
+    "eindeutig": 9008,
+    "unloesbar": 558,
+    "allgemeingueltig": 434
+  },
+  "schritte": {
+    "1": 46,
+    "2": 773,
+    "3": 2918,
+    "4": 6263
+  }
+}

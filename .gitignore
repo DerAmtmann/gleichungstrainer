@@ -13,3 +13,4 @@ playwright-report/
 _site/
 berichte/geraetepaket/
 berichte/geraete/
+dist/

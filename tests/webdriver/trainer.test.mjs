@@ -1,6 +1,6 @@
 // Phase 10 – Trainer-Oberfläche über W3C-WebDriver: für echtes Safari (macOS, GitHub Actions), das
 // Playwright nicht steuern kann. Lokal gegen Chrome/Edge lauffähig, um den Test selbst zu prüfen.
-// Aufruf: ZIEL=<chrome|edge|safari> node --test tests/webdriver/trainer.test.mjs
+// Aufruf: ZIEL=<chrome|edge|safari> [TRAINER_URL=/dist/] node --test tests/webdriver/trainer.test.mjs
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
@@ -34,7 +34,7 @@ before(async () => {
   d = await new Builder().withCapabilities(faehigkeiten()).build();
   const caps = await d.getCapabilities();
   console.log(`# Ziel ${ZIEL}: ${caps.get('browserName')} ${caps.get('browserVersion')} auf ${caps.get('platformName')}`);
-  await d.get(`${BASIS}/trainer/`);
+  await d.get(`${BASIS}${process.env.TRAINER_URL || '/trainer/'}`);
   for (let i = 0; i < 100 && !(await d.executeScript('return document.documentElement.dataset.bereit')); i++) await warte(200);
 }, { timeout: 240_000 });
 

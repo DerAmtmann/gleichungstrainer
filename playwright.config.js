@@ -53,6 +53,11 @@ export default defineConfig({
     { name: 'oberflaeche-webkit', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Safari'] } },
     { name: 'oberflaeche-sim-iphone14', testDir: 'tests/oberflaeche', use: { ...devices['iPhone 14'] } },
     { name: 'oberflaeche-sim-pixel7', testDir: 'tests/oberflaeche', use: { ...devices['Pixel 7'] } },
+    // Phase 12: gebündelte Nutzungsfassung (dist/, vorher „npm run baue“) mit denselben Oberflächentests
+    { name: 'gebuendelt-chromium', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Chrome'], trainerPfad: '/dist/' } },
+    { name: 'gebuendelt-firefox', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Firefox'], trainerPfad: '/dist/' } },
+    { name: 'gebuendelt-webkit', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Safari'], trainerPfad: '/dist/' } },
+    { name: 'gebuendelt-sim-iphone14', testDir: 'tests/oberflaeche', use: { ...devices['iPhone 14'], trainerPfad: '/dist/' } },
     // Echte Markenbrowser, soweit auf dem Rechner installiert (temporäres Profil, keine Nutzerdaten).
     // Fehlt ein Browser, schlägt nur dieses Projekt fehl; mit OHNE_MARKENBROWSER=1 abschaltbar.
     ...(process.env.OHNE_MARKENBROWSER ? [] : [

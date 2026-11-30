@@ -67,8 +67,16 @@ jobs:
           tail -n 40 belohnung.log
           node tools/ci-annotation.mjs belohnung belohnung.log $rc
           exit $rc
+      - name: Ablaufsteuerung und Zusammenspiel (Phase 12, 10 000 Aufgaben)
+        shell: bash {0}
+        run: |
+          npm run test:ablauf > ablauf.log 2>&1; rc=$?
+          tail -n 40 ablauf.log
+          node tools/ci-annotation.mjs ablauf ablauf.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
-      - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=oberflaeche-chromium --project=oberflaeche-firefox --project=oberflaeche-webkit
+      - run: npm run baue
+      - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=oberflaeche-chromium --project=oberflaeche-firefox --project=oberflaeche-webkit --project=gebuendelt-chromium --project=gebuendelt-firefox --project=gebuendelt-webkit
       - if: always()
         run: node tools/bericht.mjs ci-linux
       - if: always()
@@ -125,6 +133,10 @@ jobs:
         if: always()
         timeout-minutes: 8
         run: bash tools/ci-webdriver.sh safari trainer
+      - name: Gebündelter Trainer in Safari (macOS, echt, Phase 12)
+        if: always()
+        timeout-minutes: 8
+        run: npm run baue && bash tools/ci-webdriver.sh safari gebuendelt
       - name: Safari im iPhone-Simulator (nur Diagnose, Tipps im Simulator wirkungslos)
         if: always()
         continue-on-error: true

@@ -1,4 +1,5 @@
-// Baut eine statische Kopie des Eingabelabors für GitHub Pages (öffentliche Adresse für reale Gerätetests).
+// Baut die Online-Fassung für GitHub Pages (Phase 12): unter der Startadresse der gebündelte Trainer
+// (tools/baue-trainer.mjs), daneben unverändert die Testkopie des Eingabelabors für reale Gerätetests.
 // Der Trainer selbst bleibt unverändert: In der KOPIE wird nur der absolute Pfad „/vendor/“ um den
 // Pages-Unterpfad ergänzt; das Skript prüft, dass sich darüber hinaus kein Zeichen unterscheidet.
 //
@@ -6,6 +7,7 @@
 import { cpSync, mkdirSync, readFileSync, writeFileSync, rmSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { join, extname, normalize } from 'node:path';
+import { baueTrainer } from './baue-trainer.mjs';
 
 const arg = (n, d) => { const a = process.argv.find((x) => x === `--${n}` || x.startsWith(`--${n}=`)); return a ? (a.includes('=') ? a.split('=')[1] : true) : d; };
 const BASIS = String(arg('basis', '/gleichungstrainer')).replace(/\/$/, '');
@@ -30,12 +32,15 @@ const rueck = kopie.split(`'${BASIS}/vendor/`).join("'/vendor/");
 if (rueck !== original) throw new Error('Kopie weicht über den Pfadpräfix hinaus ab');
 const ersetzt = original.split("'/vendor/").length - 1;
 writeFileSync(join(ZIEL, 'labor', LABOR, 'index.html'), kopie);
-writeFileSync(join(ZIEL, 'index.html'), `<!doctype html><meta charset="utf-8"><title>Gleichungstrainer – Eingabelabor</title>
-<p>Öffentliche Testkopie des Eingabelabors (Phase 4, kein fertiger Trainer): <a href="labor/${LABOR}/">Labor ${LABOR}</a></p>`);
+// 3) Trainer (gebündelt) als Startseite; MathLive liegt bereits unter vendor/ (relativ eingebunden)
+const trainerZiel = join(ZIEL, '.trainer-bau');
+const { html } = await baueTrainer(trainerZiel);
+writeFileSync(join(ZIEL, 'index.html'), html);
+rmSync(trainerZiel, { recursive: true, force: true });
 writeFileSync(join(ZIEL, '.nojekyll'), '');
-console.log(`Pages-Kopie in ${ZIEL}: Labor ${LABOR}, MathLive ${ML}, Basis „${BASIS}“, ${ersetzt} Pfade ergänzt, sonst identisch.`);
+console.log(`Pages-Fassung in ${ZIEL}: Trainer unter ${BASIS}/, Labor ${LABOR}, MathLive ${ML}, Basis „${BASIS}“, ${ersetzt} Pfade ergänzt, sonst identisch.`);
 
-// 3) Optional lokal unter dem Unterpfad ausliefern (Prüfung wie auf GitHub Pages)
+// 4) Optional lokal unter dem Unterpfad ausliefern (Prüfung wie auf GitHub Pages)
 if (arg('serve')) {
   const port = Number(arg('serve') === true ? 8179 : arg('serve'));
   const typen = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.json': 'application/json' };
@@ -48,5 +53,5 @@ if (arg('serve')) {
     if (!existsSync(p)) { res.writeHead(404); return res.end('fehlt'); }
     res.writeHead(200, { 'content-type': typen[extname(p)] || 'application/octet-stream', 'cache-control': 'no-store' });
     res.end(readFileSync(p));
-  }).listen(port, '127.0.0.1', () => console.log(`Ausgeliefert: http://127.0.0.1:${port}${BASIS}/labor/${LABOR}/`));
+  }).listen(port, '127.0.0.1', () => console.log(`Ausgeliefert: http://127.0.0.1:${port}${BASIS}/ (Trainer) und ${BASIS}/labor/${LABOR}/`));
 }

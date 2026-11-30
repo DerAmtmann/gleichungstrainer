@@ -1,13 +1,14 @@
-# Veröffentlicht eine Testkopie des Eingabelabors auf GitHub Pages
-# (https://deramtmann.github.io/gleichungstrainer/) – öffentliche Adresse für Tests auf realen Geräten.
+# Veröffentlicht den Trainer (gebündelte Fassung, Phase 12) auf GitHub Pages unter
+# https://deramtmann.github.io/gleichungstrainer/ sowie die Testkopie des Eingabelabors (labor/ML-0.1.3/)
+# für Tests auf realen Geräten. Vor der Veröffentlichung werden beide unter dem Unterpfad geprüft.
 # Kostenlos für öffentliche Repositories. Eingerichtet am 2026-11-27 (Auftraggeber):
 # Repository → Settings → Pages → Source: „GitHub Actions“.
-name: Pages (Labor-Testkopie)
+name: Pages (Trainer und Labor-Testkopie)
 
 on:
   push:
     branches: [main]
-    paths: ['labor/**', 'tools/baue-pages.mjs', 'package-lock.json', '.github/workflows/pages.yml']
+    paths: ['labor/**', 'src/**', 'trainer/**', 'tools/baue-pages.mjs', 'tools/baue-trainer.mjs', 'package-lock.json', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -32,14 +33,17 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npm run test:integritaet
+      - run: npm run test:design
       - name: Testkopie bauen und unter dem Unterpfad prüfen
         run: |
           node tools/baue-pages.mjs --basis=/gleichungstrainer --ziel=_site --serve=8179 &
-          sleep 2
+          sleep 4
           # Google Chrome ist auf ubuntu-latest vorinstalliert; selenium-manager besorgt den passenden Treiber
           # ohne Bildschirm: Chrome headless
           HEADLESS=1 PORT=8179 SERVER_LAEUFT=1 LABOR_URL=/gleichungstrainer/labor/ML-0.1.3/ ZIEL=chrome \
             node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/kern.test.mjs > pruefung.log 2>&1; rc=$?
+          # Trainer unter der späteren Startadresse
+          HEADLESS=1 PORT=8179 SERVER_LAEUFT=1 TRAINER_URL=/gleichungstrainer/ ZIEL=chrome             node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/trainer.test.mjs >> pruefung.log 2>&1 || rc=1
           cat pruefung.log
           node tools/ci-annotation.mjs pages-pruefung pruefung.log $rc
           exit $rc

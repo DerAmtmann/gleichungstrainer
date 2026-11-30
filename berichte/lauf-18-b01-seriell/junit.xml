@@ -1,0 +1,68 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="0" time="89.267603">
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-11-30T07:16:03.484Z" hostname="oberflaeche-sim-iphone14" tests="1" failures="0" skipped="0" time="13.299" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="13.299">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-11-30T07:16:03.484Z" hostname="oberflaeche-sim-iphone14" tests="1" failures="0" skipped="0" time="13.698" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="13.698">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14-repeat1\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14-repeat1\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-11-30T07:16:03.484Z" hostname="oberflaeche-sim-iphone14" tests="1" failures="0" skipped="0" time="13.429" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="13.429">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14-repeat2\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14-repeat2\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-11-30T07:16:03.484Z" hostname="gebuendelt-sim-iphone14" tests="1" failures="0" skipped="0" time="12.931" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="12.931">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-11-30T07:16:03.484Z" hostname="gebuendelt-sim-iphone14" tests="1" failures="0" skipped="0" time="13.145" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="13.145">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14-repeat1\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14-repeat1\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-11-30T07:16:03.484Z" hostname="gebuendelt-sim-iphone14" tests="1" failures="0" skipped="0" time="16.005" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="16.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14-repeat2\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14-repeat2\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

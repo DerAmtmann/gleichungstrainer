@@ -1,18 +1,18 @@
-// Oberfläche des Trainers (Phase 10): verbindet Design (M2), MathLive-Eingabe (M6), Tastatur (M7)
-// mit Generator (M3), Schrittprüfung (M5), Abschluss (M8), Rückmeldetexten (M9) und Belohnungen (M10).
-// Enthält KEINE mathematische Prüfung – alle Entscheidungen kommen aus den Modulen.
+// Oberfläche des Trainers (Phase 10, ab Phase 12 Darstellungsschicht der zentralen Ablaufsteuerung Z):
+// verbindet Design (M2), MathLive-Eingabe (M6), Tastatur (M7), Rückmeldetexte (M9) und Belohnungen (M10)
+// mit der Ablaufsteuerung (src/ablauf), die Generator (M3), Schrittprüfung (M5) und Abschluss (M8) koordiniert.
+// Enthält KEINE mathematische Prüfung und keinen eigenen Ablaufzustand – sie führt nur Effekte aus.
 // Ablauf nach Original §15: Operation rechts vom Umformungsstrich, neue Gleichung, „Schritt prüfen“.
 import { ladeMathLive, richteEingabefeldEin, statischeFormel, statischeGleichung, wert, leere } from '../eingabe/mathfeld.js';
 import { baueTastatur, Fokusverwalter } from '../tastatur/tastatur.js';
-import { erzeugeAufgabe } from '../generator/generator.js';
-import { zufallsquelle, neuerSeed } from '../generator/zufall.js';
-import { starteLoesungsweg, versucheSchritt, gibLoesungsmenge } from '../strategie/index.js';
+import { erstelleAblauf, verarbeite } from '../ablauf/ablauf.js';
 import { zahlZuLatex } from '../kern/index.js';
 import { text, art } from '../rueckmeldung/texte.js';
 import { erstelleBelohnung } from '../belohnung/belohnungen.js';
 
 const $ = (id) => document.getElementById(id);
-const zustand = { level: 1, aufgabe: null, aufgabenNr: 0, weg: null, bereit: false, belohnungen: 0 };
+let z = erstelleAblauf({ level: 1 });   // einziger Ablaufzustand (Z)
+let bereit = false;                       // MathLive geladen
 const belohnungen = erstelleBelohnung($('successReward'));
 
 // ---------------------------------------------------------------- Felder
@@ -44,7 +44,7 @@ function zeileHtml(i, schritt, letzte) {
   bar.className = 'bar';
   bar.textContent = '|';
   rechts.append(bar);
-  const w = zustand.weg;
+  const w = z.weg;
   if (letzte && w.zustand !== 'abgeschlossen') rechts.append(opFeld);
   else if (letzte) {
     const fertig = document.createElement('span');
@@ -63,21 +63,21 @@ function zeileHtml(i, schritt, letzte) {
 
 function zeigeVerlauf() {
   const task = $('task');
-  task.replaceChildren(...zustand.weg.schritte.map((s, i, a) => zeileHtml(i, s, i === a.length - 1)));
-  const z = zustand.weg.zustand;
-  $('nextRow').hidden = z === 'abgeschlossen';
-  $('mengenZeile').hidden = !(z === 'loesungsmenge' || (z === 'abgeschlossen' && zustand.weg.loesungsmenge));
-  mengeFeld.readOnly = z === 'abgeschlossen';
-  $('check').disabled = !zustand.bereit || z === 'abgeschlossen';
+  task.replaceChildren(...z.weg.schritte.map((s, i, a) => zeileHtml(i, s, i === a.length - 1)));
+  $('nextRow').hidden = z.phase === 'geloest';
+  $('mengenZeile').hidden = !(z.phase === 'loesungsmenge' || (z.phase === 'geloest' && z.weg.loesungsmenge));
+  mengeFeld.readOnly = z.phase === 'geloest';
+  $('check').disabled = !bereit || z.phase === 'geloest';
 }
 
 // ---------------------------------------------------------------- Rückmeldung
 function rueckmeldung(ergebnis) {
   const fb = $('feedback');
+  if (!ergebnis) { fb.className = 'feedback'; fb.textContent = ''; delete fb.dataset.code; return; }
   fb.className = 'feedback ' + { erfolg: 'good', hinweis: 'hint', fehler: 'bad' }[art(ergebnis.code)];
   fb.replaceChildren(document.createTextNode(text(ergebnis.code)));
   fb.dataset.code = ergebnis.code;
-  const v = zustand.weg.variable;
+  const v = z.weg.variable;
   if (ergebnis.code === 'P03' || ergebnis.code === 'P04') {
     const loesung = ergebnis.code === 'P04'
       ? `${v}\\approx ${zahlZuLatex(ergebnis.gerundet.wert, { dezimal: true })}`
@@ -89,55 +89,36 @@ function rueckmeldung(ergebnis) {
   }
 }
 
-function belohnung() {
-  // M10 erhält nur die Kennung der vollständig gelösten Aufgabe; je Aufgabe höchstens eine Belohnung.
-  const figur = belohnungen.zeige(zustand.aufgabenNr);
-  if (figur === null) return;
-  zustand.belohnungen++;
-  document.dispatchEvent(new CustomEvent('trainer-belohnung', { detail: { anzahl: zustand.belohnungen, figur } }));
+function belohnung(aufgabenNr) {
+  // M10 erhält nur die Nummer der vollständig gelösten Aufgabe; je Aufgabe höchstens eine Belohnung.
+  const figur = belohnungen.zeige(aufgabenNr);
+  if (figur !== null) document.dispatchEvent(new CustomEvent('trainer-belohnung', { detail: { anzahl: z.belohnungen, aufgabenNr, figur } }));
 }
 
-// ---------------------------------------------------------------- Aktionen
-function neueAufgabe(vorgabe) {
-  zustand.aufgabe = vorgabe ?? erzeugeAufgabe(zustand.level, zufallsquelle(neuerSeed()));
-  zustand.weg = starteLoesungsweg(zustand.aufgabe);
-  zustand.aufgabenNr++;
-  zustand.belohnungen = 0;
-  belohnungen.zuruecksetzen();
-  for (const f of [opFeld, glFeld, mengeFeld]) leere(f);
-  const fb = $('feedback');
-  fb.className = 'feedback'; fb.textContent = ''; delete fb.dataset.code;
-  zeigeVerlauf();
-  if (zustand.bereit) fokus.fokussiere(opFeld);
+// ---------------------------------------------------------------- Ereignisse → Ablaufsteuerung → Effekte
+const FELDER = { operation: opFeld, gleichung: glFeld, menge: mengeFeld };
+function sende(ereignis) {
+  const r = verarbeite(z, ereignis);
+  z = r.zustand;
+  for (const e of r.effekte) {
+    if (e.art === 'anzeigen') zeigeVerlauf();
+    else if (e.art === 'rueckmeldung') rueckmeldung(e.ergebnis);
+    else if (e.art === 'leeren') e.felder.forEach((f) => leere(FELDER[f]));
+    else if (e.art === 'fokus') { if (bereit && FELDER[e.feld]) fokus.fokussiere(FELDER[e.feld]); }
+    else if (e.art === 'belohnungAus') belohnungen.zuruecksetzen();
+    else if (e.art === 'belohnung') belohnung(e.aufgabenNr);
+  }
 }
 
+const neueAufgabe = (vorgabe) => sende({ typ: 'neueAufgabe', vorgabe });
 function pruefe() {
-  if (!zustand.bereit) return;
-  const w = zustand.weg;
-  if (w.zustand === 'abgeschlossen') return;
-  let r;
-  if (w.zustand === 'loesungsmenge' && !wert(opFeld).trim() && !wert(glFeld).trim()) {
-    r = gibLoesungsmenge(w, wert(mengeFeld));
-  } else {
-    r = versucheSchritt(w, wert(opFeld), wert(glFeld));
-  }
-  rueckmeldung(r.ergebnis);
-  if (r.weg !== w) {
-    zustand.weg = r.weg;
-    leere(opFeld); leere(glFeld);
-    zeigeVerlauf();
-    if (r.weg.zustand === 'loesungsmenge') fokus.fokussiere(mengeFeld);
-    else if (r.weg.zustand === 'offen') fokus.fokussiere(opFeld);
-  } else {
-    const ziel = { operation: opFeld, gleichung: glFeld, loesungsmenge: mengeFeld }[r.ergebnis.feld];
-    if (ziel && w.zustand !== 'abgeschlossen') fokus.fokussiere(ziel);
-  }
-  if (r.ergebnis.belohnung) belohnung();
+  if (!bereit) return;
+  sende({ typ: 'pruefen', aufgabenNr: z.aufgabenNr, operation: wert(opFeld), gleichung: wert(glFeld), menge: wert(mengeFeld) });
 }
 
 function sondertaste(name) {
   if (name === 'termumformung') {
-    if (zustand.weg.zustand === 'abgeschlossen') return;
+    if (z.phase === 'geloest') return;
     opFeld.value = 'T';
     fokus.fokussiere(opFeld);
   }
@@ -163,15 +144,15 @@ function hintergrund() {
 async function start() {
   hintergrund();
   document.querySelectorAll('.lvl').forEach((b) => b.addEventListener('click', () => {
-    zustand.level = Number(b.dataset.level);
     document.querySelectorAll('.lvl').forEach((x) => x.classList.toggle('active', x === b));
-    neueAufgabe();
+    sende({ typ: 'level', level: Number(b.dataset.level) });
   }));
   $('newTask').addEventListener('click', () => neueAufgabe());
   $('check').addEventListener('click', pruefe);
-  baueTastatur($('mathKeypad'), { fokus, sonder: sondertaste, bereit: () => zustand.bereit });
+  baueTastatur($('mathKeypad'), { fokus, sonder: sondertaste, bereit: () => bereit });
   try {
-    await ladeMathLive();
+    // gebündelte bzw. veröffentlichte Fassung: MathLive relativ zur Seite (tools/baue-trainer.mjs)
+    await ladeMathLive(document.querySelector('meta[name="mathlive-pfad"]')?.content);
   } catch (e) {
     const p = $('ladefehler'); p.hidden = false;
     p.textContent = 'Die mathematische Eingabe konnte nicht geladen werden. Bitte die Seite neu laden.';
@@ -191,14 +172,14 @@ async function start() {
   enter(opFeld, () => fokus.fokussiere(glFeld));
   enter(glFeld, pruefe);
   enter(mengeFeld, pruefe);
-  zustand.bereit = true;
+  bereit = true;
   neueAufgabe();
   document.documentElement.dataset.bereit = '1';
 }
 
 // Schnittstelle für automatisierte Tests (lesend bzw. feste Aufgaben; keine Prüflogik)
 window.trainerTest = Object.freeze({
-  zustand: () => ({ level: zustand.level, latex: zustand.aufgabe?.latex, variable: zustand.weg?.variable, weg: zustand.weg?.zustand, schritte: zustand.weg?.schritte.length, belohnungen: zustand.belohnungen, feedback: $('feedback').dataset.code ?? null, aktiv: fokus.aktiv()?.id ?? null }),
+  zustand: () => ({ level: z.level, aufgabenNr: z.aufgabenNr, phase: z.phase, latex: z.aufgabe?.latex, variable: z.weg?.variable, weg: z.weg?.zustand, schritte: z.weg?.schritte.length, belohnungen: z.belohnungen, feedback: $('feedback').dataset.code ?? null, aktiv: fokus.aktiv()?.id ?? null }),
   setzeAufgabe: (latex, variable = 'x') => neueAufgabe({ latex, variable }),
 });
 
