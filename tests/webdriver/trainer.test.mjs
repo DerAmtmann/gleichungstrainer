@@ -8,7 +8,7 @@ import { Builder, By } from 'selenium-webdriver';
 
 const ZIEL = process.env.ZIEL || 'chrome';
 const PORT = process.env.PORT || '8178';
-const BASIS = `http://127.0.0.1:${PORT}`;
+const BASIS = process.env.BASIS_URL || `http://127.0.0.1:${PORT}`; // BASIS_URL: z. B. veröffentlichte Fassung prüfen
 const REAKTION_MS = 150;
 const faehigkeiten = () => ({
   chrome: { browserName: 'chrome', ...(process.env.HEADLESS ? { 'goog:chromeOptions': { args: ['--headless=new', '--window-size=1280,900'] } } : {}) },

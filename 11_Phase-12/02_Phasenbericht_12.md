@@ -66,3 +66,25 @@ Einzelheiten stehen in `01_Zusammenfuehrung.md`.
 
 ## 4. Gate
 Phase 12 ist technisch abgeschlossen, sobald der Cloud-Lauf und die Veröffentlichung bestätigt sind (Nachtrag unten). Nächste wesentliche Phase ist **Phase 13 Abschließende Qualitätssicherung**, nur nach ausdrücklicher Freigabe.
+
+## Nachtrag: Cloud-Lauf und Veröffentlichung (2026-11-30)
+**Browsertests (Lauf 46373508139):** alle Jobs erfolgreich.
+
+| Prüfung | Ergebnis |
+|---|---|
+| Linux (Kern bis Ablaufsteuerung) | 54, 20, 48, 21, 10 und 9 Tests bestanden |
+| Linux, Playwright | Entwicklungs- und gebündelte Fassung in Chromium, Firefox und WebKit |
+| Windows | echtes Edge und Chrome |
+| Echtes Safari 26.6 (macOS 15.7, Intel) | Labor 11/11, Trainer 5/5, **gebündelter Trainer 5/5** |
+| Echtes Safari 27.2 (macOS 26.7, Apple Silicon) | Labor 11/11, Trainer 5/5, **gebündelter Trainer 5/5** |
+
+Die iOS-Simulatoren dienen wie bisher nur der Diagnose; ferngesteuerte Tipps wirken dort nicht.
+
+**Pages (Lauf 46373508119):** Prüfung unter `/gleichungstrainer/` in Chrome 158 (Linux) bestanden, danach veröffentlicht.
+
+**Prüfung der veröffentlichten Seite https://deramtmann.github.io/gleichungstrainer/:**
+- MathLive 0.107.1 und alle Schriften kommen ausschließlich von dieser Adresse.
+- 27 Tasten vorhanden, eine Level-1-Aufgabe wurde erzeugt.
+- `tests/webdriver/trainer.test.mjs` gegen die veröffentlichte Adresse (`BASIS_URL`) im echten Edge 158: **5/5 bestanden**.
+
+Ein eigener Schnelltest per Skript schlug zunächst fehl, weil er den Fokus künstlich setzte (`focus()` statt Klick); die Tasten landeten dadurch im falschen Feld. Das ist eine Grenze dieses Behelfs, kein Trainerbefund. Mit echten Klicks (WebDriver) bestand derselbe Ablauf. Phase 12 ist damit abgeschlossen.
