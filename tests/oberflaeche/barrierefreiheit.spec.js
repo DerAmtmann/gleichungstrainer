@@ -11,9 +11,7 @@ const BEKANNT = {
   // im Shadow-DOM weiter. Ändern ließe sich das nur über interne Editor-Strukturen (Projektregel: verboten).
   'aria-input-field-name': (z) => /^#(operation|nextEq|menge)\b/.test(z),
   'nested-interactive': (z) => /^#(operation|nextEq|menge)$/.test(z),
-  // Farben des Originals (Bestandsschutz §20) – Entscheidung des Auftraggebers offen (03_Barrierefreiheit.md):
-  // Hinweis neben der Farbwahl (#777, 12 px), Überschrift der Tastatur, MathLive-Platzhaltertext.
-  'color-contrast': (z) => /^(\.background-choice-hint|\.keypad-title|#(operation|nextEq|menge),\.ML__text)$/.test(z),
+  // Kontrast: seit der Freigabe vom 2026-12-02 keine Ausnahme mehr – jeder Kontrastbefund lässt den Test scheitern.
 };
 
 async function pruefe(page, zustand) {
@@ -122,5 +120,20 @@ test.describe('BF – Barrierefreiheit', () => {
       return sichtbar ? null : (b.id || b.getAttribute('aria-label') || b.textContent.trim());
     }).filter(Boolean));
     test.info().annotations.push({ type: 'Knöpfe ohne Fokusrahmen (programmatischer Fokus)', description: ohne.join(', ') || 'keine' });
+  });
+
+  test('BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen', async ({ trainer: t, page }) => {
+    test.setTimeout(90_000);
+    const befunde = [];
+    const pruefeKontrast = async (name) => {
+      const r = await new AxeBuilder({ page }).withRules(['color-contrast']).analyze();
+      for (const v of r.violations) for (const n of v.nodes) befunde.push(`${name}: ${n.target.join(' ')} ${n.any[0]?.data?.contrastRatio}`);
+    };
+    await pruefeKontrast('Standard');
+    for (const name of ['Hellgrau', 'Lavendel', 'Pastellblau', 'Pastellgrün', 'Pastellapricot', 'Pastellrosa']) {
+      await t.klick(page.locator(`.bg-swatch[aria-label="${name}"]`));
+      await pruefeKontrast(name);
+    }
+    expect(befunde).toEqual([]);
   });
 });

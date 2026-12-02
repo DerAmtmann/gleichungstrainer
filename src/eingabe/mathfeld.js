@@ -37,7 +37,8 @@ export function richteEingabefeldEin(feld, { platzhalter } = {}) {
   feld.removeExtraneousParentheses = false;
   // Platzhalter wie im Original (.mathfield:empty:before → Serifenschrift, color:#888). MathLive stellte
   // ihn sonst hell (#bdbdbd, Kontrast 1,9:1) dar; Farbe über das dokumentierte LaTeX \textcolor (Phase 13).
-  if (platzhalter) feld.setAttribute('placeholder', `\\textcolor{#888888}{\\textrm{${platzhalter}}}`);
+  // Farbe auf Wunsch des Auftraggebers für WCAG AA leicht abgedunkelt: #888 (3,5:1) → #757575 (4,6:1).
+  if (platzhalter) feld.setAttribute('placeholder', `\\textcolor{#757575}{\\textrm{${platzhalter}}}`);
   return feld;
 }
 

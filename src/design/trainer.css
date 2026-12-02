@@ -66,3 +66,13 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
       notfalls waagerechtes Scrollen nur innerhalb der Gleichungszelle – nie unter das Operationsfeld. */
 .history-eq{min-width:0;overflow-x:auto;overflow-y:hidden}
 .gleichung{display:inline-flex;flex-wrap:wrap;align-items:center;row-gap:2px;vertical-align:middle}
+
+/* 9. Barrierefreiheit (Phase 13, Freigabe des Auftraggebers 2026-12-02):
+      a) Kontrast nach WCAG AA (≥ 4,5 : 1) für zwei kleine graue Texte des Originals (#777 → #616161; geprüft auf allen sieben Hintergründen);
+         der Platzhalter der Eingabefelder steht in src/eingabe/mathfeld.js (#888 → #757575).
+      b) Bei „Bewegung reduzieren“ im System: Einblendung der Belohnung wie im Original (reward-pop),
+         danach ruhig – kein endloses Schweben/Funkeln (WCAG 2.2.2). Ohne diese Einstellung unverändert. */
+.background-choice-hint,.keypad-title{color:#616161}
+@media (prefers-reduced-motion: reduce){
+  .reward-figure,.reward-star{animation:none}
+}

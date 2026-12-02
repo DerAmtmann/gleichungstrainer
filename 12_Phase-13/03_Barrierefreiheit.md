@@ -30,17 +30,17 @@ Diese Abweichungen sind im Test einzeln benannt und werden nicht stillschweigend
 | Befund | Bewertung |
 |---|---|
 | Die drei **Eingabefelder** melden ihr internes Eingabeelement ohne Namen (`aria-input-field-name`, `nested-interactive`) | MathLive 0.107.1 gibt die Beschriftung des Feldes nicht an sein internes Element im Shadow-DOM weiter. Beheben ließe sich das nur über interne Editorstrukturen, was die Projektregel verbietet. Ob Bildschirmleser die Feldnamen dennoch ansagen, ist nur auf realen Geräten prüfbar. Eine neuere MathLive-Version könnte es beheben; sie wäre ein eigener Versionswechsel mit voller Eingaberegression. |
-| **Kontrast** kleiner grauer Texte aus dem Original | **Entscheidung des Auftraggebers offen**, siehe unten |
-| **Dauerbewegung der Belohnung** (Figur schwebt, Sterne funkeln endlos) | **Entscheidung des Auftraggebers offen**, siehe unten |
 
-## Zur Entscheidung (nicht umgesetzt, weil Originalgestaltung)
-1. **Kontrast:** Folgende Texte des Originals liegen unter dem WCAG-AA-Mindestwert von 4,5 : 1.
+## Umgesetzt nach Freigabe des Auftraggebers (2026-12-02, „Ja, umsetzen“)
+1. **Kontrast** (WCAG AA, mindestens 4,5 : 1), gemessen mit axe-core auf dem Standardhintergrund und allen sechs wählbaren Hintergründen (BF05):
 
-   | Text | Farbe | Kontrast | Vorschlag |
-   |---|---|---|---|
-   | „Wähle einen ruhigen Farbton …“ (12 px) | #777 | 4,2 : 1 | #6b6b6b → etwa 5,0 : 1 auf den hellen Hintergründen |
-   | „Mathematische Eingabe“ | #777 | 4,5 : 1 knapp darunter | #6b6b6b |
-   | Platzhalter in den Feldern | #888 | 3,5 : 1 | #757575 → etwa 4,6 : 1 |
+   | Text | vorher | jetzt |
+   |---|---|---|
+   | „Wähle einen ruhigen Farbton …“ (12 px) | #777, 4,2 : 1 (Standardhintergrund #e4e8f0: 3,9 : 1) | #616161, mindestens 4,5 : 1 |
+   | „Mathematische Eingabe“ | #777, 4,5 : 1 knapp darunter | #616161 |
+   | Platzhalter in den Feldern | #888, 3,5 : 1 | #757575, 4,6 : 1 |
 
-   Die Änderung wäre kaum sichtbar.
-2. **Bewegung:** Die Belohnung bewegt sich endlos. WCAG 2.2.2 (Stufe A) verlangt bei automatischer Bewegung über 5 Sekunden eine Möglichkeit, sie anzuhalten. Vorschlag: Wenn im Gerät „Bewegung reduzieren“ eingestellt ist, erscheint die Belohnung wie bisher mit der Einblendung, danach aber ruhig, ohne Schweben und Funkeln. Für alle anderen bleibt sie unverändert wie im Original.
+   Der ursprüngliche Vorschlag #6b6b6b reichte auf dem voreingestellten Seitenhintergrund nicht (4,33 : 1, im Test gefunden); deshalb #616161.
+2. **Bewegung** (WCAG 2.2.2): Bei „Bewegung reduzieren“ im System erscheint die Belohnung mit der Einblendung des Originals (reward-pop) und steht danach still, ohne Schweben und Funkeln. Ohne diese Einstellung ist alles unverändert wie im Original; B01 vergleicht weiterhin mit der ausgeführten Originaldatei. Nachweis: B07.
+
+Umsetzung: `src/design/trainer.css` Abschnitt 9 und `src/eingabe/mathfeld.js` (Platzhalter). Das Original-CSS bleibt unverändert (`npm run test:design`). Gegenproben: Rücknahme der Bewegungsregel bzw. der Textfarbe wird von B07 bzw. BF01/BF05 erkannt.

@@ -1,0 +1,2945 @@
+<testsuites id="" name="" tests="360" failures="0" skipped="24" errors="0" time="651.8743400000001">
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-chromium" tests="5" failures="0" skipped="0" time="37.412" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="15.533">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="2.303">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="8.368">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="2.119">
+<properties>
+<property name="Knöpfe ohne Fokusrahmen (programmatischer Fokus)" value="keine">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-e40ed-okus-auf-Knöpfen-und-Tasten-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="9.089">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-chromium" tests="7" failures="0" skipped="0" time="38.447" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="9.849">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-chromium\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="3.586">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="3.634">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="3.886">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="4.974">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="7.919">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="4.599">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-chromium" tests="12" failures="0" skipped="0" time="44.353" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="1.874">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-ce409-e-mit-Pfeiltasten-physisch--oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="3.056">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="3.204">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="2.058">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-9a4a6-und-überschreiben-physisch--oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="4.491">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js" time="2.219">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1b2c7--in-den-Nenner-Pfeil-hinaus-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="8.042">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js" time="2.618">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-3efa1-che-Tastatur-im-selben-Feld-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="7.628">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js" time="3.215">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-2c4ca-e-aktives-Feld-bleibt-aktiv-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="4.56">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:320,&quot;h&quot;:640,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:583,&quot;hoehe&quot;:640,&quot;sichtbar&quot;:true},{&quot;b&quot;:390,&quot;h&quot;:844,&quot;feldOben&quot;:228,&quot;feldUnten&quot;:275,&quot;tasteOben&quot;:514,&quot;hoehe&quot;:844,&quot;sichtbar&quot;:true},{&quot;b&quot;:768,&quot;h&quot;:1024,&quot;feldOben&quot;:553,&quot;feldUnten&quot;:600,&quot;tasteOben&quot;:829,&quot;hoehe&quot;:1024,&quot;sichtbar&quot;:true},{&quot;b&quot;:1024,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true},{&quot;b&quot;:1366,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.388">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-chromium" tests="16" failures="0" skipped="0" time="39.51" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="1.649">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="3.636">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="3.748">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js" time="2.868">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9c6c2-ichung-bzw-prüft-Variable-y-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="3.767">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="3.302">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="5.22">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="2.147">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="2.143">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.336">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.657">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.568">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.583">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.69">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.63">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.566">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-firefox" tests="5" failures="0" skipped="0" time="89.166" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="33.391">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="8.029">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="17.408">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="6.609">
+<properties>
+<property name="Knöpfe ohne Fokusrahmen (programmatischer Fokus)" value="keine">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-e40ed-okus-auf-Knöpfen-und-Tasten-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="23.729">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-firefox" tests="7" failures="0" skipped="0" time="57.271" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="18.435">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-firefox\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-firefox\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="6.241">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="4.907">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="5.358">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="7.068">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="9.167">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="6.095">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-firefox" tests="12" failures="0" skipped="0" time="48.214" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="2.397">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-ce409-e-mit-Pfeiltasten-physisch--oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="3.672">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="2.922">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="2.687">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-9a4a6-und-überschreiben-physisch--oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="4.687">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js" time="2.724">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1b2c7--in-den-Nenner-Pfeil-hinaus-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="9.142">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js" time="3.093">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-3efa1-che-Tastatur-im-selben-Feld-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="6.581">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js" time="3.646">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-2c4ca-e-aktives-Feld-bleibt-aktiv-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="5.434">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:320,&quot;h&quot;:640,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:584,&quot;hoehe&quot;:640,&quot;sichtbar&quot;:true},{&quot;b&quot;:390,&quot;h&quot;:844,&quot;feldOben&quot;:228,&quot;feldUnten&quot;:275,&quot;tasteOben&quot;:515,&quot;hoehe&quot;:844,&quot;sichtbar&quot;:true},{&quot;b&quot;:768,&quot;h&quot;:1024,&quot;feldOben&quot;:552,&quot;feldUnten&quot;:599,&quot;tasteOben&quot;:829,&quot;hoehe&quot;:1024,&quot;sichtbar&quot;:true},{&quot;b&quot;:1024,&quot;h&quot;:768,&quot;feldOben&quot;:296,&quot;feldUnten&quot;:343,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true},{&quot;b&quot;:1366,&quot;h&quot;:768,&quot;feldOben&quot;:296,&quot;feldUnten&quot;:343,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.229">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-firefox" tests="16" failures="0" skipped="0" time="63.126" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="3.301">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="4.445">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="4.911">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js" time="3.985">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9c6c2-ichung-bzw-prüft-Variable-y-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="3.667">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="4.461">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="8.478">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="3.527">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="2.877">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.834">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.501">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.289">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.735">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.358">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.479">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.278">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-webkit" tests="5" failures="0" skipped="0" time="93.131" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="40.762">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="7.204">
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="14.521">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="2.318">
+<properties>
+<property name="Knöpfe ohne Fokusrahmen (programmatischer Fokus)" value="keine">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-e40ed-okus-auf-Knöpfen-und-Tasten-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="28.326">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-webkit" tests="7" failures="0" skipped="0" time="169.042" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="109.241">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-webkit\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-webkit\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="8.202">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="7.639">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="9.782">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="12.049">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="13.123">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="9.006">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-webkit" tests="12" failures="0" skipped="0" time="82.026" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="3.986">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-ce409-e-mit-Pfeiltasten-physisch--oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="6.185">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="5.727">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="5.117">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-9a4a6-und-überschreiben-physisch--oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="9.687">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js" time="4.175">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1b2c7--in-den-Nenner-Pfeil-hinaus-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="17.334">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js" time="4.386">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-3efa1-che-Tastatur-im-selben-Feld-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="11.758">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js" time="4.762">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-2c4ca-e-aktives-Feld-bleibt-aktiv-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="6.544">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:320,&quot;h&quot;:640,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:583,&quot;hoehe&quot;:640,&quot;sichtbar&quot;:true},{&quot;b&quot;:390,&quot;h&quot;:844,&quot;feldOben&quot;:150,&quot;feldUnten&quot;:197,&quot;tasteOben&quot;:436,&quot;hoehe&quot;:844,&quot;sichtbar&quot;:true},{&quot;b&quot;:768,&quot;h&quot;:1024,&quot;feldOben&quot;:553,&quot;feldUnten&quot;:600,&quot;tasteOben&quot;:829,&quot;hoehe&quot;:1024,&quot;sichtbar&quot;:true},{&quot;b&quot;:1024,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true},{&quot;b&quot;:1366,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="2.365">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-webkit" tests="16" failures="0" skipped="0" time="87.45" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="2.797">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="13.345">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="7.269">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js" time="4.934">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9c6c2-ichung-bzw-prüft-Variable-y-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="7.239">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="7.592">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="15.316">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="4.357">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="4.877">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.538">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.619">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.607">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.805">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.863">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.956">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.336">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-iphone14" tests="5" failures="0" skipped="2" time="59.178" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="27.294">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="6.893">
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="21.126">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-iphone14" tests="7" failures="0" skipped="0" time="120.888" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="66.075">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-iphone14\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="6.541">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="5.869">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="7.6">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="9.216">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="18.94">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="6.647">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-iphone14" tests="12" failures="0" skipped="5" time="52.32" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="4.541">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="3.952">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="7.696">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="13.32">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="9.218">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="Größenwechsel nur auf Desktop-Projekten (Telefone: feste Größe)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="2.445">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:390,&quot;h&quot;:664,&quot;feldOben&quot;:308,&quot;feldUnten&quot;:355,&quot;tasteOben&quot;:594,&quot;hoehe&quot;:664,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.549">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-iphone14" tests="16" failures="0" skipped="1" time="74.361" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="2.206">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="6.368">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="6.391">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="5.691">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="6.07">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="11.358">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="3.377">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="4.123">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.92">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.191">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.328">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.479">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.522">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.251">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.968">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-oberflaeche-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-pixel7" tests="5" failures="0" skipped="2" time="31.999" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="16.065">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="1.625">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="10.477">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-pixel7" tests="7" failures="0" skipped="0" time="42.503" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="12.514">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-pixel7\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--oberflaeche-sim-pixel7\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="4.051">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="4.545">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="4.322">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="4.961">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="8.164">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="3.946">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-pixel7" tests="12" failures="0" skipped="5" time="31.019" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="2.845">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="2.746">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="3.781">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="6.855">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="4.847">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="Größenwechsel nur auf Desktop-Projekten (Telefone: feste Größe)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="1.742">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:412,&quot;h&quot;:839,&quot;feldOben&quot;:145,&quot;feldUnten&quot;:192,&quot;tasteOben&quot;:432,&quot;hoehe&quot;:839,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.066">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="oberflaeche-sim-pixel7" tests="16" failures="0" skipped="1" time="39.62" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="1.26">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="3.227">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="3.198">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="3.453">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="3.364">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="5.356">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="2.02">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="2.355">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.768">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.914">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.891">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.884">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.015">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.233">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.384">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-oberflaeche-sim-pixel7\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-chromium" tests="5" failures="0" skipped="0" time="38.155" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="17.261">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="2.112">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="7.432">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="1.79">
+<properties>
+<property name="Knöpfe ohne Fokusrahmen (programmatischer Fokus)" value="keine">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-e40ed-okus-auf-Knöpfen-und-Tasten-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="9.56">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-chromium" tests="7" failures="0" skipped="0" time="40.265" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="10.983">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-chromium\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="4.725">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="4.228">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="4.107">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="4.625">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="7.442">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="4.155">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-chromium" tests="12" failures="0" skipped="0" time="33.164" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="1.588">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-ce409-e-mit-Pfeiltasten-physisch--gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="2.526">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="2.738">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="1.709">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-9a4a6-und-überschreiben-physisch--gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="3.678">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js" time="1.827">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1b2c7--in-den-Nenner-Pfeil-hinaus-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="6.269">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js" time="1.872">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-3efa1-che-Tastatur-im-selben-Feld-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="4.931">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js" time="2.498">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-2c4ca-e-aktives-Feld-bleibt-aktiv-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="2.891">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:320,&quot;h&quot;:640,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:583,&quot;hoehe&quot;:640,&quot;sichtbar&quot;:true},{&quot;b&quot;:390,&quot;h&quot;:844,&quot;feldOben&quot;:228,&quot;feldUnten&quot;:275,&quot;tasteOben&quot;:514,&quot;hoehe&quot;:844,&quot;sichtbar&quot;:true},{&quot;b&quot;:768,&quot;h&quot;:1024,&quot;feldOben&quot;:553,&quot;feldUnten&quot;:600,&quot;tasteOben&quot;:829,&quot;hoehe&quot;:1024,&quot;sichtbar&quot;:true},{&quot;b&quot;:1024,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true},{&quot;b&quot;:1366,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="0.637">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-chromium" tests="16" failures="0" skipped="0" time="35.389" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="1.163">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="2.891">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="3.033">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js" time="2.272">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9c6c2-ichung-bzw-prüft-Variable-y-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="2.773">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="3.367">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="5.166">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="2.019">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="2.152">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.42">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.481">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.458">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.592">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.616">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.529">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="1.457">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-gebuendelt-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-firefox" tests="5" failures="0" skipped="0" time="91.492" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="35.154">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="4.949">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="19.585">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="7.667">
+<properties>
+<property name="Knöpfe ohne Fokusrahmen (programmatischer Fokus)" value="keine">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-e40ed-okus-auf-Knöpfen-und-Tasten-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="24.137">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-firefox" tests="7" failures="0" skipped="0" time="54.295" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="19.036">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-firefox\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-firefox\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="5.353">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="4.633">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="5.378">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="6.313">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="8.685">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="4.897">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-firefox" tests="12" failures="0" skipped="0" time="48.117" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="2.22">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-ce409-e-mit-Pfeiltasten-physisch--gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="3.593">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="3.392">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="2.866">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-9a4a6-und-überschreiben-physisch--gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="5.05">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js" time="2.998">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1b2c7--in-den-Nenner-Pfeil-hinaus-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="9.414">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js" time="2.495">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-3efa1-che-Tastatur-im-selben-Feld-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="6.671">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js" time="3.813">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-2c4ca-e-aktives-Feld-bleibt-aktiv-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="4.431">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:320,&quot;h&quot;:640,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:584,&quot;hoehe&quot;:640,&quot;sichtbar&quot;:true},{&quot;b&quot;:390,&quot;h&quot;:844,&quot;feldOben&quot;:228,&quot;feldUnten&quot;:275,&quot;tasteOben&quot;:515,&quot;hoehe&quot;:844,&quot;sichtbar&quot;:true},{&quot;b&quot;:768,&quot;h&quot;:1024,&quot;feldOben&quot;:552,&quot;feldUnten&quot;:599,&quot;tasteOben&quot;:829,&quot;hoehe&quot;:1024,&quot;sichtbar&quot;:true},{&quot;b&quot;:1024,&quot;h&quot;:768,&quot;feldOben&quot;:296,&quot;feldUnten&quot;:343,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true},{&quot;b&quot;:1366,&quot;h&quot;:768,&quot;feldOben&quot;:296,&quot;feldUnten&quot;:343,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.174">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-firefox" tests="16" failures="0" skipped="0" time="59.878" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="1.744">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="4.564">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="4.6">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js" time="3.169">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9c6c2-ichung-bzw-prüft-Variable-y-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="4.766">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="4.714">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="8.6">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="2.913">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="3.02">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.067">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.088">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.464">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.956">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.409">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.227">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.577">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-webkit" tests="5" failures="0" skipped="0" time="88.603" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="36.234">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="3.107">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="16.884">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="2.846">
+<properties>
+<property name="Knöpfe ohne Fokusrahmen (programmatischer Fokus)" value="keine">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-e40ed-okus-auf-Knöpfen-und-Tasten-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="29.532">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-webkit" tests="7" failures="0" skipped="0" time="170.356" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="110.081">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-webkit\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-webkit\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="8.277">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="7.997">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="9.872">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="11.901">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="13.336">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="8.892">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-webkit" tests="12" failures="0" skipped="0" time="83.518" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="4.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-ce409-e-mit-Pfeiltasten-physisch--gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="6.039">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="6.475">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js" time="5.372">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-9a4a6-und-überschreiben-physisch--gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="9.675">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js" time="4.131">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1b2c7--in-den-Nenner-Pfeil-hinaus-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="18.024">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js" time="4.586">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-3efa1-che-Tastatur-im-selben-Feld-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="11.544">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js" time="4.869">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-2c4ca-e-aktives-Feld-bleibt-aktiv-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="6.818">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:320,&quot;h&quot;:640,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:583,&quot;hoehe&quot;:640,&quot;sichtbar&quot;:true},{&quot;b&quot;:390,&quot;h&quot;:844,&quot;feldOben&quot;:150,&quot;feldUnten&quot;:197,&quot;tasteOben&quot;:436,&quot;hoehe&quot;:844,&quot;sichtbar&quot;:true},{&quot;b&quot;:768,&quot;h&quot;:1024,&quot;feldOben&quot;:553,&quot;feldUnten&quot;:600,&quot;tasteOben&quot;:829,&quot;hoehe&quot;:1024,&quot;sichtbar&quot;:true},{&quot;b&quot;:1024,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true},{&quot;b&quot;:1366,&quot;h&quot;:768,&quot;feldOben&quot;:297,&quot;feldUnten&quot;:344,&quot;tasteOben&quot;:573,&quot;hoehe&quot;:768,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.978">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-webkit" tests="16" failures="0" skipped="0" time="85.035" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="3.068">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="8.034">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="8.131">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js" time="5.205">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9c6c2-ichung-bzw-prüft-Variable-y-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="7.276">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="7.679">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="13.578">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="4.071">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="4.453">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.118">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.545">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.531">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="8.14">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.444">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.668">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.094">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-gebuendelt-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-sim-iphone14" tests="5" failures="0" skipped="2" time="60.934" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="28.035">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="6.582">
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="22.526">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-sim-iphone14" tests="7" failures="0" skipped="0" time="122.04" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="66.339">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--gebuendelt-sim-iphone14\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="6.983">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="5.842">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="7.23">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="9.235">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="19.776">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="6.635">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-sim-iphone14" tests="12" failures="0" skipped="5" time="50.734" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="4.168">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="3.872">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="6.963">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="12.836">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="9.526">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="Größenwechsel nur auf Desktop-Projekten (Telefone: feste Größe)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="2.458">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:390,&quot;h&quot;:664,&quot;feldOben&quot;:308,&quot;feldUnten&quot;:355,&quot;tasteOben&quot;:594,&quot;hoehe&quot;:664,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="1.352">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-02T19:47:42.003Z" hostname="gebuendelt-sim-iphone14" tests="16" failures="0" skipped="1" time="71.916" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="2.289">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="6.574">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="6.471">
+<properties>
+<property name="Umgebung" value="2× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="5.992">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="6.278">
+<properties>
+<property name="Umgebung" value="1× AudioContext fehlt (WebKit/Windows), ausgenommen">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="11.225">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="2.818">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="3.72">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="2.679">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.381">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.673">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.721">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.841">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.299">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.931">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-gebuendelt-sim-iphone14\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -92,3 +92,12 @@ Die einmalige Linux-Abweichung im ersten Lauf ist damit nicht reproduziert. Ihre
 - Pages-Lauf erfolgreich.
 - Die Online-Fassung https://deramtmann.github.io/gleichungstrainer/ enthält die Phase-13-Änderungen.
 - Trainer-Test im echten Edge 158 gegen die Online-Adresse: **5/5 bestanden**.
+
+## Nachtrag: Barrierefreiheits-Anpassungen (1.0.0-rc.2, Freigabe „Ja, umsetzen“, 2026-12-02)
+Der Auftraggeber hat beide offenen Punkte freigegeben. Umsetzung und Nachweise stehen in `03_Barrierefreiheit.md`:
+- **Kontrast:** #616161 für zwei Hinweistexte, #757575 für den Platzhalter. BF05 prüft den Standardhintergrund und alle sechs wählbaren Hintergründe ohne Befund.
+- **Belohnung bei „Bewegung reduzieren“:** nach der Einblendung ruhig (B07). Ohne diese Einstellung bleibt sie unverändert; B01 vergleicht weiter mit der Originaldatei.
+- **Befund im Test:** Der zunächst vorgeschlagene Grauton #6b6b6b reichte auf dem voreingestellten Seitenhintergrund nicht (4,33 : 1); deshalb #616161.
+- **Gegenproben:** Die Rücknahme der Bewegungsregel bzw. der Textfarbe wird erkannt.
+
+Lokale Regression: Oberfläche und gebündelte Fassung in 9 Projekten, **336 bestanden, 0 fehlgeschlagen, 0 Wiederholungen**, 24 bewusst übersprungen (`berichte/lauf-20-oberflaeche-rc2`); Original-CSS unverändert. Cloud-Lauf folgt unten.

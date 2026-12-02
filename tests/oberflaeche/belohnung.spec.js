@@ -157,3 +157,24 @@ test.describe('B – Belohnungen (Original P78/B201)', () => {
     }
   });
 });
+
+test.describe('B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02)', () => {
+  test('B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert', async ({ trainer: t, page }) => {
+    const namen = () => page.evaluate(() => [...document.querySelectorAll('#successReward *')]
+      .flatMap((e) => e.getAnimations().map((a) => a.animationName)).sort());
+    // ohne Einstellung: alle sechs Animationen des Originals
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await loeseKurz(t, page);
+    expect(await namen()).toEqual(['reward-float', 'reward-pop', 'reward-spark', 'reward-spark', 'reward-spark', 'reward-spark']);
+    // mit Einstellung: nur die Einblendung; Figur und Sterne sichtbar und ruhig
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await loeseKurz(t, page);
+    expect(await namen()).toEqual(['reward-pop']);
+    await page.waitForTimeout(700);                          // Einblendung (0,55 s) beendet, danach Ruhe
+    const laufend = await page.evaluate(() => [...document.querySelectorAll('#successReward *')]
+      .flatMap((e) => e.getAnimations().filter((a) => a.playState === 'running').map((a) => a.animationName)));
+    expect(laufend).toEqual([]);
+    await expect(page.locator('#successReward .reward-figure')).toBeVisible();
+    await expect(page.locator('#successReward .reward-star')).toHaveCount(4);
+  });
+});
