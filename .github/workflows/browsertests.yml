@@ -74,6 +74,13 @@ jobs:
           tail -n 40 ablauf.log
           node tools/ci-annotation.mjs ablauf ablauf.log $rc
           exit $rc
+      - name: Barrierefreiheit – Vorlesetexte (Phase 13)
+        shell: bash {0}
+        run: |
+          npm run test:barrierefreiheit > barrierefreiheit.log 2>&1; rc=$?
+          tail -n 30 barrierefreiheit.log
+          node tools/ci-annotation.mjs barrierefreiheit barrierefreiheit.log $rc
+          exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run baue
       - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=oberflaeche-chromium --project=oberflaeche-firefox --project=oberflaeche-webkit --project=gebuendelt-chromium --project=gebuendelt-firefox --project=gebuendelt-webkit

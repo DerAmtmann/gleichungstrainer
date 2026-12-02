@@ -1,0 +1,158 @@
+<testsuites id="" name="" tests="12" failures="0" skipped="0" errors="0" time="55.100871000000005">
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-chromium" tests="1" failures="0" skipped="0" time="6.893" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="6.893">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-chromium" tests="1" failures="0" skipped="0" time="6.883" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="6.883">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-chromium-repeat1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-chromium" tests="1" failures="0" skipped="0" time="6.634" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="6.634">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-chromium-repeat2\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-firefox" tests="1" failures="0" skipped="0" time="11.578" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="11.578">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-firefox" tests="1" failures="0" skipped="0" time="13.892" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="13.892">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-firefox-repeat1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-firefox" tests="1" failures="0" skipped="0" time="13.004" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="13.004">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-firefox-repeat2\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-webkit" tests="1" failures="0" skipped="0" time="17.674" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="17.674">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-webkit\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-webkit" tests="1" failures="0" skipped="0" time="17.851" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="17.851">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-webkit-repeat1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="oberflaeche-webkit" tests="1" failures="0" skipped="0" time="17.13" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="17.13">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-oberflaeche-webkit-repeat2\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="gebuendelt-firefox" tests="1" failures="0" skipped="0" time="14.304" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="14.304">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-gebuendelt-firefox\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="gebuendelt-firefox" tests="1" failures="0" skipped="0" time="13.534" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="13.534">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-gebuendelt-firefox-repeat1\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-02T18:09:34.138Z" hostname="gebuendelt-firefox" tests="1" failures="0" skipped="0" time="12.687" errors="0">
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="12.687">
+<properties>
+<property name="Tab-Reihenfolge" value="Hellgrau → Lavendel → Pastellblau → Pastellgrün → Pastellapricot → Pastellrosa → Level 1 → Level 2 → Level 3 → Level 4 → Level 5 → newTask → operation → nextEq → check → 7 → 8 → 9 → 4 → 5 → 6 → 1 → 2 → 3 → Rücktaste → 0 → Komma → plus → minus → mal → geteilt → Klammer auf → Klammer zu → Bruch → Wurzel → x → y → z → Termumformung → Reelle Zahlen → Leere Menge → gleich → Lineare Gleichungen ">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-58ced-te-Aufgabe-lösbar-ohne-Maus-gebuendelt-firefox-repeat2\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

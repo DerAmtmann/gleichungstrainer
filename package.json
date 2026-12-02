@@ -1,6 +1,6 @@
 {
   "name": "gleichungstrainer-mathlive",
-  "version": "0.1.1",
+  "version": "1.0.0-rc.1",
   "private": true,
   "description": "Linearer Gleichungstrainer P78/B201 – Neuentwicklung mit MathLive (Eingabelabor, mathematischer Kern, Aufgabengenerator, Schrittprüfung, Lösungsabschluss, Trainer-Oberfläche, Belohnungen)",
   "type": "module",
@@ -17,7 +17,7 @@
     "android:stop": "node tools/android.mjs stop",
     "test:android": "playwright test -c playwright.android.config.js",
     "test:webdriver": "node --test --test-concurrency=1 --test-reporter=spec tests/webdriver/",
-    "test": "npm run test:integritaet && npm run test:design && npm run test:kern && npm run test:generator && npm run test:strategie && npm run test:abschluss && npm run test:belohnung && npm run test:ablauf && playwright test; node tools/bericht.mjs",
+    "test": "npm run test:integritaet && npm run test:design && npm run test:kern && npm run test:generator && npm run test:strategie && npm run test:abschluss && npm run test:belohnung && npm run test:ablauf && npm run test:barrierefreiheit && npm run baue && node tools/browsertests.mjs",
     "test:kern": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/kern/junit.xml tests/kern/rational.test.mjs tests/kern/gleichung.test.mjs tests/kern/zufall.test.mjs",
     "test:schnittstelle": "playwright test --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=schnittstelle-sim-iphone14",
     "test:generator": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/generator/junit.xml tests/generator/generator.test.mjs tests/generator/pruefer.test.mjs",
@@ -28,7 +28,8 @@
     "test:belohnung": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/belohnung/junit.xml tests/belohnung/belohnungen.test.mjs",
     "test:ablauf": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/ablauf/junit.xml tests/ablauf/ablauf.test.mjs",
     "baue": "node tools/baue-trainer.mjs",
-    "test:gebuendelt": "node tools/baue-trainer.mjs && playwright test --project=gebuendelt-chromium --project=gebuendelt-firefox --project=gebuendelt-webkit --project=gebuendelt-sim-iphone14"
+    "test:gebuendelt": "node tools/baue-trainer.mjs && playwright test --project=gebuendelt-chromium --project=gebuendelt-firefox --project=gebuendelt-webkit --project=gebuendelt-sim-iphone14",
+    "test:barrierefreiheit": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=berichte/barrierefreiheit/junit.xml tests/barrierefreiheit/sprechtext.test.mjs"
   },
   "dependencies": {
     "mathlive": "0.107.1",
@@ -36,6 +37,7 @@
     "mathlive-0111": "npm:mathlive@0.111.4"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
     "@playwright/test": "1.65.1",
     "esbuild": "0.28.2",
     "selenium-webdriver": "4.52.0"
