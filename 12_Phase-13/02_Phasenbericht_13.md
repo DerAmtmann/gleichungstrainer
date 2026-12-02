@@ -67,3 +67,28 @@ Phase 13 ist technisch abgeschlossen, sobald der Cloud-Lauf bestätigt ist (Nach
 Zur Abnahme braucht es:
 1. **Entscheidung:** Barrierefreiheits-Anpassungen (Kontrast, ruhigere Belohnung bei „Bewegung reduzieren“) übernehmen oder Originalgestaltung behalten.
 2. **Abnahme** als 1.0.0, entweder jetzt mit der dokumentierten Einschränkung „reale Telefone ungeprüft“ oder nach Phase 5.
+
+## Nachtrag: Cloud-Läufe und Veröffentlichung (2026-12-02)
+**Erster Lauf (46936424950):**
+- Windows (echtes Edge und Chrome), Safari (Intel und Apple Silicon) und alle Node-Testsätze bestanden.
+- Der Playwright-Schritt unter Linux schlug fehl. Welcher Test betroffen war, ist ohne Anmeldung nicht lesbar; Logs und Artefakte erfordern ein GitHub-Login, und Zugangsdaten werden dafür bewusst nicht verwendet.
+- Abhilfe: Neuer CI-Schritt `tools/ci-playwright-annotation.mjs`. Er meldet fehlgeschlagene und wiederholte Playwright-Tests künftig als öffentlich lesbare Annotationen.
+
+**Zweiter Lauf (46948161593)** mit unverändertem Trainer:
+
+| Prüfung | Ergebnis |
+|---|---|
+| Linux, Playwright | **532 bestanden, 0 fehlgeschlagen, 0 wiederholt**, 2 übersprungen |
+| Linux, Node-Testsätze | alle bestanden |
+| Windows | echtes Edge und Chrome bestanden |
+| Echtes Safari 26.6 (macOS 15.7, Intel) | Labor 11/11, Trainer 5/5, gebündelter Trainer 5/5 |
+| Apple-Silicon-Mac (macos-latest) | **abgebrochen** nach 15 Minuten ohne ausgeführten Schritt (bekannte Kapazitätsengpässe dieser Runner). Zuletzt bestanden im Lauf zu Phase 12 (Safari 27.2: 11/11, 5/5, 5/5). Der nächste wöchentliche Lauf (montags) prüft ihn automatisch erneut. |
+
+Die iOS-Simulatoren dienen wie bisher nur der Diagnose.
+
+Die einmalige Linux-Abweichung im ersten Lauf ist damit nicht reproduziert. Ihre Ursache bleibt unbekannt; künftige Fälle werden durch die neuen Annotationen sichtbar.
+
+**Veröffentlichung:**
+- Pages-Lauf erfolgreich.
+- Die Online-Fassung https://deramtmann.github.io/gleichungstrainer/ enthält die Phase-13-Änderungen.
+- Trainer-Test im echten Edge 158 gegen die Online-Adresse: **5/5 bestanden**.
