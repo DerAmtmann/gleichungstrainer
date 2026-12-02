@@ -101,3 +101,15 @@ Der Auftraggeber hat beide offenen Punkte freigegeben. Umsetzung und Nachweise s
 - **Gegenproben:** Die Rücknahme der Bewegungsregel bzw. der Textfarbe wird erkannt.
 
 Lokale Regression: Oberfläche und gebündelte Fassung in 9 Projekten, **336 bestanden, 0 fehlgeschlagen, 0 Wiederholungen**, 24 bewusst übersprungen (`berichte/lauf-20-oberflaeche-rc2`); Original-CSS unverändert. Cloud-Lauf folgt unten.
+
+**Cloud-Lauf zu 1.0.0-rc.2 (46958161933):**
+
+| Prüfung | Ergebnis |
+|---|---|
+| Linux, Playwright | **544 bestanden, 0 fehlgeschlagen, 0 wiederholt** |
+| Linux, alle Node-Testsätze | bestanden |
+| Windows | echtes Edge und Chrome bestanden |
+| Echtes Safari 26.6 (Intel) | 11/11, Trainer 5/5, gebündelt 5/5 |
+| Apple-Silicon-Mac | wieder **abgebrochen**; der Auftrag erhielt binnen 15 Minuten keinen Rechner (kein Rechnername, 0 Schritte ausgeführt). Kein Testergebnis; zuletzt bestanden zu Phase 12. Erneut im wöchentlichen Lauf. |
+
+**Online:** Pages erfolgreich. Die Online-Fassung enthält die neuen Farben. Der Trainer-Test im echten Edge gegen die Online-Adresse bestand **5/5**.
