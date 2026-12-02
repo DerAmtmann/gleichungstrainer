@@ -87,6 +87,8 @@ jobs:
       - if: always()
         run: node tools/bericht.mjs ci-linux
       - if: always()
+        run: node tools/ci-playwright-annotation.mjs ci-linux
+      - if: always()
         uses: actions/upload-artifact@v4
         with: { name: bericht-linux, path: berichte/ci-linux, retention-days: 14 }
 
