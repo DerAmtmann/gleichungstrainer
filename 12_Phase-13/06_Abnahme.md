@@ -1,0 +1,31 @@
+# Abnahme Version 1.0.0
+
+| | |
+|---|---|
+| Datum | 2026-12-02 |
+| Abgenommene Version | **1.0.0**, inhaltlich identisch mit 1.0.0-rc.2 (Commit d6277cd). Nur die Versionsnummer und diese Dokumentation sind neu. |
+| Entscheidung des Auftraggebers | „Ja, jetzt abnehmen“, Antwort auf die Frage „Version 1.0.0 jetzt abnehmen (mit Vermerk ‚echte Handys ungeprüft‘)?“ |
+| Online-Fassung | https://deramtmann.github.io/gleichungstrainer/ |
+| Quellcode | Repository DerAmtmann/gleichungstrainer, Markierung `v1.0.0` |
+
+## Grundlage
+- **Abnahmematrix** (`01_Abnahmematrix.md`): mathematische, gestalterische und architektonische Kriterien erfüllt; technische Kriterien erfüllt in allen geprüften Umgebungen.
+- **Phasenbericht 13** (`02_Phasenbericht_13.md`) mit allen tatsächlich ausgeführten Tests und Cloud-Läufen.
+
+## Vermerk: ausdrücklich abgenommen mit folgenden Einschränkungen
+1. **Reale Telefone und Tablets sind nicht geprüft**, ebenso echte Touch-Bedienung und Bildschirmleser.
+   - Geprüft sind:
+     - Chromium, Firefox, WebKit;
+     - echtes Edge und Chrome (Windows);
+     - echtes Safari (macOS);
+     - emuliertes iPhone 14 und Pixel 7;
+     - Android-Emulator.
+   - Phase 5 bleibt offen. Sie wird nachgeholt, sobald Device Farm freigeschaltet ist; der tägliche Workflow `devicefarm-freischaltung.yml` prüft das automatisch.
+2. Offene Befunde aus Phase 4.2, nur auf realen Geräten klärbar: Android mit Hardwaretastatur und Eingabe unmittelbar nach einem Tipp.
+3. MathLive 0.107.1 gibt die Beschriftung der Eingabefelder nicht an sein internes Element weiter (Barrierefreiheit). Das liegt in der Bibliothek.
+4. Gemischte Zahlen (2½) werden gemäß neuester Tastaturvorgabe nicht unterstützt und als unvollständige Eingabe (E03) abgelehnt.
+5. Der Cloud-Lauf auf dem Apple-Silicon-Mac kam für 1.0.0-rc.1/-rc.2 mangels freier Rechner nicht zustande; zuletzt bestanden zu Phase 12. Der wöchentliche Lauf wiederholt ihn.
+
+## Nach der Abnahme
+- Änderungen nur noch als neue Version mit Änderungsprotokoll (`04_Versionsuebersicht.md`) und voller Regression (`npm test`, Cloud-Lauf).
+- Ergebnisse von Phase 5 werden als Nachtrag zu dieser Abnahme dokumentiert. Falls sie Fehler zeigen, folgt eine Korrekturversion 1.0.x.

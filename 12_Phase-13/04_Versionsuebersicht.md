@@ -14,5 +14,4 @@ Je Version: geänderte Module, Anlass, behobene Fehler, neue Funktionen, Tests, 
 | 0.9.0 | 12 / 5c2be8d | Z (`src/ablauf`), Bau, Pages | Ablaufsteuerung, gebündelte Fassung, Online-Fassung | 10 000 Aufgaben über Z, 194 Oberflächentests, echtes Safari 5/5 + 5/5 | – |
 | **1.0.0-rc.1** | 13 | M6 (Formeldarstellung, Platzhalter), Tests, `npm test` | Barrierefreiheit der Formeln (inert + deutscher Vorlesetext), Platzhalter in Originalfarbe; Eingabetests §29 im Trainer (E01–E12), Barrierefreiheitstests (BF01–BF04), Vergleich mit dem Original; behoben: `npm test` lief unter Windows nicht (Strichpunkt) | siehe `02_Phasenbericht_13.md` | reale Telefone (Phase 5) |
 | **1.0.0-rc.2** | 13 (Freigabe 2026-12-02) | M2 (`trainer.css` Abschnitt 9), M6 (Platzhalterfarbe) | Kontrast WCAG AA für zwei Hinweistexte und den Platzhalter; ruhige Belohnung bei „Bewegung reduzieren“ | B07, BF05, Regression Oberfläche und gebündelte Fassung | reale Telefone (Phase 5) |
-
-**Versionsvorschlag:** 1.0.0 nach Abnahme durch den Auftraggeber. Vorgesehen ist die Abnahme nach Phase 5 (reale Geräte) oder ausdrücklich mit dieser offenen Einschränkung.
+| **1.0.0** | Abnahme 2026-12-02 | – (inhaltlich = 1.0.0-rc.2) | Abnahme durch den Auftraggeber („Ja, jetzt abnehmen“), Markierung `v1.0.0` | wie 1.0.0-rc.2 | abgenommen mit Vermerk: reale Telefone ungeprüft (Phase 5), siehe `06_Abnahme.md` |

@@ -113,3 +113,6 @@ Lokale Regression: Oberfläche und gebündelte Fassung in 9 Projekten, **336 bes
 | Apple-Silicon-Mac | wieder **abgebrochen**; der Auftrag erhielt binnen 15 Minuten keinen Rechner (kein Rechnername, 0 Schritte ausgeführt). Kein Testergebnis; zuletzt bestanden zu Phase 12. Erneut im wöchentlichen Lauf. |
 
 **Online:** Pages erfolgreich. Die Online-Fassung enthält die neuen Farben. Der Trainer-Test im echten Edge gegen die Online-Adresse bestand **5/5**.
+
+## Abnahme
+Vom Auftraggeber am 2026-12-02 als **Version 1.0.0** abgenommen („Ja, jetzt abnehmen“), mit dem Vermerk „reale Telefone ungeprüft“. Abnahmeprotokoll: `06_Abnahme.md`. Phase 5 bleibt offen.
