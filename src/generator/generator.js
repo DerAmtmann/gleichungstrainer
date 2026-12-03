@@ -10,7 +10,7 @@
 // Jede Aufgabe wird vor der Ausgabe unabhängig über den mathematischen Kern geprüft (pruefer.js, §19.1).
 import { KONFIG } from '../konfiguration.js';
 import { Rational, q, zahlZuLatex } from '../kern/index.js';
-import { zufallsquelle } from './zufall.js';
+import { zufallsquelle } from '../baukasten/zufall/zufall.js';
 import { pruefeAufgabe } from './pruefer.js';
 
 const K = KONFIG;

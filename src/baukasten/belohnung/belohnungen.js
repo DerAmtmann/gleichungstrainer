@@ -3,7 +3,7 @@
 // (01_Originale/Gleichungstrainer_P78_B201(2).html, rewardFigures / setupRewardArea / hideReward / showReward):
 //   - sechs Figuren, zufällig gleichverteilt gewählt (Math.random wie im Original),
 //   - identisches Markup (Sterne ✨ ⭐ | Figur | ⭐ ✨), identische ARIA-Angaben,
-//   - Animationen reward-pop / reward-float / reward-spark stammen wörtlich aus dem Original-CSS (src/design/original.css),
+//   - Animationen reward-pop / reward-float / reward-spark stammen wörtlich aus dem Original-CSS (src/baukasten/layout/original.css),
 //   - Neustart der Einblendanimation wie im Original (Reflow erzwingen).
 // Ergänzung gegenüber dem Original (Vorgabe §22 „keine doppelten Belohnungen“): je Aufgaben-Kennung höchstens
 // eine Belohnung. Das Modul kennt keine Mathematik; es erhält nur „Aufgabe <id> vollständig gelöst“.

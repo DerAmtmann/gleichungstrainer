@@ -54,6 +54,11 @@ export default defineConfig({
     { name: 'oberflaeche-sim-iphone14', testDir: 'tests/oberflaeche', use: { ...devices['iPhone 14'] } },
     { name: 'oberflaeche-sim-pixel7', testDir: 'tests/oberflaeche', use: { ...devices['Pixel 7'] } },
     // Phase 12: gebündelte Nutzungsfassung (dist/, vorher „npm run baue“) mit denselben Oberflächentests
+    // Baukasten (§24): Prüfseite mit fremder Tastenbelegung, nur src/baukasten/
+    { name: 'baukasten-chromium', testDir: 'tests/baukasten-browser', use: { ...devices['Desktop Chrome'] } },
+    { name: 'baukasten-firefox', testDir: 'tests/baukasten-browser', use: { ...devices['Desktop Firefox'] } },
+    { name: 'baukasten-webkit', testDir: 'tests/baukasten-browser', use: { ...devices['Desktop Safari'] } },
+    { name: 'baukasten-sim-iphone14', testDir: 'tests/baukasten-browser', use: { ...devices['iPhone 14'] } },
     { name: 'gebuendelt-chromium', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Chrome'], trainerPfad: '/dist/' } },
     { name: 'gebuendelt-firefox', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Firefox'], trainerPfad: '/dist/' } },
     { name: 'gebuendelt-webkit', testDir: 'tests/oberflaeche', use: { ...devices['Desktop Safari'], trainerPfad: '/dist/' } },

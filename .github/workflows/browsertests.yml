@@ -32,6 +32,7 @@ jobs:
       - run: npm ci
       - run: npm run test:integritaet
       - run: npm run test:design
+      - run: npm run test:baukasten
       - name: Mathematischer Kern (Phase 6, ohne Browser)
         shell: bash {0}
         run: |
@@ -83,7 +84,7 @@ jobs:
           exit $rc
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run baue
-      - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=oberflaeche-chromium --project=oberflaeche-firefox --project=oberflaeche-webkit --project=gebuendelt-chromium --project=gebuendelt-firefox --project=gebuendelt-webkit
+      - run: npx playwright test --project=chromium --project=firefox --project=webkit --project=schnittstelle-chromium --project=schnittstelle-firefox --project=schnittstelle-webkit --project=oberflaeche-chromium --project=oberflaeche-firefox --project=oberflaeche-webkit --project=gebuendelt-chromium --project=gebuendelt-firefox --project=gebuendelt-webkit --project=baukasten-chromium --project=baukasten-firefox --project=baukasten-webkit
       - if: always()
         run: node tools/bericht.mjs ci-linux
       - if: always()

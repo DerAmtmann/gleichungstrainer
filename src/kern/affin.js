@@ -2,8 +2,8 @@
 // Linearität wird STRUKTURELL geprüft: Ein Produkt zweier sichtbar variablenhaltiger Faktoren ist
 // unzulässig (E06), auch wenn sich der quadratische Anteil wertmäßig aufheben würde (Original §13).
 // Divisoren/Nenner mit sichtbarer Variable → E07, Divisor mit Wert 0 → E08.
-import { Rational, NULL, EINS } from './rational.js';
-import { CODES, fehler } from './fehler.js';
+import { Rational, NULL, EINS } from '../baukasten/zahlen/rational.js';
+import { CODES, fehler } from '../baukasten/latex/fehler.js';
 
 /** Affiner Term a·x + b */
 export class Affin {

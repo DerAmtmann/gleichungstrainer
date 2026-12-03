@@ -3,12 +3,13 @@
 // mit der Ablaufsteuerung (src/ablauf), die Generator (M3), Schrittprüfung (M5) und Abschluss (M8) koordiniert.
 // Enthält KEINE mathematische Prüfung und keinen eigenen Ablaufzustand – sie führt nur Effekte aus.
 // Ablauf nach Original §15: Operation rechts vom Umformungsstrich, neue Gleichung, „Schritt prüfen“.
-import { ladeMathLive, richteEingabefeldEin, statischeFormel, statischeGleichung, wert, leere } from '../eingabe/mathfeld.js';
-import { baueTastatur, Fokusverwalter } from '../tastatur/tastatur.js';
+import { ladeMathLive, richteEingabefeldEin, statischeFormel, statischeGleichung, wert, leere } from '../baukasten/eingabe/mathfeld.js';
+import { baueTastatur, Fokusverwalter } from '../baukasten/tastatur/tastatur.js';
+import { BELEGUNG_LINEAR } from '../tastatur/belegung.js';
 import { erstelleAblauf, verarbeite } from '../ablauf/ablauf.js';
 import { zahlZuLatex } from '../kern/index.js';
 import { text, art } from '../rueckmeldung/texte.js';
-import { erstelleBelohnung } from '../belohnung/belohnungen.js';
+import { erstelleBelohnung } from '../baukasten/belohnung/belohnungen.js';
 
 const $ = (id) => document.getElementById(id);
 let z = erstelleAblauf({ level: 1 });   // einziger Ablaufzustand (Z)
@@ -149,7 +150,7 @@ async function start() {
   }));
   $('newTask').addEventListener('click', () => neueAufgabe());
   $('check').addEventListener('click', pruefe);
-  baueTastatur($('mathKeypad'), { fokus, sonder: sondertaste, bereit: () => bereit });
+  baueTastatur($('mathKeypad'), { fokus, sonder: sondertaste, bereit: () => bereit }, BELEGUNG_LINEAR);
   try {
     // gebündelte bzw. veröffentlichte Fassung: MathLive relativ zur Seite (tools/baue-trainer.mjs)
     await ladeMathLive(document.querySelector('meta[name="mathlive-pfad"]')?.content);

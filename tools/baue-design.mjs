@@ -1,12 +1,12 @@
 // Übernimmt das Original-CSS WÖRTLICH aus der Referenzdatei (Pflichtenheft: „Original-CSS direkt aus
 // Datei übernehmen, nicht nach Gedächtnis rekonstruieren“). Die Originaldatei wird nur gelesen.
-// Aufruf: node tools/baue-design.mjs        → schreibt src/design/original.css
+// Aufruf: node tools/baue-design.mjs        → schreibt src/baukasten/layout/original.css
 //         node tools/baue-design.mjs --pruefe → bricht ab, wenn die Datei nicht mehr dem Original entspricht
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const QUELLE = '01_Originale/Gleichungstrainer_P78_B201(2).html';
-const ZIEL = 'src/design/original.css';
+const ZIEL = 'src/baukasten/layout/original.css';
 
 const html = readFileSync(QUELLE);
 const sha = createHash('sha256').update(html).digest('hex');

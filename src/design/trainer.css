@@ -1,4 +1,4 @@
-/* M2 – Anpassungen zum Original-CSS (src/design/original.css, wörtlich übernommen).
+/* M2 – Anpassungen zum Original-CSS (src/baukasten/layout/original.css, wörtlich übernommen).
    Jede Regel ist begründet (Original §20: „Notwendige gestalterische Änderungen … nachvollziehbar
    begründen“). MathLive wird nur über offizielle Mittel gestaltet: Gestaltung des Host-Elements,
    dokumentierte CSS-Variablen und dokumentierte CSS-Parts – keine internen Editorstrukturen. */
@@ -69,7 +69,7 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 
 /* 9. Barrierefreiheit (Phase 13, Freigabe des Auftraggebers 2026-12-02):
       a) Kontrast nach WCAG AA (≥ 4,5 : 1) für zwei kleine graue Texte des Originals (#777 → #616161; geprüft auf allen sieben Hintergründen);
-         der Platzhalter der Eingabefelder steht in src/eingabe/mathfeld.js (#888 → #757575).
+         der Platzhalter der Eingabefelder steht in src/baukasten/eingabe/mathfeld.js (#888 → #757575).
       b) Bei „Bewegung reduzieren“ im System: Einblendung der Belohnung wie im Original (reward-pop),
          danach ruhig – kein endloses Schweben/Funkeln (WCAG 2.2.2). Ohne diese Einstellung unverändert. */
 .background-choice-hint,.keypad-title{color:#616161}

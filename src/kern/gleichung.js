@@ -11,10 +11,10 @@
 //   6. Lösungsmengensymbole/Vergleichszeichen im Term .................. E03
 //   7. Syntax (Klammern, fehlende Operanden, gemischte Zahl) ........... E03
 //   8. Auswertung: Produkt variabler Terme E06, variabler Divisor E07, Divisor 0 E08
-import { tokenisiere } from './latex-tokenizer.js';
-import { parseAusdruck, enthaeltVariable } from './parser.js';
+import { tokenisiere } from '../baukasten/latex/latex-tokenizer.js';
+import { parseAusdruck, enthaeltVariable } from '../baukasten/latex/parser.js';
 import { werteAus, Affin } from './affin.js';
-import { CODES, fehler, ergebnis } from './fehler.js';
+import { CODES, fehler, ergebnis } from '../baukasten/latex/fehler.js';
 
 export const VARIABLEN = Object.freeze(['x', 'y', 'z']);
 

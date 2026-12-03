@@ -1,7 +1,7 @@
 // M4 – Ausgabe exakter Werte als LaTeX nach schulmathematischen Konventionen (Original §14):
 // Koeffizient 1 wird nicht geschrieben, −1 nur als Minus, keine Nullsummanden, Bruch mit \frac,
 // Dezimalkomma {,}. Für Generator (M3) und Anzeige; die Prüfung arbeitet nie mit diesen Texten.
-import { Rational } from './rational.js';
+import { Rational } from '../baukasten/zahlen/rational.js';
 
 /** @param {Rational} r @param {{dezimal?: boolean}} [o] dezimal: endliche Dezimalzahlen mit Komma */
 export function zahlZuLatex(r, o = {}) {

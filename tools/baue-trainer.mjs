@@ -36,9 +36,9 @@ export async function baueTrainer(ziel = ZIEL) {
   // 3) HTML zusammensetzen
   const quelle = readFileSync('trainer/index.html', 'utf8');
   const css = (f) => readFileSync(f, 'utf8');
-  if (/<\/style/i.test(css('src/design/original.css') + css('src/design/trainer.css'))) throw new Error('CSS enthält „</style“');
+  if (/<\/style/i.test(css('src/baukasten/layout/original.css') + css('src/design/trainer.css'))) throw new Error('CSS enthält „</style“');
   const ersetzungen = [
-    ['<link rel="stylesheet" href="/src/design/original.css">', `<style>\n/* src/design/original.css (wörtlich aus der Referenz) */\n${css('src/design/original.css')}</style>`],
+    ['<link rel="stylesheet" href="/src/baukasten/layout/original.css">', `<style>\n/* src/baukasten/layout/original.css (wörtlich aus der Referenz) */\n${css('src/baukasten/layout/original.css')}</style>`],
     ['<link rel="stylesheet" href="/src/design/trainer.css">', `<style>\n/* src/design/trainer.css */\n${css('src/design/trainer.css')}</style>\n<meta name="mathlive-pfad" content="vendor/mathlive/${ML}/mathlive.min.js">`],
     ['<script type="module" src="/src/oberflaeche/trainer.js"></script>', `<script type="module">\n${js}</script>`],
   ];

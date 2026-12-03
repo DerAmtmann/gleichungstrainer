@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baukasten – Prüfseite</title>
+<!-- Prüfseite für den Baukasten (kein Produkt, kein weiterer Trainer): zeigt, dass Eingabe, Tastatur
+     mit EIGENER Belegung, Darstellung, rationale Arithmetik und Belohnung ohne Module des linearen
+     Gleichungstrainers zusammenarbeiten. Verwendet ausschließlich src/baukasten/index.js. -->
+<link rel="stylesheet" href="/src/baukasten/layout/original.css">
+</head>
+<body>
+<main>
+<h1>Baukasten – Prüfseite</h1>
+<section class="card">
+  <div id="aufgabe"></div>
+  <math-field id="eingabe" class="mathfield" aria-label="Eingabe"></math-field>
+  <div id="successReward" class="success-reward" aria-live="polite" hidden></div>
+  <div class="keypad" id="tastatur"><div class="keypad-title">Mathematische Eingabe</div></div>
+  <p id="sonder"></p>
+</section>
+</main>
+<script type="module">
+import * as B from '/src/baukasten/index.js';
+
+// Eigene Belegung, bewusst anders als im linearen Trainer (u. a. Quadrat-Taste, Sondertaste „fertig“)
+const BELEGUNG = [
+  { klasse: 'number-pad', tasten: [['1', { einfuegen: '1' }, '1'], ['2', { einfuegen: '2' }, '2'], ['3', { einfuegen: '3' }, '3'],
+    ['⌫', { befehl: 'deleteBackward' }, 'Rücktaste', 'backspace-key']] },
+  { klasse: 'operator-pad', tasten: [['+', { einfuegen: '+' }, 'plus'], ['𝑎', { einfuegen: 'a' }, 'a', 'variable-key'],
+    ['□²', { einfuegen: '^2' }, 'Quadrat'], ['<span class="key-frac"><span>□</span><span>□</span></span>', { einfuegen: '\\frac{#0}{#?}' }, 'Bruch', 'fraction-key'],
+    ['✓', { sonder: 'fertig' }, 'fertig']] },
+];
+
+const fokus = new B.Fokusverwalter();
+const sonderAufrufe = [];
+B.baueTastatur(document.getElementById('tastatur'), { fokus, sonder: (n) => sonderAufrufe.push(n) }, BELEGUNG);
+await B.ladeMathLive();
+const feld = document.getElementById('eingabe');
+B.richteEingabefeldEin(feld, { platzhalter: 'Eingabe' });
+fokus.registriere(feld);
+document.getElementById('aufgabe').append(B.statischeFormel('\\frac{4}{6}+a^2'));
+const belohnung = B.erstelleBelohnung(document.getElementById('successReward'));
+
+window.baukastenTest = {
+  sonderAufrufe,
+  wert: () => B.wert(feld),
+  zeige: (id) => belohnung.zeige(id),
+  anzahl: () => belohnung.anzahl(),
+  baum: (latex) => B.parseAusdruck(B.tokenisiere(latex)),
+  summe: () => B.q(4, 6).plus(B.q(1, 3)).toString(),
+  vorlesen: (latex) => B.sprechtext(latex),
+};
+document.documentElement.dataset.bereit = '1';
+</script>
+</body>
+</html>

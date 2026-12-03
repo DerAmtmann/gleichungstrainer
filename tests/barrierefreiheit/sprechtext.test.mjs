@@ -1,7 +1,7 @@
 // Phase 13 – deutscher Vorlesetext der statischen Formeln (M6, sprechtext).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sprechtext } from '../../src/eingabe/mathfeld.js';
+import { sprechtext } from '../../src/baukasten/eingabe/mathfeld.js';
 
 const FAELLE = [
   ['3x+6=15', '3 x plus 6 gleich 15'],

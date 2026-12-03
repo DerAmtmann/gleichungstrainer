@@ -13,7 +13,7 @@
 // 'geloest' (SOLVED). Prüfen ist synchron; veraltete Ereignisse (andere Aufgaben-Nummer) und Ereignisse
 // nach dem Abschluss werden ignoriert (Doppelklick, verspätete Eingaben).
 import { erzeugeAufgabe as standardGenerator } from '../generator/generator.js';
-import { zufallsquelle, neuerSeed } from '../generator/zufall.js';
+import { zufallsquelle, neuerSeed } from '../baukasten/zufall/zufall.js';
 import { starteLoesungsweg, versucheSchritt, gibLoesungsmenge } from '../strategie/index.js';
 
 export const LEVEL = Object.freeze([1, 2, 3, 4, 5]);

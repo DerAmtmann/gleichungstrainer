@@ -9,7 +9,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { erzeugeAufgabe, _intern } from '../../src/generator/generator.js';
-import { zufallsquelle } from '../../src/generator/zufall.js';
+import { zufallsquelle } from '../../src/baukasten/zufall/zufall.js';
 import { pruefeAufgabe } from '../../src/generator/pruefer.js';
 import { KONFIG as K } from '../../src/konfiguration.js';
 

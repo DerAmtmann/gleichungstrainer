@@ -1,5 +1,5 @@
 // M4 – struktureller Parser: Token → AST. Die sichtbare Struktur (Klammern, Brüche, Vorzeichen,
-// Summanden, Reihenfolge, Dezimalschreibweise) bleibt erhalten; ausgewertet wird erst in affin.js.
+// Summanden, Reihenfolge, Dezimalschreibweise) bleibt erhalten; ausgewertet wird erst vom jeweiligen Trainer (linear: src/kern/affin.js).
 //
 // AST-Knoten (art):
 //   zahl      {ganz:'12', nachkomma:'5'|null}            – Literal wie eingegeben (12,5)

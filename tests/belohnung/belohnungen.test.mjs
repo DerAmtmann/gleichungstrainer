@@ -4,10 +4,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { BELOHNUNGSFIGUREN, belohnungsHtml, waehleFigur, erstelleBelohnung } from '../../src/belohnung/belohnungen.js';
+import { BELOHNUNGSFIGUREN, belohnungsHtml, waehleFigur, erstelleBelohnung } from '../../src/baukasten/belohnung/belohnungen.js';
 
 const ORIGINAL = fs.readFileSync(new URL('../../01_Originale/Gleichungstrainer_P78_B201(2).html', import.meta.url), 'utf8');
-const ORIGINAL_CSS = fs.readFileSync(new URL('../../src/design/original.css', import.meta.url), 'utf8');
+const ORIGINAL_CSS = fs.readFileSync(new URL('../../src/baukasten/layout/original.css', import.meta.url), 'utf8');
 
 /** Attrappe für #successReward (nur die von M10 benutzten Eigenschaften). */
 function bereich() {
@@ -102,6 +102,6 @@ test('BN09 fehlende Kennung oder fehlender Bereich werden abgewiesen', () => {
 });
 
 test('BN10 Modul ist unabhängig von Mathematik und MathLive (keine Importe)', () => {
-  const q = fs.readFileSync(new URL('../../src/belohnung/belohnungen.js', import.meta.url), 'utf8');
+  const q = fs.readFileSync(new URL('../../src/baukasten/belohnung/belohnungen.js', import.meta.url), 'utf8');
   assert.equal((q.match(/^\s*import\s/mg) ?? []).length, 0);
 });

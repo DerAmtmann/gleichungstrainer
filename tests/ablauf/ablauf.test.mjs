@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { erzeugeAufgabe } from '../../src/generator/generator.js';
-import { zufallsquelle } from '../../src/generator/zufall.js';
+import { zufallsquelle } from '../../src/baukasten/zufall/zufall.js';
 import { erstelleAblauf, verarbeite, LEVEL } from '../../src/ablauf/ablauf.js';
 import { F, fSub, fNull, fGleich, fDiv, loesung, seiteLatex, summeLatex, zahlLatex, zufall } from '../strategie/referenz.mjs';
 
@@ -168,7 +168,7 @@ test('AB Ablaufsteuerung enthält keine Mathematik und keinen DOM-Zugriff', asyn
   const q = readFileSync(new URL('../../src/ablauf/ablauf.js', import.meta.url), 'utf8').replace(/\/\/.*$/mg, '');
   for (const verboten of ['document', 'window', 'math-field', 'kern/', 'BigInt', 'Rational']) assert.ok(!q.includes(verboten), verboten);
   assert.deepEqual([...q.matchAll(/from '([^']+)'/g)].map((m) => m[1]).sort(),
-    ['../generator/generator.js', '../generator/zufall.js', '../strategie/index.js']);
+    ['../baukasten/zufall/zufall.js', '../generator/generator.js', '../strategie/index.js']);
 });
 
 test('Bericht schreiben', () => {
