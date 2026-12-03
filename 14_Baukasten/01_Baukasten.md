@@ -1,4 +1,4 @@
-# Baukasten für Mathematiktrainer (Version 1.1.0-rc.1)
+# Baukasten für Mathematiktrainer (Version 1.1.0, abgenommen 2026-12-03)
 
 | | |
 |---|---|
