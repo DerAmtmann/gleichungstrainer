@@ -30,8 +30,11 @@
 Siehe `13_Phase-5/01_Reale_Geraete.md`.
 - **iPhone 13 mini** (iOS 27.2.1): 14/14 bestanden in echtem Safari.
 - **iPad 8. Generation** (iPadOS 18.6.2): 14/14 bestanden in echtem Safari.
+- **Fingertest auf dem iPad** (Lauf 23):
+  - Echte Tipps auf die Trainertasten wirken je genau einmal.
+  - Befund: Die iPad-Bildschirmtastatur geht beim Antippen eines Feldes auf. Das ist wie im Original; keine Änderung.
 - **Weiterhin offen:**
-  - echte Fingertipps auf iOS, da die Fernautomation keine Touch-Ereignisse zustellt;
+  - Fingertest auf dem iPhone;
   - reales Android;
   - Bildschirmleser.
 - Kein Befund am Trainer, keine Korrekturversion nötig.

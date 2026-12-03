@@ -1,0 +1,523 @@
+{
+  "geraet": {
+    "ProductType": "iPad11,6",
+    "ProductVersion": "18.6.2",
+    "DeviceClass": "iPad"
+  },
+  "bewertung": {
+    "geloest": true,
+    "alle_ereignisse_echt": false,
+    "touch_ereignisse": 10,
+    "pointerdown_touch": 10,
+    "clicks_auf_tasten": [
+      "x",
+      "gleich",
+      "3",
+      "check",
+      "check"
+    ],
+    "werte_nach_tasten": [
+      {
+        "nach": "operation",
+        "op": "",
+        "gl": "",
+        "aktiv": "operation"
+      },
+      {
+        "nach": "SPAN",
+        "op": "",
+        "gl": "",
+        "aktiv": "operation"
+      },
+      {
+        "nach": "nextEq",
+        "op": "-1",
+        "gl": "",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "nextEq",
+        "op": "-1",
+        "gl": "",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "x",
+        "op": "-1",
+        "gl": "x",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "gleich",
+        "op": "-1",
+        "gl": "x=",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "3",
+        "op": "-1",
+        "gl": "x=3",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "check",
+        "op": "-1",
+        "gl": "x=3",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "nextEq",
+        "op": "-1",
+        "gl": "x=3",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "nextEq",
+        "op": "-1",
+        "gl": "x=3",
+        "aktiv": "nextEq"
+      }
+    ]
+  },
+  "zustand": {
+    "level": 1,
+    "aufgabenNr": 2,
+    "phase": "geloest",
+    "latex": "x+1=2",
+    "variable": "x",
+    "weg": "abgeschlossen",
+    "schritte": 2,
+    "belohnungen": 1,
+    "feedback": "P03",
+    "aktiv": "nextEq"
+  },
+  "ereignisse": [
+    {
+      "t": 99526,
+      "typ": "focusin",
+      "ziel": "operation",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 180523,
+      "typ": "pointerdown",
+      "ziel": "operation",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 180532,
+      "typ": "focusin",
+      "ziel": "operation",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 180537,
+      "typ": "touchstart",
+      "ziel": "operation",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 180578,
+      "typ": "pointerup",
+      "ziel": "operation",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 180578,
+      "typ": "click",
+      "ziel": "operation",
+      "echt": false,
+      "art": ""
+    },
+    {
+      "t": 180580,
+      "typ": "touchend",
+      "ziel": "operation",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 180591,
+      "typ": "focusin",
+      "ziel": "operation",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 180837,
+      "typ": "click",
+      "ziel": "operation",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 186589,
+      "typ": "pointerdown",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 186602,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 186602,
+      "typ": "touchstart",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 186662,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 186683,
+      "typ": "pointerup",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 186683,
+      "typ": "click",
+      "ziel": "nextEq",
+      "echt": false,
+      "art": ""
+    },
+    {
+      "t": 186683,
+      "typ": "touchend",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 186905,
+      "typ": "mousedown",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 186906,
+      "typ": "click",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 192998,
+      "typ": "pointerdown",
+      "ziel": "BODY",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 192998,
+      "typ": "touchstart",
+      "ziel": "BODY",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 193437,
+      "typ": "touchend",
+      "ziel": "BODY",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 198431,
+      "typ": "pointerdown",
+      "ziel": "DIV",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 198432,
+      "typ": "touchstart",
+      "ziel": "DIV",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 198705,
+      "typ": "touchend",
+      "ziel": "DIV",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 199327,
+      "typ": "pointerdown",
+      "ziel": "x",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 199327,
+      "typ": "touchstart",
+      "ziel": "x",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 199445,
+      "typ": "pointerup",
+      "ziel": "x",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 199445,
+      "typ": "touchend",
+      "ziel": "x",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 199456,
+      "typ": "click",
+      "ziel": "x",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 200362,
+      "typ": "pointerdown",
+      "ziel": "gleich",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 200363,
+      "typ": "touchstart",
+      "ziel": "gleich",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 200422,
+      "typ": "pointerup",
+      "ziel": "gleich",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 200422,
+      "typ": "touchend",
+      "ziel": "gleich",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 200431,
+      "typ": "click",
+      "ziel": "gleich",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 201604,
+      "typ": "pointerdown",
+      "ziel": "3",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 201605,
+      "typ": "touchstart",
+      "ziel": "3",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 201673,
+      "typ": "pointerup",
+      "ziel": "3",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 201673,
+      "typ": "touchend",
+      "ziel": "3",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 201683,
+      "typ": "click",
+      "ziel": "3",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 209412,
+      "typ": "pointerdown",
+      "ziel": "check",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 209413,
+      "typ": "touchstart",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 209488,
+      "typ": "pointerup",
+      "ziel": "check",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 209488,
+      "typ": "touchend",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 209497,
+      "typ": "mousedown",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 209503,
+      "typ": "click",
+      "ziel": "check",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 209575,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211699,
+      "typ": "pointerdown",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 211710,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211710,
+      "typ": "touchstart",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211751,
+      "typ": "pointerup",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 211752,
+      "typ": "click",
+      "ziel": "nextEq",
+      "echt": false,
+      "art": ""
+    },
+    {
+      "t": 211752,
+      "typ": "touchend",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211767,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 212013,
+      "typ": "mousedown",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 212014,
+      "typ": "click",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 214698,
+      "typ": "pointerdown",
+      "ziel": "check",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 214699,
+      "typ": "touchstart",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 214785,
+      "typ": "pointerup",
+      "ziel": "check",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 214785,
+      "typ": "touchend",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 214796,
+      "typ": "mousedown",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 214799,
+      "typ": "click",
+      "ziel": "check",
+      "echt": true,
+      "art": "mouse"
+    }
+  ]
+}

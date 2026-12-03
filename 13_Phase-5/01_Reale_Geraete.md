@@ -39,10 +39,36 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
   - Tasten werden mit `element.click()` ausgelöst, also mit einem synthetischen Ereignis. Dabei läuft dieselbe Trainerlogik wie beim Tipp.
   - Der Feldwechsel wird mit einem nachgebildeten `pointerdown` angestoßen. iOS lässt ein programmatisches `focus()` ohne Nutzergeste nicht wirksam werden.
   - Geprüft sind damit Darstellung, MathLive, Ablauf, Rückmeldung und Belohnung in echtem Safari auf echter Hardware, nicht aber die Auslösung durch den Finger.
-- **Der Phase-4.2-Punkt bleibt offen:** „echter iOS-Tipp (pointerdown preventDefault → click?)“. Er lässt sich nur mit einem echten Tipp klären, entweder über Device Farm oder über einen kurzen Fingertest, den der Auftraggeber durchführt und der Entwickler aufzeichnet.
+- Der Phase-4.2-Punkt „echter iOS-Tipp“ ließ sich mit diesem Verfahren nicht klären. Inzwischen ist er für iPadOS durch den Fingertest geklärt, siehe Lauf 23.
 - **Bildschirmfotos auf dem iPad:** iPadOS 18.6.2 liefert für das Fensterfoto der Fernautomation „InternalError“. Deshalb wurden Elementfotos der ganzen Seite aufgenommen. Die Prüfungen betrifft das nicht.
 - **Ablauf von Lauf 21:** Er lief mit dem Prüfprogramm vor den Ergänzungen „Geräteauswahl (GERAET)“ und „Ausweichfoto“. Die Prüfschritte sind unverändert.
 - **Bildschirmleser:** VoiceOver wurde nicht geprüft.
+
+## Lauf 23 – Fingertest auf dem iPad (2026-12-03)
+**Verfahren:**
+- Der Auftraggeber tippt auf dem iPad 8 (iPadOS 18.6.2) mit dem Finger eine vorgegebene Folge, und zwar in der normal geöffneten Trainerseite.
+- `geraetetest/ios_fingertest.py` hängt sich über den Web-Inspektor an die Seite, ohne Fernautomation. Es setzt die Aufgabe x + 1 = 2 und zeichnet alle Ereignisse mit `isTrusted` auf, dazu die Feldwerte nach jedem Klick.
+- Der Auftraggeber hat dabei nichts zu bewerten.
+- Beleg: `berichte/lauf-23-ipad-fingertest/ergebnis-geraet.json`
+
+**Ergebnis:**
+1. **Echte Fingertipps auf die Trainertasten wirken:**
+   - Die Tasten x, =, 3 und „Schritt prüfen“ lösten je genau einmal aus.
+   - Jeder Tipp erzeugte die echte Folge `pointerdown (touch) → touchstart → pointerup → touchend → click`.
+   - Es gab weder doppelte noch verlorene Eingaben.
+   - Damit ist der offene Phase-4.2-Punkt „echter iOS-Tipp (pointerdown preventDefault → click?)“ für iPadOS **geklärt: click kommt an.**
+2. **Feldwechsel per Tipp funktioniert:** Der Fokusverwalter folgte dem getippten Feld.
+3. **Fehlerweg und Lösung:**
+   - Die falsche Gleichung x = 3 wurde gemeldet.
+   - Nach der Korrektur war die Aufgabe gelöst, mit Belohnung (Rückmeldung P03).
+4. **Befund: Die iPad-Bildschirmtastatur geht beim Antippen eines Feldes auf.**
+   - Der Auftraggeber bestätigt das.
+   - Er hat „−1“ und die Korrektur auf „x = 1“ mit der iPad-Tastatur eingegeben; MathLive übernahm diese Eingaben korrekt.
+   - Bewertung:
+     - Das **Original verhält sich ebenso**, denn es verwendet `contenteditable`-Felder ohne Unterdrückung der Systemtastatur.
+     - MathLive 0.107.1 setzt an seinem internen Eingabeelement zwar `inputmode=none`, iPadOS 18.6.2 zeigt die Tastatur trotzdem.
+     - Eine Unterdrückung ginge nur über interne Editorstrukturen; die Projektregel verbietet das.
+   - Ergebnis: keine Änderung. Das Verhalten ist dokumentiert. Ob es auf dem iPhone ebenso ist, wurde nicht per Fingertest geprüft.
 
 ## Wiederholen
 1. Am Gerät einschalten: Einstellungen → Apps → Safari → Erweitert → „Web-Inspektor“ und „Fernautomation“.
