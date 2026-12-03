@@ -206,7 +206,9 @@ test.describe('E – Eingabe im Trainer (§29)', () => {
 
   test('E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)', async ({ trainer: t, page }) => {
     const ergebnisse = [];
-    for (const [b, h] of t.touch ? [[page.viewportSize().width, page.viewportSize().height]] : [[320, 640], [390, 844], [768, 1024], [1024, 768], [1366, 768]]) {
+    // Reales Android-Gerät: kein emulierter Viewport (viewportSize() = null) → Fenstergröße messen.
+    const vp = page.viewportSize() ?? await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
+    for (const [b, h] of t.touch ? [[vp.width, vp.height]] : [[320, 640], [390, 844], [768, 1024], [1024, 768], [1366, 768]]) {
       if (!t.touch) await page.setViewportSize({ width: b, height: h });
       await t.aufgabe('3x+6=15');
       await t.feld('nextEq');

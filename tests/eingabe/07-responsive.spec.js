@@ -61,7 +61,8 @@ test.describe('R – Responsive Darstellung', () => {
     await labor.aktiviere('d');
     await labor.drücke('Reelle Zahlen');
     const box = await labor.feld('d').boundingBox();
-    const vp = page.viewportSize();
+    // Reales Android-Gerät: kein emulierter Viewport (viewportSize() = null) → Fenstergröße messen.
+    const vp = page.viewportSize() ?? await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
     test.info().annotations.push({ type: 'Feld D', description: JSON.stringify({ y: Math.round(box.y), h: Math.round(box.height), vpH: vp.height }) });
     // Hinweis: Auf kleinen Viewports kann Feld D oberhalb des Sichtbereichs liegen, wenn die
     // Tastatur unten bedient wird – das wird hier gemessen und berichtet.

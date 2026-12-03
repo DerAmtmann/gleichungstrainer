@@ -35,13 +35,25 @@ async function loeseKurz(t, page) {
 test.describe('B – Belohnungen (Original P78/B201)', () => {
   test('B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)', async ({ trainer: t, page, browser }, testInfo) => {
     test.setTimeout(120_000);
-    const op = await browser.newPage({ ...testInfo.project.use, viewport: page.viewportSize() });
+    // Reales Android-Gerät: kein emulierter Viewport → Originaldatei als zweiter Tab im selben Chrome (gleiche echte Fenstergröße).
+    const op = page.viewportSize() === null
+      ? await page.context().newPage()
+      : await browser.newPage({ ...testInfo.project.use, viewport: page.viewportSize() });
+    // Erst alle Sollwerte aus dem Original lesen (Tab im Vordergrund), dann den Trainer prüfen:
+    // Chrome auf Android pausiert Hintergrund-Tabs, abwechselnder Zugriff würde hängen.
+    await op.bringToFront();
     await op.goto(ORIGINAL);
     await op.waitForFunction(() => typeof showReward === 'function');
+    const sollwerte = [];
+    for (let k = 0; k < 6; k++) {
+      await op.evaluate((z) => { Math.random = () => z; showReward(); }, (k + 0.5) / 6);
+      sollwerte.push(await op.evaluate(merkmale));
+    }
+    await op.close();
+    await page.bringToFront();
     for (let k = 0; k < 6; k++) {
       const zufall = (k + 0.5) / 6;
-      await op.evaluate((z) => { Math.random = () => z; showReward(); }, zufall);
-      const soll = await op.evaluate(merkmale);
+      const soll = sollwerte[k];
       await t.aufgabe('x+1=2');
       await page.evaluate((z) => { Math.random = () => z; }, zufall);
       await t.feld('operation'); await t.drücke('minus', '1');
@@ -60,7 +72,6 @@ test.describe('B – Belohnungen (Original P78/B201)', () => {
       return [g('.reward-burst', 'animationName'), g('.reward-figure', 'animationName'), g('.reward-star.s3', 'animationName'), g('.reward-star.s4', 'animationDelay')];
     });
     expect(s).toEqual(['reward-pop', 'reward-float', 'reward-spark', '0.62s']);
-    await op.close();
   });
 
   test('B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte', async ({ trainer: t, page }) => {

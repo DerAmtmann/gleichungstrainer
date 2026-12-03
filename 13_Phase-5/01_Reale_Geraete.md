@@ -14,6 +14,7 @@ Stand: 2026-12-03. Geprüft wurde die abgenommene Version 1.0.0, Online-Fassung 
 |---|---|---|---|---|
 | 21 | iPhone 13 mini (iPhone14,4) | iOS 27.2.1, Safari 27.2, 375 × 664 CSS-Pixel | **14/14 bestanden** | `berichte/lauf-21-iphone13mini/` |
 | 22 | iPad 8. Generation (iPad11,6) | iPadOS 18.6.2, Safari 18.6, 1080 × 740 CSS-Pixel | **14/14 bestanden** | `berichte/lauf-22-ipad8/` |
+| 26/27 | Samsung Galaxy S10 (SM-G973F) | Android 12, Chrome 158, 411 × 722 CSS-Pixel | **146 bestanden**, 2 fehlgeschlagen: der bekannte Laborbefund F07/F08 bei 0 ms, kein Trainerbefund; Trainer 32/32 | `berichte/lauf-27-android-s10/` |
 | – | Samsung Galaxy A04s | – | **nicht prüfbar**: Das Gerät wird per Google Family Link beaufsichtigt, der Entwicklermodus ist deshalb gesperrt („Aktion nicht zulässig“). Die Sperre wurde bewusst nicht umgangen. | – |
 
 ### Prüfpunkte (`geraetetest/ios_safari.py`)
@@ -86,7 +87,64 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
 2. Eine **Wischbewegung**, die auf der Taste 9 begann, löste korrekt **keine** Eingabe aus: Es gab kein pointerup und keinen click.
 3. Damit ist der Phase-4.2-Punkt „echter iOS-Tipp“ auch für das iPhone **geklärt**.
 
+## Läufe 26 und 27 – reales Android-Telefon (2026-12-03)
+
+**Gerät:** Samsung Galaxy S10 (SM-G973F), Android 12, Chrome 158 für Android. Die echte Fenstergröße beträgt 411 × 722 CSS-Pixel. Der Anschluss erfolgte per USB mit adb, Playwright `_android`. Geprüft wurde Version 1.1.0, also der aktuelle Stand, vom Entwicklungsrechner über `adb reverse` ausgeliefert.
+
+**Geprüfte Projekte** (`playwright.android.config.js` mit `ANDROID_GERAET=real`):
+- `android-real-chrome`: das Eingabelabor, 84 Tests, mit MathLive 0.107.1, Fokus, Tastatur und Responsive-Prüfungen.
+- `android-real-trainer`: der Trainer aus `trainer/index.html`, 40 Tests.
+- `android-real-trainer-gebuendelt`: die gebündelte Fassung aus `dist/`, also dieselbe Datei wie online, 40 Tests.
+
+| Lauf | Ergebnis | Bericht |
+|---|---|---|
+| 26 | 141 bestanden, 7 fehlgeschlagen, 16 übersprungen | `berichte/lauf-26-android-s10/BERICHT.md` |
+| 27 (nach Korrektur der Testumgebung) | **146 bestanden, 2 fehlgeschlagen (F07 bei 0 ms, F08), 16 übersprungen** | `berichte/lauf-27-android-s10/BERICHT.md` |
+
+**Übersprungen** wurden je Trainerprojekt die 8 Tests, die nur für Maus und Hardwaretastatur gelten, wie in den Simulationen.
+
+### Korrekturen an der Testumgebung (kein Trainerbefund)
+Der erste Lauf deckte Annahmen der Testumgebung auf, die nur in Emulationen zutreffen. Trainer und Baukasten blieben unverändert.
+
+1. **Benachrichtigungsrecht:** Es existiert erst ab Android 13. Die Freigabe ist jetzt optional (`tests/hilfen.js`).
+2. **favicon.ico:** Chrome für Android fragt die Datei selbst an. Der Prüfserver hat sie nicht, und die 404-Meldung wurde als Konsolenfehler gezählt; dadurch schlugen 81 Tests fehl. Diese eine Browser-Anfrage ist jetzt ausgenommen (`tests/oberflaeche/fixture.js`). Fehler der Seite selbst werden weiterhin gezählt.
+3. **Fenstergröße:** Auf einem realen Gerät gibt es keinen emulierten Viewport, `page.viewportSize()` liefert `null`. Deshalb wird jetzt die Fenstergröße `innerWidth` × `innerHeight` gemessen. Das betraf R03, E11 und B01.
+4. **B01, Vergleich mit der Originaldatei:** Chrome für Android pausiert Hintergrund-Tabs, und der abwechselnde Zugriff auf zwei Tabs blieb hängen. Jetzt werden erst alle sechs Sollwerte aus dem Original gelesen und danach wird der Trainer geprüft. Die Prüfinhalte sind unverändert, die Desktop-Regression ist bestanden (Punkt 5).
+5. **Desktop-Regression der geänderten Tests**, Lauf 28 (`berichte/lauf-28-regression-geraetetest/BERICHT.md`), 14 Projekte:
+   - 750 bestanden, 2 fehlgeschlagen, 1 wackelig, 27 übersprungen.
+   - Alle Trainerprojekte `oberflaeche-*` und `gebuendelt-*` bestanden vollständig, einschließlich B01.
+   - Die 2 Fehlschläge sind der bekannte Befund F07/F08 in `sim-android-pixel7`.
+   - Wackelig war L04 in WebKit unter Windows: einmalig eine Zeitüberschreitung beim Laden, die Wiederholung bestand. Der Test ist von den Änderungen nicht berührt.
+6. Die Projekte heißen bei realem Gerät `android-real-*`, beim Emulator weiter `android-emulator-*`. Der Bericht kennzeichnet sie als **REALES GERÄT** (`tools/bericht.mjs`).
+
+### Ergebnisse am realen Gerät
+- **Trainer und gebündelte Fassung:** jeweils **32/32 bestanden**. Geprüft wurden Eingabe über die Trainertasten, Feldwechsel, Rückmeldungen, Lösungsabschluss, alle Level und Belohnungen. Die Belohnung gleicht für alle sechs Figuren der laufenden Originaldatei (B01).
+- **E11, Sichtbarkeit beim Tippen:** Das aktive Feld liegt bei 337–384 px und damit oberhalb der Trainertastatur, die bei 623 px beginnt. Es bleibt sichtbar.
+- **R03:** Das Laborfeld bleibt nach einer Tasteneingabe sichtbar (y = 50, Höhe 60, Fensterhöhe 722).
+- **F07/F08, Phase-4.2-Befund 2:** Bisher war er nur in der Emulation beobachtet. Jetzt ist er **auf realer Hardware bestätigt**:
+  - Erfolgt eine Hardwaretastatur-Eingabe **0 ms** nach dem Antippen eines Feldes, gehen Zeichen verloren: 5 von 5 bei F07. Bei F08 erschien direkt nach dem Laden „23“ statt „123“.
+  - Schon ab **50 ms** und bei 100 ms ging **nichts** verloren (je 5/5).
+  - In keinem Fall landete ein Zeichen im **falschen** Feld.
+  - **Bewertung:** Im Unterricht wird auf dem Telefon die Bildschirmtastatur des Trainers benutzt, und dort tritt der Effekt nicht auf (Trainerprojekte 32/32). Eine Hardwaretastatur am Telefon mit Eingabe in derselben Millisekunde wie der Tipp ist praktisch ausgeschlossen. Die Fachprüfung kann nicht verfälscht werden, weil nie ein Zeichen ins falsche Feld gerät. **Keine Korrekturversion nötig.** Der Befund bleibt als bekannte Grenze von MathLive 0.107.1 dokumentiert.
+
+### Grenzen
+- Die Eingaben wurden über Playwright als Touch- und Tastaturereignisse über das Chrome-DevTools-Protokoll ausgelöst, nicht durch einen Finger. Ein Fingertest wie in Lauf 23/24 wurde auf Android nicht durchgeführt. Auf iOS bestätigte er die automatisierten Ergebnisse vollständig.
+- Bildschirmleser (TalkBack) wurde nicht geprüft.
+- **Geräteeinstellungen:**
+  - Für Playwright wurde im Chrome des Telefons mit Zustimmung des Auftraggebers die Option „Enable command line on non-rooted devices“ eingeschaltet (`chrome://flags`). Sie kann dort jederzeit wieder auf „Default“ gestellt werden.
+  - „Bildschirm bleibt beim Laden an“ wurde während des Laufs eingeschaltet und danach zurückgesetzt.
+- Das zweite Android-Gerät, ein Galaxy A04s, bleibt wegen Family Link nicht prüfbar (siehe oben).
+
 ## Wiederholen
+**Android:**
+1. USB-Debugging einschalten, das Gerät anschließen und den Rechner zulassen.
+2. Im Chrome des Telefons unter `chrome://flags` die Option „Enable command line on non-rooted devices“ aktivieren.
+3. Den Lauf starten:
+   ```powershell
+   $env:ANDROID_GERAET = "real"; $env:LAUF = "lauf-NN-android"; npx playwright test -c playwright.android.config.js
+   ```
+
+**iPhone/iPad:**
 1. Am Gerät einschalten: Einstellungen → Apps → Safari → Erweitert → „Web-Inspektor“ und „Fernautomation“.
 2. Das Gerät anschließen und „Vertrauen“ bestätigen.
 3. Den Lauf starten:

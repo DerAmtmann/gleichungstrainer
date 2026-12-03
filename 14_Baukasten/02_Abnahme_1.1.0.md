@@ -22,7 +22,7 @@
 
 ## Vermerk: abgenommen mit folgenden Einschränkungen
 1. **macOS:** Beide macOS-Läufe (echtes Safari, iOS-Simulator) wurden abgebrochen, weil GitHub keinen Rechner zugeteilt hat. Es gibt also kein Testergebnis. Der wöchentliche Lauf wiederholt sie. Unabhängig davon bestand echtes Safari auf realem iPhone und iPad in Phase 5, allerdings mit Version 1.0.0.
-2. **Reales Android** ist weiterhin ungeprüft (Phase 5).
+2. **Reales Android** war zum Zeitpunkt der Abnahme ungeprüft. **Nachtrag 2026-12-03:** Version 1.1.0 wurde auf einem Samsung Galaxy S10 geprüft (Läufe 26/27). Trainer und gebündelte Fassung bestanden je 32/32. Einzelheiten stehen in `13_Phase-5/01_Reale_Geraete.md`.
 3. **Der Formel-Einleser des Baukastens lehnt Potenzen ab** (E06), wie es der lineare Trainer verlangt. Künftige Trainer mit Potenzen erweitern ihn.
 4. Die Einschränkungen der Abnahme 1.0.0 (`12_Phase-13/06_Abnahme.md`) gelten fort, soweit die Nachträge zu Phase 5 sie nicht aufgehoben haben.
 

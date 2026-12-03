@@ -27,6 +27,7 @@ function art(projekt) {
   if (projekt.startsWith('sim-') || projekt.includes('-sim-')) return 'SIMULIERT (Emulation, kein reales Gerät)';
   if (projekt.startsWith('original-')) return 'Übergabeprüfung Original-Prototyp (CDN)';
   if (projekt === 'edge' || projekt === 'chrome') return 'ECHTER Markenbrowser (lokal installiert, Windows)';
+  if (projekt.startsWith('android-real-')) return 'REALES GERÄT (Android-Telefon per USB, echtes Chrome)';
   if (projekt.startsWith('android-')) return 'Android-Emulator mit echtem Chrome für Android (kein reales Gerät)';
   return 'lokale Browser-Engine (Playwright-Build, Windows)';
 }
@@ -58,7 +59,7 @@ const umgebung = {
   lauf, datum: new Date(json.stats.startTime).toISOString(), dauerS: Math.round(json.stats.duration / 1000),
   betriebssystem: `${os.type()} ${os.release()} (${os.arch()})`, node: process.version,
   playwright: ver('@playwright/test'), mathlive: { standard: ver('mathlive'), vergleich: [ver('mathlive-0111'), ver('mathlive-0101')] },
-  browser: browserVersionen, befehl: 'npx playwright test (Konfiguration: playwright.config.js)',
+  browser: browserVersionen, befehl: `npx playwright test (Konfiguration: ${process.env.PW_KONFIG || 'playwright.config.js'})`,
 };
 const zusammenfassung = { umgebung, projekte: proProjekt, tests };
 fs.writeFileSync(path.join(dir, 'zusammenfassung.json'), JSON.stringify(zusammenfassung, null, 2));
@@ -69,7 +70,7 @@ md += `| Datum (UTC) | ${umgebung.datum} |\n| Dauer | ${umgebung.dauerS} s |\n| 
 md += `| MathLive | Standard ${umgebung.mathlive.standard}; Vergleich ${umgebung.mathlive.vergleich.join(', ')} |\n`;
 md += `| Engines | Chromium ${browserVersionen.chromium}, Firefox ${browserVersionen.firefox}, WebKit ${browserVersionen.webkit} |\n`;
 md += `| Befehl | \`${umgebung.befehl}\` |\n\n`;
-md += `> **Einordnung:** Alle Läufe fanden lokal unter Windows statt. „sim-*“-Projekte sind Geräte-*Emulationen* (Viewport, Touch-Ereignisse, User-Agent) und **keine realen Gerätetests**. WebKit unter Windows ist **nicht** Safari auf macOS/iOS. Reale Geräte: nicht getestet (siehe Phasenbericht).\n\n`;
+md += `> **Einordnung:** Alle Läufe fanden lokal unter Windows statt. „sim-*“-Projekte sind Geräte-*Emulationen* (Viewport, Touch-Ereignisse, User-Agent) und **keine realen Gerätetests**. WebKit unter Windows ist **nicht** Safari auf macOS/iOS. ${proProjekt.some((p) => p.projekt.startsWith('android-real-')) ? '**Ausnahme:** „android-real-*“-Projekte liefen auf einem realen Android-Telefon per USB (siehe `13_Phase-5/01_Reale_Geraete.md`).' : 'Reale Geräte: nicht getestet (siehe Phasenbericht).'}\n\n`;
 md += `## Ergebnis je Projekt\n\n| Projekt | Art | Gesamt | PASS | FAIL | FLAKY | SKIPPED |\n|---|---|---:|---:|---:|---:|---:|\n`;
 for (const p of proProjekt) md += `| ${p.projekt} | ${p.art} | ${p.gesamt} | ${p.pass} | ${p.fail} | ${p.flaky} | ${p.skipped} |\n`;
 const fails = tests.filter((t) => t.status === 'FAIL' || t.status === 'FLAKY');

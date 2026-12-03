@@ -1,6 +1,8 @@
 // Gemeinsame Testumgebung der Oberflächentests (Phase 10, ausgelagert in Phase 11): echte Klicks/Tipps,
 // Lesen über öffentliche MathLive-API und das DOM der Trainerseite, Prüfung auf Konsolenfehler.
-import { test as base, expect } from '@playwright/test';
+import { expect } from '@playwright/test';
+// Bei PW_ANDROID=1 ist der Browserkontext das echte Chrome eines Android-Geräts (tests/hilfen.js)
+import { basis as base } from '../hilfen.js';
 
 
 export const test = base.extend({
@@ -9,7 +11,9 @@ export const test = base.extend({
   trainer: async ({ page, trainerPfad }, use, testInfo) => {
     const fehler = [];
     page.on('pageerror', (e) => fehler.push(String(e)));
-    page.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
+    // Chrome für Android fragt jede Seite automatisch nach /favicon.ico; der Trainer hat (wie das Original)
+    // kein Seitensymbol. Nur DIESE 404-Meldung wird ausgenommen (Phase 5, echtes Galaxy S10).
+    page.on('console', (m) => { if (m.type() === 'error' && !m.location().url.endsWith('/favicon.ico')) fehler.push(m.text()); });
     const anfragen = [];
     page.on('request', (r) => anfragen.push(new URL(r.url())));
     await page.goto(trainerPfad);

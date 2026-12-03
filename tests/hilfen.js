@@ -82,7 +82,7 @@ export class Labor {
 // Android-Emulator (playwright.android.config.js setzt PW_ANDROID=1): Der Browserkontext ist das
 // ECHTE Chrome für Android im Emulator, gesteuert über adb (Playwright _android, experimentell).
 // Die Desktop-Browser werden dann nicht gestartet. Mit ANDROID_SERIAL wählbar, wenn mehrere Geräte hängen.
-const basis = !process.env.PW_ANDROID ? base : base.extend({
+export const basis = !process.env.PW_ANDROID ? base : base.extend({
   androidGeraet: [async ({}, use) => {
     const { _android } = await import('playwright-core');
     const geraete = await _android.devices();
@@ -95,7 +95,8 @@ const basis = !process.env.PW_ANDROID ? base : base.extend({
     execFileSync(adb, ['-s', g.serial(), 'reverse', `tcp:${port}`, `tcp:${port}`]);
     // Chrome zeigt sonst bei jedem Start den Dialog „Chrome notifications make things easier“,
     // der den Tastaturfokus des Fensters übernimmt (Tippen auf die Seite funktioniert weiter).
-    execFileSync(adb, ['-s', g.serial(), 'shell', 'pm', 'grant', 'com.android.chrome', 'android.permission.POST_NOTIFICATIONS']);
+    // Die Berechtigung gibt es erst ab Android 13; ältere Geräte (z. B. Android 12) kennen sie nicht.
+    try { execFileSync(adb, ['-s', g.serial(), 'shell', 'pm', 'grant', 'com.android.chrome', 'android.permission.POST_NOTIFICATIONS'], { stdio: 'ignore' }); } catch { /* Android < 13 */ }
     await use(g);
     await g.close();
   }, { scope: 'worker' }],

@@ -26,7 +26,7 @@
 4. Gemischte Zahlen (2½) werden gemäß neuester Tastaturvorgabe nicht unterstützt und als unvollständige Eingabe (E03) abgelehnt.
 5. Der Cloud-Lauf auf dem Apple-Silicon-Mac kam für 1.0.0-rc.1/-rc.2 mangels freier Rechner nicht zustande; zuletzt bestanden zu Phase 12. Der wöchentliche Lauf wiederholt ihn.
 
-## Nachtrag 2026-12-03: reale Geräte (Phase 5, teilweise)
+## Nachtrag 2026-12-03: reale Geräte (Phase 5)
 Siehe `13_Phase-5/01_Reale_Geraete.md`.
 - **iPhone 13 mini** (iOS 27.2.1): 14/14 bestanden in echtem Safari.
 - **iPad 8. Generation** (iPadOS 18.6.2): 14/14 bestanden in echtem Safari.
@@ -34,9 +34,10 @@ Siehe `13_Phase-5/01_Reale_Geraete.md`.
   - Echte Tipps auf die Trainertasten wirken je genau einmal.
   - Befund: Die iPad-Bildschirmtastatur geht beim Antippen eines Feldes auf. Das ist wie im Original; keine Änderung.
 - **Fingertest auf dem iPhone** (Lauf 24, in der Ecosia-App, also WebKit): Alle Tipps wirken je genau einmal, ein Wischen löst nichts aus.
-- **Weiterhin offen:**
-  - reales Android;
-  - Bildschirmleser.
+- **Reales Android** (Läufe 26/27, Samsung Galaxy S10, Android 12, Chrome 158, geprüft mit Version 1.1.0):
+  - Trainer und gebündelte Fassung je 32/32 bestanden.
+  - Der Phase-4.2-Befund F07/F08 ist auf realer Hardware bestätigt: Bei einer Hardwaretastatur-Eingabe 0 ms nach einem Tipp gehen Zeichen verloren, ab 50 ms nicht mehr; nie landet ein Zeichen im falschen Feld. Im Trainer mit Bildschirmtastatur tritt das nicht auf; keine Korrektur nötig.
+- **Weiterhin offen:** Bildschirmleser (VoiceOver, TalkBack).
 - Kein Befund am Trainer, keine Korrekturversion nötig.
 
 ## Nach der Abnahme

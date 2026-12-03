@@ -24,11 +24,14 @@ export default defineConfig({
     ['junit', { outputFile: `${LAUF_DIR}/junit.xml` }],
     ['html', { outputFolder: `${LAUF_DIR}/html`, open: 'never' }],
   ],
-  projects: [
-    {
-      name: 'android-emulator-chrome',
-      testDir: 'tests/eingabe',
-      use: { hasTouch: true, isMobile: true, locale: 'de-DE' },
-    },
-  ],
+  // ANDROID_GERAET=real: per USB angeschlossenes echtes Gerät (Phase 5) – Projektnamen kennzeichnen das.
+  projects: (() => {
+    const art = process.env.ANDROID_GERAET === 'real' ? 'android-real' : 'android-emulator';
+    const use = { hasTouch: true, isMobile: true, locale: 'de-DE' };
+    return [
+      { name: `${art}-chrome`, testDir: 'tests/eingabe', use },
+      { name: `${art}-trainer`, testDir: 'tests/oberflaeche', use },
+      { name: `${art}-trainer-gebuendelt`, testDir: 'tests/oberflaeche', use: { ...use, trainerPfad: '/dist/' } },
+    ];
+  })(),
 });
