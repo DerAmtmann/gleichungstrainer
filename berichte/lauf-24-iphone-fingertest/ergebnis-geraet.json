@@ -1,0 +1,444 @@
+{
+  "geraet": {
+    "ProductType": "iPhone14,4",
+    "ProductVersion": "27.2.1",
+    "DeviceClass": "iPhone",
+    "App": "Ecosia (com.ecosia.ecosiaapp)"
+  },
+  "bewertung": {
+    "geloest": true,
+    "alle_ereignisse_echt": false,
+    "touch_ereignisse": 9,
+    "pointerdown_touch": 9,
+    "clicks_auf_tasten": [
+      "minus",
+      "1",
+      "x",
+      "gleich",
+      "1",
+      "check"
+    ],
+    "werte_nach_tasten": [
+      {
+        "nach": "minus",
+        "op": "-",
+        "gl": "",
+        "aktiv": "operation"
+      },
+      {
+        "nach": "1",
+        "op": "-1",
+        "gl": "",
+        "aktiv": "operation"
+      },
+      {
+        "nach": "nextEq",
+        "op": "-1",
+        "gl": "",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "nextEq",
+        "op": "-1",
+        "gl": "",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "x",
+        "op": "-1",
+        "gl": "x",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "gleich",
+        "op": "-1",
+        "gl": "x=",
+        "aktiv": "nextEq"
+      },
+      {
+        "nach": "1",
+        "op": "-1",
+        "gl": "x=1",
+        "aktiv": "nextEq"
+      }
+    ]
+  },
+  "zustand": {
+    "level": 1,
+    "aufgabenNr": 2,
+    "phase": "geloest",
+    "latex": "x+1=2",
+    "variable": "x",
+    "weg": "abgeschlossen",
+    "schritte": 2,
+    "belohnungen": 1,
+    "feedback": "P03",
+    "aktiv": "nextEq"
+  },
+  "ereignisse": [
+    {
+      "t": 173079,
+      "typ": "focusin",
+      "ziel": "operation",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 199015,
+      "typ": "pointerdown",
+      "ziel": "DIV",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 199016,
+      "typ": "touchstart",
+      "ziel": "DIV",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 199404,
+      "typ": "touchend",
+      "ziel": "DIV",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 199969,
+      "typ": "pointerdown",
+      "ziel": "9",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 199969,
+      "typ": "touchstart",
+      "ziel": "9",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 200388,
+      "typ": "touchend",
+      "ziel": "9",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 201714,
+      "typ": "pointerdown",
+      "ziel": "minus",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 201714,
+      "typ": "touchstart",
+      "ziel": "minus",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 201757,
+      "typ": "pointerup",
+      "ziel": "minus",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 201758,
+      "typ": "touchend",
+      "ziel": "minus",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 201785,
+      "typ": "mousedown",
+      "ziel": "minus",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 201785,
+      "typ": "click",
+      "ziel": "minus",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 202764,
+      "typ": "pointerdown",
+      "ziel": "1",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 202764,
+      "typ": "touchstart",
+      "ziel": "1",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 202824,
+      "typ": "pointerup",
+      "ziel": "1",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 202824,
+      "typ": "touchend",
+      "ziel": "1",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 202828,
+      "typ": "mousedown",
+      "ziel": "1",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 202828,
+      "typ": "click",
+      "ziel": "1",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 204165,
+      "typ": "pointerdown",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 204178,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 204179,
+      "typ": "touchstart",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 204237,
+      "typ": "focusin",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 204261,
+      "typ": "pointerup",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 204262,
+      "typ": "click",
+      "ziel": "nextEq",
+      "echt": false,
+      "art": ""
+    },
+    {
+      "t": 204262,
+      "typ": "touchend",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 204482,
+      "typ": "mousedown",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 204483,
+      "typ": "click",
+      "ziel": "nextEq",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 208185,
+      "typ": "pointerdown",
+      "ziel": "x",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 208185,
+      "typ": "touchstart",
+      "ziel": "x",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 208225,
+      "typ": "pointerup",
+      "ziel": "x",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 208225,
+      "typ": "touchend",
+      "ziel": "x",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 208228,
+      "typ": "mousedown",
+      "ziel": "x",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 208229,
+      "typ": "click",
+      "ziel": "x",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 209085,
+      "typ": "pointerdown",
+      "ziel": "gleich",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 209086,
+      "typ": "touchstart",
+      "ziel": "gleich",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 209143,
+      "typ": "pointerup",
+      "ziel": "gleich",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 209144,
+      "typ": "touchend",
+      "ziel": "gleich",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 209148,
+      "typ": "mousedown",
+      "ziel": "gleich",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 209149,
+      "typ": "click",
+      "ziel": "gleich",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 210419,
+      "typ": "pointerdown",
+      "ziel": "1",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 210419,
+      "typ": "touchstart",
+      "ziel": "1",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 210460,
+      "typ": "pointerup",
+      "ziel": "1",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 210460,
+      "typ": "touchend",
+      "ziel": "1",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 210464,
+      "typ": "mousedown",
+      "ziel": "1",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 210465,
+      "typ": "click",
+      "ziel": "1",
+      "echt": true,
+      "art": "mouse"
+    },
+    {
+      "t": 211102,
+      "typ": "pointerdown",
+      "ziel": "check",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 211102,
+      "typ": "touchstart",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211126,
+      "typ": "pointerup",
+      "ziel": "check",
+      "echt": true,
+      "art": "touch"
+    },
+    {
+      "t": 211126,
+      "typ": "touchend",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211129,
+      "typ": "mousedown",
+      "ziel": "check",
+      "echt": true,
+      "art": ""
+    },
+    {
+      "t": 211131,
+      "typ": "click",
+      "ziel": "check",
+      "echt": true,
+      "art": "mouse"
+    }
+  ]
+}

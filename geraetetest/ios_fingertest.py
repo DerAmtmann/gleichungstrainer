@@ -44,8 +44,11 @@ async def finde_seite():
             continue
         insp = WebinspectorService(lockdown=ld)
         await insp.connect()
-        seiten = [p for p in await insp.get_open_application_pages(timeout=2)
-                  if p.application.bundle == SAFARI and 'gleichungstrainer' in (p.page.web_url or '')]
+        # Bevorzugt Safari; jede andere iOS-App mit Web-Inspektor (alle nutzen WebKit) wird ebenfalls angenommen
+        # und im Ergebnis mit Namen vermerkt.
+        seiten = sorted([p for p in await insp.get_open_application_pages(timeout=2)
+                         if 'gleichungstrainer' in (p.page.web_url or '')],
+                        key=lambda p: p.application.bundle != SAFARI)
         if seiten:
             return ld, insp, seiten[0]
         await insp.close()
@@ -66,6 +69,7 @@ async def main():
         sys.exit('Keine geöffnete Trainerseite gefunden.')
     ld, insp, seite = gefunden
     geraet = {k: ld.all_values.get(k) for k in ('ProductType', 'ProductVersion', 'DeviceClass')}
+    geraet['App'] = f'{seite.application.name} ({seite.application.bundle})'
     print('Verbunden:', geraet, seite.page.web_url, flush=True)
     async with insp:
         s = await insp.inspector_session(seite.application, seite.page)

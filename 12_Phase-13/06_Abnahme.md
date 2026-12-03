@@ -33,8 +33,8 @@ Siehe `13_Phase-5/01_Reale_Geraete.md`.
 - **Fingertest auf dem iPad** (Lauf 23):
   - Echte Tipps auf die Trainertasten wirken je genau einmal.
   - Befund: Die iPad-Bildschirmtastatur geht beim Antippen eines Feldes auf. Das ist wie im Original; keine Änderung.
+- **Fingertest auf dem iPhone** (Lauf 24, in der Ecosia-App, also WebKit): Alle Tipps wirken je genau einmal, ein Wischen löst nichts aus.
 - **Weiterhin offen:**
-  - Fingertest auf dem iPhone;
   - reales Android;
   - Bildschirmleser.
 - Kein Befund am Trainer, keine Korrekturversion nötig.

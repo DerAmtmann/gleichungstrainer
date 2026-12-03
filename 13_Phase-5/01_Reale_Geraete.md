@@ -70,6 +70,22 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
      - Eine Unterdrückung ginge nur über interne Editorstrukturen; die Projektregel verbietet das.
    - Ergebnis: keine Änderung. Das Verhalten ist dokumentiert. Ob es auf dem iPhone ebenso ist, wurde nicht per Fingertest geprüft.
 
+## Lauf 24 – Fingertest auf dem iPhone (2026-12-03)
+**Rahmen:**
+- Gerät: iPhone 13 mini, iOS 27.2.1.
+- Die Seite war in der Browser-App **Ecosia** geöffnet. Sie nutzt wie alle iOS-Browser WebKit (WKWebView), Safari selbst wurde für diesen Lauf also nicht verwendet.
+- Das Aufzeichnungsprogramm nimmt seitdem jede App mit Web-Inspektor an, bevorzugt Safari und vermerkt die App im Ergebnis.
+- Diesmal wurden **nur Trainertasten** benutzt.
+- Beleg: `berichte/lauf-24-iphone-fingertest/ergebnis-geraet.json`
+
+**Ergebnis:**
+1. Alle sieben Tastentipps (−, 1, x, =, 1, „Schritt prüfen“) und der Feldwechsel wirkten **je genau einmal**.
+   - Folge der Ereignisse: `pointerdown (touch) → touchstart → pointerup → touchend → mousedown → click`.
+   - Feldwerte: „−“, dann „−1“, dann „x“, „x=“, „x=1“.
+   - Danach war die Aufgabe gelöst, mit Belohnung (P03).
+2. Eine **Wischbewegung**, die auf der Taste 9 begann, löste korrekt **keine** Eingabe aus: Es gab kein pointerup und keinen click.
+3. Damit ist der Phase-4.2-Punkt „echter iOS-Tipp“ auch für das iPhone **geklärt**.
+
 ## Wiederholen
 1. Am Gerät einschalten: Einstellungen → Apps → Safari → Erweitert → „Web-Inspektor“ und „Fernautomation“.
 2. Das Gerät anschließen und „Vertrauen“ bestätigen.
