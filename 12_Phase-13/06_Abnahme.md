@@ -26,6 +26,16 @@
 4. Gemischte Zahlen (2½) werden gemäß neuester Tastaturvorgabe nicht unterstützt und als unvollständige Eingabe (E03) abgelehnt.
 5. Der Cloud-Lauf auf dem Apple-Silicon-Mac kam für 1.0.0-rc.1/-rc.2 mangels freier Rechner nicht zustande; zuletzt bestanden zu Phase 12. Der wöchentliche Lauf wiederholt ihn.
 
+## Nachtrag 2026-12-03: reale Geräte (Phase 5, teilweise)
+Siehe `13_Phase-5/01_Reale_Geraete.md`.
+- **iPhone 13 mini** (iOS 27.2.1): 14/14 bestanden in echtem Safari.
+- **iPad 8. Generation** (iPadOS 18.6.2): 14/14 bestanden in echtem Safari.
+- **Weiterhin offen:**
+  - echte Fingertipps auf iOS, da die Fernautomation keine Touch-Ereignisse zustellt;
+  - reales Android;
+  - Bildschirmleser.
+- Kein Befund am Trainer, keine Korrekturversion nötig.
+
 ## Nach der Abnahme
 - Änderungen nur noch als neue Version mit Änderungsprotokoll (`04_Versionsuebersicht.md`) und voller Regression (`npm test`, Cloud-Lauf).
 - Ergebnisse von Phase 5 werden als Nachtrag zu dieser Abnahme dokumentiert. Falls sie Fehler zeigen, folgt eine Korrekturversion 1.0.x.

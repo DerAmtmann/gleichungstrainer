@@ -1,0 +1,54 @@
+# Phase 5 – Prüfung auf realen Geräten (Nachtrag zur Abnahme 1.0.0)
+
+Stand: 2026-12-03. Geprüft wurde die abgenommene Version 1.0.0, Online-Fassung https://deramtmann.github.io/gleichungstrainer/.
+
+## Ausgangslage
+- AWS Device Farm bleibt für das Konto des Auftraggebers gesperrt. Ursache ist eine Service Control Policy der AWS-verwalteten Organisation, Support-Fall 179582386400021 (siehe `04_Phase-4.2/08_Geraetetest_AWS.md`). Die tägliche Prüfung meldet am 2026-12-03 weiterhin „gesperrt“.
+- Ersatzweg: Geräte des Auftraggebers per USB an den Entwicklungsrechner (Windows 11) anschließen.
+  - **Android:** Chrome über adb und Playwright.
+  - **iPhone/iPad:** Safari über die öffentliche Web-Inspector-Fernautomation mit dem quelloffenen Werkzeug pymobiledevice3 11.69.0. Es ist außerhalb des Repositorys installiert unter `C:\Users\ASB-NB\iOS-Werkzeuge`.
+
+## Ergebnisse
+
+| Lauf | Gerät | System / Browser | Ergebnis | Belege |
+|---|---|---|---|---|
+| 21 | iPhone 13 mini (iPhone14,4) | iOS 27.2.1, Safari 27.2, 375 × 664 CSS-Pixel | **14/14 bestanden** | `berichte/lauf-21-iphone13mini/` |
+| 22 | iPad 8. Generation (iPad11,6) | iPadOS 18.6.2, Safari 18.6, 1080 × 740 CSS-Pixel | **14/14 bestanden** | `berichte/lauf-22-ipad8/` |
+| – | Samsung Galaxy A04s | – | **nicht prüfbar**: Das Gerät wird per Google Family Link beaufsichtigt, der Entwicklermodus ist deshalb gesperrt („Aktion nicht zulässig“). Die Sperre wurde bewusst nicht umgangen. | – |
+
+### Prüfpunkte (`geraetetest/ios_safari.py`)
+1. **G01:** Der Trainer lädt, MathLive ist bereit.
+2. **G02:** Die Seite läuft waagrecht nicht über.
+3. **G03:** Alle 27 Tasten sind mindestens 40 × 40 CSS-Pixel groß.
+4. **G04:** Die Tasteneingabe in „Operation“ und „neue Gleichung“ ergibt die erwarteten MathLive-Werte.
+5. **G05:** Ein vollständiger Lösungsweg endet mit sichtbarer Belohnung.
+6. **G06:** Ein falscher Schritt wird erkannt und gemeldet (D01).
+7. **G07:** Die Rücktaste löscht ein Zeichen.
+8. **G08:** Die Bruchtaste fügt einen Bruch mit Platzhalter ein.
+9. **G09.1–5:** Alle fünf Level erzeugen Aufgaben.
+10. **G10:** Es treten keine Seiten- oder Konsolenfehler auf, gemessen ab dem Laden der Seite.
+
+Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik. Die Emoji-Figuren und die Rücktaste 🔙 erscheinen in Apples Emoji-Darstellung.
+
+## Grenzen dieser Prüfung (ausdrücklich)
+- **Echte Fingertipps auf iOS sind nicht geprüft.** Die Touch-Sequenzen der Safari-Fernautomation erreichen die Seite nicht.
+  - Gemessen am 2026-12-03 mit `WebElement.touch()` und `performInteractionSequence` (Quelle „Touch“): Es kam kein pointer-, touch- oder click-Ereignis an.
+  - Mausinteraktionen meldet iOS als „NotImplemented“.
+  - Das ist dieselbe Grenze wie im iOS-Simulator (Phase 4.2).
+- **Wie stattdessen bedient wurde:**
+  - Tasten werden mit `element.click()` ausgelöst, also mit einem synthetischen Ereignis. Dabei läuft dieselbe Trainerlogik wie beim Tipp.
+  - Der Feldwechsel wird mit einem nachgebildeten `pointerdown` angestoßen. iOS lässt ein programmatisches `focus()` ohne Nutzergeste nicht wirksam werden.
+  - Geprüft sind damit Darstellung, MathLive, Ablauf, Rückmeldung und Belohnung in echtem Safari auf echter Hardware, nicht aber die Auslösung durch den Finger.
+- **Der Phase-4.2-Punkt bleibt offen:** „echter iOS-Tipp (pointerdown preventDefault → click?)“. Er lässt sich nur mit einem echten Tipp klären, entweder über Device Farm oder über einen kurzen Fingertest, den der Auftraggeber durchführt und der Entwickler aufzeichnet.
+- **Bildschirmfotos auf dem iPad:** iPadOS 18.6.2 liefert für das Fensterfoto der Fernautomation „InternalError“. Deshalb wurden Elementfotos der ganzen Seite aufgenommen. Die Prüfungen betrifft das nicht.
+- **Ablauf von Lauf 21:** Er lief mit dem Prüfprogramm vor den Ergänzungen „Geräteauswahl (GERAET)“ und „Ausweichfoto“. Die Prüfschritte sind unverändert.
+- **Bildschirmleser:** VoiceOver wurde nicht geprüft.
+
+## Wiederholen
+1. Am Gerät einschalten: Einstellungen → Apps → Safari → Erweitert → „Web-Inspektor“ und „Fernautomation“.
+2. Das Gerät anschließen und „Vertrauen“ bestätigen.
+3. Den Lauf starten:
+   ```powershell
+   $env:GERAET = "iPad"   # oder "iPhone"; entfällt bei nur einem Gerät
+   C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_safari.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-geraet
+   ```

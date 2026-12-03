@@ -1,0 +1,81 @@
+{
+  "geraet": {
+    "ProductType": "iPhone14,4",
+    "ProductVersion": "27.2.1",
+    "BuildVersion": "24B156",
+    "DeviceClass": "iPhone"
+  },
+  "url": "https://deramtmann.github.io/gleichungstrainer/",
+  "ergebnisse": [
+    {
+      "name": "G01 Trainer lädt in echtem Safari (MathLive bereit)",
+      "ok": true,
+      "info": ""
+    },
+    {
+      "name": "G02 kein waagrechtes Überlaufen der Seite",
+      "ok": true,
+      "info": "Überstand 0 px"
+    },
+    {
+      "name": "G03 alle 27 Tasten mindestens 40×40 CSS-Pixel",
+      "ok": true,
+      "info": "27 von 27"
+    },
+    {
+      "name": "G04 Tasteneingabe über MathLive (Operation, Gleichung)",
+      "ok": true,
+      "info": "Operation '-1', Gleichung 'x=1'"
+    },
+    {
+      "name": "G05 Aufgabe gelöst, Belohnung sichtbar",
+      "ok": true,
+      "info": "Phase geloest, Belohnungen 1"
+    },
+    {
+      "name": "G06 falscher Schritt wird erkannt und gemeldet",
+      "ok": true,
+      "info": "Code D01: Die Division wurde nicht korrekt durchgeführt. Überprüfe, durch welche Zahl du d"
+    },
+    {
+      "name": "G07 Rücktaste löscht ein Zeichen",
+      "ok": true,
+      "info": "x="
+    },
+    {
+      "name": "G08 Bruchtaste setzt Bruch mit Platzhalter",
+      "ok": true,
+      "info": "\\frac{1}{\\placeholder{}}"
+    },
+    {
+      "name": "G09.1 Level 1 erzeugt Aufgabe",
+      "ok": true,
+      "info": "6y-14=2"
+    },
+    {
+      "name": "G09.2 Level 2 erzeugt Aufgabe",
+      "ok": true,
+      "info": "x-12=-8x-20"
+    },
+    {
+      "name": "G09.3 Level 3 erzeugt Aufgabe",
+      "ok": true,
+      "info": "-13y+16+3(5y-8)=6y-8"
+    },
+    {
+      "name": "G09.4 Level 4 erzeugt Aufgabe",
+      "ok": true,
+      "info": "-16-(1+10z)=-7-10(2z+1)+10z"
+    },
+    {
+      "name": "G09.5 Level 5 erzeugt Aufgabe",
+      "ok": true,
+      "info": "5(-y+2)+13y-8=-4(-y-2)-5y+6-(y+1)"
+    },
+    {
+      "name": "G10 keine Seiten- oder Konsolenfehler",
+      "ok": true,
+      "info": ""
+    }
+  ]
+}
