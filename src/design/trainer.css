@@ -53,6 +53,8 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 /* 4. Neue Taste Wurzel und Mengen-Tasten (Tastaturvorgabe), Optik der Originaltasten */
 .key-root{white-space:nowrap;font-family:"Cambria Math","Times New Roman",serif}
 .key-root span{border-top:1px solid currentColor;font-size:.82em;padding:0 .1em}
+/* 1.2.4: Formelbild auf einer Taste (Wurzel, von MathLive gesetzt): Klicks gehen an die Taste */
+.mathkey .tasten-formel,.mathkey .tasten-formel math-field{pointer-events:none}
 .operator-pad .root-key,.operator-pad .fraction-key{display:flex;align-items:center;justify-content:center;padding:0}
 .number-pad .backspace-key{font-size:1.08rem;font-family:inherit}
 

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="AB Level 1: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.213688" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Level 2: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.166494" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Level 3: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.251957" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Level 4: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="1.481895" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Level 5: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.809269" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Veraltete Ereignisse (Doppelklick, verspätete Eingabe der Vorgängeraufgabe) werden ignoriert" time="0.000275" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Levelwechsel startet neuen Aufgabenzyklus; mitten in gelöster Aufgabe Belohnung aus" time="0.000391" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="AB Ablaufsteuerung enthält keine Mathematik und keinen DOM-Zugriff" time="0.002083" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
-	<testcase name="Bericht schreiben" time="0.006151" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Level 1: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.215597" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Level 2: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.167265" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Level 3: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.266585" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Level 4: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="1.475203" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Level 5: 2000 Aufgaben vollständig über die Ablaufsteuerung gelöst" time="0.800170" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Veraltete Ereignisse (Doppelklick, verspätete Eingabe der Vorgängeraufgabe) werden ignoriert" time="0.000272" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Levelwechsel startet neuen Aufgabenzyklus; mitten in gelöster Aufgabe Belohnung aus" time="0.000380" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="AB Ablaufsteuerung enthält keine Mathematik und keinen DOM-Zugriff" time="0.001927" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
+	<testcase name="Bericht schreiben" time="0.006584" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\ablauf\ablauf.test.mjs"/>
 	<!-- tests 9 -->
 	<!-- suites 0 -->
 	<!-- pass 9 -->
@@ -16,5 +16,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 3203.111 -->
+	<!-- duration_ms 3219.4498 -->
 </testsuites>

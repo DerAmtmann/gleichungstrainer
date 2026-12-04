@@ -14,6 +14,18 @@ test.describe('O – Trainer-Oberfläche', () => {
     // 1.2.3: Taste „Leere Menge“ beschriftet mit ∅ statt ⚡; der Blitz kommt nirgends mehr vor (auch nicht in der Kurzanleitung)
     await expect(page.locator('#mathKeypad .mathkey[aria-label="Leere Menge"]')).toHaveText('∅');
     expect(await page.evaluate(() => document.body.innerText.includes('⚡'))).toBe(false);
+    // 1.2.4: Wurzeltaste zeigt ein von MathLive gesetztes Wurzelzeichen (\sqrt{\square}), kein HTML-Ersatz √ + □;
+    // die Formel ist für Hilfsmittel verborgen, der Name bleibt „Wurzel“, die Taste behält ihre Größe
+    const wurzel = page.locator('#mathKeypad .mathkey[aria-label="Wurzel"]');
+    await expect(wurzel.locator('math-field')).toHaveCount(1);
+    expect(await wurzel.locator('math-field').evaluate((f) => f.value)).toBe('\\sqrt{\\square}');
+    await expect(wurzel.locator('.key-root')).toHaveCount(0);
+    await expect(wurzel.locator('.tasten-formel')).toHaveAttribute('aria-hidden', 'true');
+    const tw = await wurzel.boundingBox(), tp = await t.taste('plus').boundingBox();
+    expect([Math.round(tw.width), Math.round(tw.height)]).toEqual([Math.round(tp.width), Math.round(tp.height)]);
+    // … und fügt beim Klick auf das Formelbild weiterhin eine Wurzel ein
+    await t.feld('nextEq'); await t.drücke('Wurzel', '2');
+    expect(await t.wert('nextEq')).toBe('\\sqrt2'); // MathLive-Schreibweise für \sqrt{2}
     // Originalwerte aus dem Original-CSS
     const stil = await page.evaluate(() => {
       const g = (s, p) => getComputedStyle(document.querySelector(s))[p];

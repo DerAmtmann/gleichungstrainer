@@ -190,6 +190,12 @@ async function start() {
   richteEingabefeldEin(mengeFeld);
   // 1.2.0: Lösungsmengen-Symbol mit Doppelstrich (\mathbb{L}) wie ℝ auf der Taste, gesetzt von MathLive
   document.querySelector('.mengen-L').replaceChildren(statischeFormel('\\mathbb{L}='));
+  // 1.2.4: Wurzeltaste mit echtem Wurzelzeichen, gesetzt von MathLive (vorher √ + □ mit Überstrich aus HTML).
+  // Den Namen für Hilfsmittel trägt weiterhin die Taste (aria-label „Wurzel“); die Formel ist nur Bild.
+  const wurzelBild = statischeFormel('\\sqrt{\\square}');
+  wurzelBild.setAttribute('aria-hidden', 'true');
+  wurzelBild.classList.add('tasten-formel');
+  document.querySelector('#mathKeypad .root-key')?.replaceChildren(wurzelBild);
   for (const f of [opFeld, glFeld, mengeFeld]) fokus.registriere(f);
   // Enter (Entwurf): im Operationsfeld weiter zur Gleichung, sonst „Schritt prüfen“
   const enter = (f, aktion) => f.addEventListener('keydown', (e) => {

@@ -1,66 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testsuite name="Katalogbeispiele (Phase-8-Anteil)" time="0.011224" disabled="0" errors="0" tests="17" failures="0" skipped="0" timestamp="2026-12-04T18:16:17.245Z" hostname="ASB-NB-R011">
-		<testcase name="3(2x-4)=18 | T | 6x-4=18 → K01" time="0.003968" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3(2x-4)=18 | T | 6x+12=18 → K01" time="0.000972" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="-(2x-4)=18 | T | -2x-4=18 → K01" time="0.000653" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3(2x-4)=18 | T | 6x-12=18 → P02" time="0.000178" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="5x+2x=21 | T | 3x=21 → T01" time="0.000385" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x+6=15 | -6 | 3x=15 → A01" time="0.000495" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x+6=15 | \div3 | x+6=5 → D01" time="0.000337" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x=9 | \div3 | x=6 → D01" time="0.000289" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x+6=15 | \div3 | x+2=5 → P01" time="0.000194" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x+6=15 | -6 | x=3 → O01" time="0.000264" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x=9 | \div0 | x=3 → E08" time="0.000234" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x=9 | \cdot0 | 0=0 → E09" time="0.000097" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="x=4 | T | x+y=4 → E05" time="0.000104" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x+5=3x+7 | -3x | 5=7 → P01" time="0.000153" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="6x=4 | \div6 | x=\frac{4}{6} → P01" time="0.000255" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="6x=4 | \div6 | x=\frac{2}{3} → P01" time="0.000104" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="3x=1 | T | x=0{,}33 → O02" time="0.000955" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+	<testsuite name="Katalogbeispiele (Phase-8-Anteil)" time="0.011097" disabled="0" errors="0" tests="17" failures="0" skipped="0" timestamp="2026-12-04T19:26:18.712Z" hostname="ASB-NB-R011">
+		<testcase name="3(2x-4)=18 | T | 6x-4=18 → K01" time="0.004082" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3(2x-4)=18 | T | 6x+12=18 → K01" time="0.000904" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="-(2x-4)=18 | T | -2x-4=18 → K01" time="0.000597" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3(2x-4)=18 | T | 6x-12=18 → P02" time="0.000173" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="5x+2x=21 | T | 3x=21 → T01" time="0.000329" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x+6=15 | -6 | 3x=15 → A01" time="0.000473" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x+6=15 | \div3 | x+6=5 → D01" time="0.000349" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x=9 | \div3 | x=6 → D01" time="0.000293" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x+6=15 | \div3 | x+2=5 → P01" time="0.000197" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x+6=15 | -6 | x=3 → O01" time="0.000246" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x=9 | \div0 | x=3 → E08" time="0.000226" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x=9 | \cdot0 | 0=0 → E09" time="0.000150" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="x=4 | T | x+y=4 → E05" time="0.000131" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x+5=3x+7 | -3x | 5=7 → P01" time="0.000186" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="6x=4 | \div6 | x=\frac{4}{6} → P01" time="0.000279" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="6x=4 | \div6 | x=\frac{2}{3} → P01" time="0.000105" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="3x=1 | T | x=0{,}33 → O02" time="0.000835" classname="Katalogbeispiele (Phase-8-Anteil)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
 	</testsuite>
-	<testsuite name="Eingabefelder und Formate" time="0.001867" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T18:16:17.265Z" hostname="ASB-NB-R011">
-		<testcase name="E01/E02: leere Felder, Feldangabe für die Oberfläche" time="0.000842" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="O03: Operation ohne Rechenzeichen, T mit Zusatz" time="0.000154" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="E03/E04/E06/E07/E10 in Operation und Folgegleichung" time="0.000507" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="E05: fremde Variable in Operation und Folgegleichung, Variable y/z" time="0.000181" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+	<testsuite name="Eingabefelder und Formate" time="0.001656" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T19:26:18.732Z" hostname="ASB-NB-R011">
+		<testcase name="E01/E02: leere Felder, Feldangabe für die Oberfläche" time="0.000782" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="O03: Operation ohne Rechenzeichen, T mit Zusatz" time="0.000128" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="E03/E04/E06/E07/E10 in Operation und Folgegleichung" time="0.000406" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="E05: fremde Variable in Operation und Folgegleichung, Variable y/z" time="0.000194" classname="Eingabefelder und Formate" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
 	</testsuite>
-	<testsuite name="Äquivalenzumformungen (§15.1)" time="0.004561" disabled="0" errors="0" tests="6" failures="0" skipped="0" timestamp="2026-12-04T18:16:17.263Z" hostname="ASB-NB-R011">
-		<testcase name="Addition/Subtraktion beliebiger linearer Terme; führendes Minus gilt für den ganzen Term" time="0.001085" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="Multiplikation und Division mit rationaler Zahl ≠ 0, auch negativ und als Bruch" time="0.000797" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="Seitenwechsel bei Äquivalenzumformungen (bewährte Referenzlogik)" time="0.000240" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="§15.1: falsche Operation trotz gleicher Lösung wird NIE akzeptiert" time="0.000675" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="Sonderfälle unlösbar/allgemeingültig: Rechenfehler werden nicht als O01 gemeldet" time="0.000875" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="Klammer beim Umformen falsch aufgelöst (K01 auch in Äquivalenzschritten)" time="0.000689" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+	<testsuite name="Äquivalenzumformungen (§15.1)" time="0.004457" disabled="0" errors="0" tests="6" failures="0" skipped="0" timestamp="2026-12-04T19:26:18.730Z" hostname="ASB-NB-R011">
+		<testcase name="Addition/Subtraktion beliebiger linearer Terme; führendes Minus gilt für den ganzen Term" time="0.000996" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="Multiplikation und Division mit rationaler Zahl ≠ 0, auch negativ und als Bruch" time="0.000866" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="Seitenwechsel bei Äquivalenzumformungen (bewährte Referenzlogik)" time="0.000263" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="§15.1: falsche Operation trotz gleicher Lösung wird NIE akzeptiert" time="0.000623" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="Sonderfälle unlösbar/allgemeingültig: Rechenfehler werden nicht als O01 gemeldet" time="0.000774" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="Klammer beim Umformen falsch aufgelöst (K01 auch in Äquivalenzschritten)" time="0.000713" classname="Äquivalenzumformungen (§15.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
 	</testsuite>
-	<testsuite name="Termumformungen T (§15.2)" time="0.008852" disabled="0" errors="0" tests="10" failures="0" skipped="0" timestamp="2026-12-04T18:16:17.260Z" hostname="ASB-NB-R011">
-		<testcase name="zulässig: Klammern auflösen, ausmultiplizieren, zusammenfassen, umordnen, mehrere auf einmal" time="0.000973" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="Seitenwechsel mit T: reiner Seitenwechsel zulässig (Entwurf), gemeinsam mit Vereinfachung" time="0.000313" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="O04: unveränderte Wiederholung und neutrale Operationen" time="0.000702" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="O05 (1.2.1): ·1 bzw. :1 entfernt den Faktor 1 – Fehlerbericht des Auftraggebers" time="0.001418" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="K01 Klammerfehler: Faktor vergessen, Vorzeichen, Minus-/Plusklammer, negativer Faktor" time="0.002548" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="keine Klammermeldung, nur weil eine Klammer vorkommt" time="0.000712" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="T01 gleichartige Terme falsch zusammengefasst" time="0.000557" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="T02 ungleichartige Terme zusammengefasst (Modell vor zufällig gleicher Lösung)" time="0.000439" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="V01 isolierter Vorzeichenfehler, O01 T statt Äquivalenzumformung" time="0.000385" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="B01 Bruchrechnung, Z01 Dezimalrechnung, O02 sonst" time="0.000446" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+	<testsuite name="Termumformungen T (§15.2)" time="0.007808" disabled="0" errors="0" tests="10" failures="0" skipped="0" timestamp="2026-12-04T19:26:18.729Z" hostname="ASB-NB-R011">
+		<testcase name="zulässig: Klammern auflösen, ausmultiplizieren, zusammenfassen, umordnen, mehrere auf einmal" time="0.000473" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="Seitenwechsel mit T: reiner Seitenwechsel zulässig (Entwurf), gemeinsam mit Vereinfachung" time="0.000255" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="O04: unveränderte Wiederholung und neutrale Operationen" time="0.000374" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="O05 (1.2.1): ·1 bzw. :1 entfernt den Faktor 1 – Fehlerbericht des Auftraggebers" time="0.001280" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="K01 Klammerfehler: Faktor vergessen, Vorzeichen, Minus-/Plusklammer, negativer Faktor" time="0.002633" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="keine Klammermeldung, nur weil eine Klammer vorkommt" time="0.000751" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="T01 gleichartige Terme falsch zusammengefasst" time="0.000549" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="T02 ungleichartige Terme zusammengefasst (Modell vor zufällig gleicher Lösung)" time="0.000361" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="V01 isolierter Vorzeichenfehler, O01 T statt Äquivalenzumformung" time="0.000389" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="B01 Bruchrechnung, Z01 Dezimalrechnung, O02 sonst" time="0.000397" classname="Termumformungen T (§15.2)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
 	</testsuite>
-	<testsuite name="Lösungsverlauf (§16, §23)" time="0.001327" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-04T18:16:17.268Z" hostname="ASB-NB-R011">
-		<testcase name="korrekter Weg wird übernommen, fehlerhafte Schritte ändern den Verlauf nicht" time="0.000696" classname="Lösungsverlauf (§16, §23)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="Weg bis zur Aussage bei unlösbarer und allgemeingültiger Gleichung" time="0.000245" classname="Lösungsverlauf (§16, §23)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="akzeptierte Schritte erhalten die Lösungsmenge (Stichprobe über alle Codes)" time="0.000235" classname="Lösungsverlauf (§16, §23)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+	<testsuite name="Lösungsverlauf (§16, §23)" time="0.001347" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-04T19:26:18.736Z" hostname="ASB-NB-R011">
+		<testcase name="korrekter Weg wird übernommen, fehlerhafte Schritte ändern den Verlauf nicht" time="0.000630" classname="Lösungsverlauf (§16, §23)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="Weg bis zur Aussage bei unlösbarer und allgemeingültiger Gleichung" time="0.000254" classname="Lösungsverlauf (§16, §23)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="akzeptierte Schritte erhalten die Lösungsmenge (Stichprobe über alle Codes)" time="0.000295" classname="Lösungsverlauf (§16, §23)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
 	</testsuite>
-	<testsuite name="Rückmeldetexte (M9-Grundbestand)" time="0.000704" disabled="0" errors="0" tests="2" failures="0" skipped="0" timestamp="2026-12-04T18:16:17.270Z" hostname="ASB-NB-R011">
-		<testcase name="jeder Katalogcode hat einen Schülertext; unbekannte Codes fallen auf F01 zurück" time="0.000246" classname="Rückmeldetexte (M9-Grundbestand)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
-		<testcase name="kein Fehlertext verrät eine Lösung oder enthält Zahlen der Aufgabe" time="0.000244" classname="Rückmeldetexte (M9-Grundbestand)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+	<testsuite name="Rückmeldetexte (M9-Grundbestand)" time="0.000525" disabled="0" errors="0" tests="2" failures="0" skipped="0" timestamp="2026-12-04T19:26:18.738Z" hostname="ASB-NB-R011">
+		<testcase name="jeder Katalogcode hat einen Schülertext; unbekannte Codes fallen auf F01 zurück" time="0.000175" classname="Rückmeldetexte (M9-Grundbestand)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
+		<testcase name="kein Fehlertext verrät eine Lösung oder enthält Zahlen der Aufgabe" time="0.000239" classname="Rückmeldetexte (M9-Grundbestand)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\schritt.test.mjs"/>
 	</testsuite>
-	<testcase name="Level 1: 2000 Lösungswege mit Gegenproben" time="0.643973" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
-	<testcase name="Level 2: 2000 Lösungswege mit Gegenproben" time="0.598215" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
-	<testcase name="Level 3: 2000 Lösungswege mit Gegenproben" time="1.162946" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
-	<testcase name="Level 4: 2000 Lösungswege mit Gegenproben" time="3.098150" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
-	<testcase name="Level 5: 2000 Lösungswege mit Gegenproben" time="3.318378" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
-	<testcase name="Robustheit: 20.000 zufällige Zeichenfolgen führen nie zum Absturz" time="0.265931" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
-	<testcase name="Bericht schreiben" time="0.006766" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Level 1: 2000 Lösungswege mit Gegenproben" time="0.630760" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Level 2: 2000 Lösungswege mit Gegenproben" time="0.599865" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Level 3: 2000 Lösungswege mit Gegenproben" time="1.387853" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Level 4: 2000 Lösungswege mit Gegenproben" time="2.661007" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Level 5: 2000 Lösungswege mit Gegenproben" time="3.286062" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Robustheit: 20.000 zufällige Zeichenfolgen führen nie zum Absturz" time="0.544525" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
+	<testcase name="Bericht schreiben" time="0.006270" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\strategie\zufall.test.mjs"/>
 	<!-- tests 49 -->
 	<!-- suites 6 -->
 	<!-- pass 49 -->
@@ -68,5 +68,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 9429.8827 -->
+	<!-- duration_ms 9471.0915 -->
 </testsuites>
