@@ -218,7 +218,7 @@ Der erste Lauf deckte Annahmen der Testumgebung auf, die nur in Emulationen zutr
    $env:GERAET = "iPad"   # oder "iPhone"; entfällt bei nur einem Gerät
    C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_safari.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-geraet
    ```
-4. Bildschirmleser-Prüfung (Android: `node geraetetestndroid_bedienungshilfen.mjs URL berichte\lauf-NN-talkback`). Für iOS ist Voraussetzung ein Safari-Tab, der den Trainer bereits zeigt.
+4. Bildschirmleser-Prüfung (Android: `node geraetetest/android_bedienungshilfen.mjs URL berichte/lauf-NN-talkback`). Für iOS ist Voraussetzung ein Safari-Tab, der den Trainer bereits zeigt.
    ```powershell
    C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_bedienungshilfen.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-voiceover
    ```
