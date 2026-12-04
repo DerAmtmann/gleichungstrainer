@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 |
 | Anlass | Fehlerbericht des Auftraggebers vom 2026-12-04 |
 | Grundlage | Version 1.2.0 (Markierung `v1.2.0`) |
-| Status | Kandidat, **Abnahme durch den Auftraggeber steht aus** |
+| Status | **Abgenommen als 1.2.1 am 2026-12-04**, siehe `02_Abnahme_1.2.1.md` |
 
 ## Fehlerbericht
 Aufgabe −7 − 6x = −5x:
