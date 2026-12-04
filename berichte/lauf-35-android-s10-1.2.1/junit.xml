@@ -1,0 +1,1888 @@
+<testsuites id="" name="" tests="176" failures="2" skipped="16" errors="0" time="914.1905529999999">
+<testsuite name="tests\eingabe\01-laden-und-layout.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="4" failures="0" skipped="0" time="13.75" errors="0">
+<testcase name="L – Laden, Version, Tastaturlayout › L01 MathLive lädt lokal in der festgelegten Version" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.74">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-8c4a9-in-der-festgelegten-Version-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L02 Tastatur: 27 Tasten in Screenshot-Reihenfolge, alle aktiv" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.145">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-e6bbd-shot-Reihenfolge-alle-aktiv-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L03 Gleichheitszeichen-Taste hat doppelte Breite" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.263">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-2d441-n-Taste-hat-doppelte-Breite-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – Laden, Version, Tastaturlayout › L04 MathLive-eigene virtuelle Tastatur bleibt verborgen" classname="tests\eingabe\01-laden-und-layout.spec.js" time="3.602">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\01-laden-und-layout-L-–-La-12c5b-e-Tastatur-bleibt-verborgen-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\02-einzeltasten.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="29" failures="0" skipped="0" time="105.498" errors="0">
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-7" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.788">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-7-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-8" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.691">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-8-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-9" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.625">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-9-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-4" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.612">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-4-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-5" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.576">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-5-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-6" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.621">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-6-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-1" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.576">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-1-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-2" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.558">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-2-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-3" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.502">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-3-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-0" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.566">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-0-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-+" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.594">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-−" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.634">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-−-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-·" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.38">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-·-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-÷" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.601">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-÷-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-(" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.633">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-)" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.545">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruch" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.811">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f8f5d-ln-echter-Klick-Tap-K-Bruch-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Wurzel" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.49">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-ef3a3-n-echter-Klick-Tap-K-Wurzel-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-x" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.44">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-x-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-y" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.641">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-y-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-z" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.596">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-z-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-T" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.747">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K-T-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Reelle Zahlen" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.49">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b80ba-r-Klick-Tap-K-Reelle-Zahlen-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere Menge" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.74">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-924c3-ter-Klick-Tap-K-Leere-Menge-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-=" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.593">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-Taste-einzeln-echter-Klick-Tap-K---android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Komma nach Ziffer ergibt Dezimalkomma {,}" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.896">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-0a833-Ziffer-ergibt-Dezimalkomma--android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Rücktaste löscht rückwärts, auch bei leerem Feld fehlerfrei" classname="tests\eingabe\02-einzeltasten.spec.js" time="4.263">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-cb438--bei-leerem-Feld-fehlerfrei-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Bruchserialisierung: MathLive liefert einstellige Brüche ggf. kompakt (Schnittstellenbefund)" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.841">
+<properties>
+<property name="value (roh)" value="\frac73">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-f17f7-mpakt-Schnittstellenbefund--android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="K – jede Taste einzeln (echter Klick/Tap) › K-Leere-Menge zeigt ∅ und fügt kein Blitzsymbol ein" classname="tests\eingabe\02-einzeltasten.spec.js" time="3.448">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\02-einzeltasten-K-–-jede-T-b855b-d-fügt-kein-Blitzsymbol-ein-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\03-ausdruecke.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="18" failures="0" skipped="0" time="73.402" errors="0">
+<testcase name="A – Testausdrücke › A01 3x−7=2x+5 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.483">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A01-3x−7-2x-5-virtuell-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A02 (2x+3)/5 als Bruch virtuell, Nenner per Tap/Klick erreichen" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.246">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-04005-ner-per-Tap-Klick-erreichen-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A03 Bruch physisch: Zähler → Nenner mit Pfeiltaste, Struktur verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.72">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-8ce3a-eiltaste-Struktur-verlassen-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A04 −7/3 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.997">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A04-−7-3-virtuell-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A05 2,5x−1,75 virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.447">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A05-2-5x−1-75-virtuell-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06 2,5x−1,75 physisch (Komma-Taste)" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.67">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-4e19a-−1-75-physisch-Komma-Taste--android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A06b physisches Komma: Dezimalkomma auch nach Variable/Klammer und am Anfang dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.955">
+<properties>
+<property name="Komma-Verhalten" value="{&quot;0,5&quot;:&quot;0{,}5&quot;,&quot;,5&quot;:&quot;,5&quot;,&quot;x,5&quot;:&quot;x,5&quot;,&quot;3,0&quot;:&quot;3{,}0&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-18496-und-am-Anfang-dokumentieren-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A07 −3(2x−5) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.443">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A07-−3-2x−5-virtuell-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A08 (2x−3)+(4x+7) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.963">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A08-2x−3-4x-7-virtuell-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A09 x³−4x²+7 physisch (Potenzen, automatisches Verlassen des Exponenten)" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.566">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-eab6e-s-Verlassen-des-Exponenten--android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10 (x³−2x)/(x²+1) physisch mit / " classname="tests\eingabe\03-ausdruecke.spec.js" time="3.797">
+<properties>
+<property name="LaTeX" value="\frac{(x^3-2x)}{(x^2+1)}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A10-x³−2x-x²-1-physisch-mit--android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A10b mehrstellige Exponenten: Verhalten von x^23 dokumentieren" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.539">
+<properties>
+<property name="x^23 ergibt" value="x^23">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-b7d23-lten-von-x-23-dokumentieren-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A11 verschachtelter Bruch 1/(2/3) virtuell" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.143">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-522b4-telter-Bruch-1-2-3-virtuell-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A12 Wurzel einfügen, bearbeiten, verlassen" classname="tests\eingabe\03-ausdruecke.spec.js" time="4.109">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0a6ff-nfügen-bearbeiten-verlassen-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A13 Lösungsmengen ∅ und ℝ in Feld D" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.788">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-7f9e3-ngsmengen-∅-und-ℝ-in-Feld-D-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A14 Gleichung physisch 3x-7=2x+5" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.561">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-0890f-leichung-physisch-3x-7-2x-5-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A15 physisch * → ·, / → Bruch" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.976">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausdrücke-A15-physisch-→-·-→-Bruch-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="A – Testausdrücke › A16 Wechsel virtuell/physisch innerhalb eines Ausdrucks" classname="tests\eingabe\03-ausdruecke.spec.js" time="3.999">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\03-ausdruecke-A-–-Testausd-17e62-h-innerhalb-eines-Ausdrucks-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\04-cursor-loeschen.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="13" failures="0" skipped="0" time="49.421" errors="0">
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C01 Einfügen in der Mitte nach Pfeil links" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.686">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-ff9c1--der-Mitte-nach-Pfeil-links-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C02 Pos1/Home setzt Cursor an den Anfang" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.845">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-6ed94--setzt-Cursor-an-den-Anfang-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C03 Rücktaste physisch einzeln und wiederholt bis leer" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.977">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-77343-eln-und-wiederholt-bis-leer-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C04 Entf löscht vorwärts" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.671">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a22d5-hl-C04-Entf-löscht-vorwärts-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C05 Rücktaste im Nenner löscht nur dort" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.783">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-58e78-e-im-Nenner-löscht-nur-dort-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C06 Bruchstruktur vollständig löschen (virtuelle Rücktaste, begrenzte Anzahl)" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="4.417">
+<properties>
+<property name="Rücktasten bis leer" value="4">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-f2524-Rücktaste-begrenzte-Anzahl--android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C07 Auswahl mit Umschalt+Pfeil und Löschen" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.739">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-3b43b--Umschalt-Pfeil-und-Löschen-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C08 Alles auswählen und überschreiben" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.764">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-fe227-auswählen-und-überschreiben-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C09 Virtuelle Taste ersetzt markierte Auswahl" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.699">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-7a631-e-ersetzt-markierte-Auswahl-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C10 Virtuelle Taste nutzt aktuelle Cursorposition" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.62">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-cf28a-tzt-aktuelle-Cursorposition-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C11 Virtuelle Rücktaste in der Mitte" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.693">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c066c-elle-Rücktaste-in-der-Mitte-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C12 Pfeilnavigation durch Bruch: hinein, Nenner, hinaus, zurück" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.864">
+<properties>
+<property name="LaTeX nach Rücknavigation" value="\frac{1}{20}+3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-c51bb-hinein-Nenner-hinaus-zurück-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="C – Cursor, Navigation, Löschen, Auswahl › C13 Cursor per Klick/Tap positionieren" classname="tests\eingabe\04-cursor-loeschen.spec.js" time="3.663">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\04-cursor-loeschen-C-–-Cur-a766a-per-Klick-Tap-positionieren-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\05-fokus.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="10" failures="2" skipped="0" time="55.834" errors="0">
+<testcase name="F – Fokus und Feldwechsel › F01 Virtuelle Taste behält Fokus im Feld" classname="tests\eingabe\05-fokus.spec.js" time="3.639">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d4d80--Taste-behält-Fokus-im-Feld-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F02 Wechsel A/B/C/D: Eingaben landen im jeweils aktiven Feld" classname="tests\eingabe\05-fokus.spec.js" time="5.457">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-0e891-den-im-jeweils-aktiven-Feld-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F03 Rückkehr in ein Feld setzt Eingabe fort" classname="tests\eingabe\05-fokus.spec.js" time="4.876">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-99368-ein-Feld-setzt-Eingabe-fort-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F04 Tab wechselt zum nächsten Feld, physische Eingabe folgt" classname="tests\eingabe\05-fokus.spec.js" time="3.717">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-cdd66-eld-physische-Eingabe-folgt-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F05 Enter verändert den Inhalt nicht und erzeugt keinen Fehler" classname="tests\eingabe\05-fokus.spec.js" time="3.634">
+<properties>
+<property name="change-Ereignis bei Enter" value="true">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-d6581-t-und-erzeugt-keinen-Fehler-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F06 Nach Klick außerhalb fügt Taste in zuletzt aktives Feld ein" classname="tests\eingabe\05-fokus.spec.js" time="3.788">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-e3bf3-in-zuletzt-aktives-Feld-ein-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="11.272">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 5× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [android-real-chrome] › tests\eingabe\05-fokus.spec.js:65:5 › F – Fokus und Feldwechsel › F07 Sofortige Eingabe 0 ms nach Feldwechsel landet im neuen Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 4,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "falsch": 0,
+    -   "verloren": 0,
+    +   "verloren": 5,
+      }
+
+      83 |       }
+      84 |       test.info().annotations.push({ type: 'Ergebnis', description: `${N} Wechsel: ${falsch}× im falschen Feld, ${verloren}× verloren` });
+    > 85 |       expect({ falsch, verloren }).toEqual({ falsch: 0, verloren: 0 });
+         |                                    ^
+      86 |     });
+      87 |   }
+      88 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:85:36
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-3830e-echsel-landet-im-neuen-Feld-android-real-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 50 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="5.968">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-b3b3b-echsel-landet-im-neuen-Feld-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F07 Sofortige Eingabe 100 ms nach Feldwechsel landet im neuen Feld" classname="tests\eingabe\05-fokus.spec.js" time="6.334">
+<properties>
+<property name="Ergebnis" value="5 Wechsel: 0× im falschen Feld, 0× verloren">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-5f82f-echsel-landet-im-neuen-Feld-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld" classname="tests\eingabe\05-fokus.spec.js" time="7.149">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\trace.zip]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\error-context.md]]
+
+[[ATTACHMENT|artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\trace.zip]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [android-real-chrome] › tests\eingabe\05-fokus.spec.js:89:3 › F – Fokus und Feldwechsel › F08 Erstfokus nach Laden: sofortige Eingabe landet im angeklickten Feld 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "b": "",
+    -   "c": "123",
+    +   "c": "3",
+      }
+
+      92 |     await page.keyboard.type('123');
+      93 |     await page.waitForTimeout(REAKTION_MS);
+    > 94 |     expect({ b: await labor.roh('b'), c: await labor.roh('c') }).toEqual({ b: '', c: '123' });
+         |                                                                  ^
+      95 |   });
+      96 | });
+      97 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:94:66
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "b": "",
+    -   "c": "123",
+    +   "c": "3",
+      }
+
+      92 |     await page.keyboard.type('123');
+      93 |     await page.waitForTimeout(REAKTION_MS);
+    > 94 |     expect({ b: await labor.roh('b'), c: await labor.roh('c') }).toEqual({ b: '', c: '123' });
+         |                                                                  ^
+      95 |   });
+      96 | });
+      97 |
+        at C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\eingabe\05-fokus.spec.js:94:66
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace berichte\lauf-35-android-s10-1.2.1\artefakte\05-fokus-F-–-Fokus-und-Fel-a897f-landet-im-angeklickten-Feld-android-real-chrome-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\06-diagnose.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="6" failures="0" skipped="0" time="23.315" errors="0">
+<testcase name="D – Diagnosebereich und Ladefehler › D01 Testausdruck laden, LaTeX-Anzeige, Feld leeren, alle leeren" classname="tests\eingabe\06-diagnose.spec.js" time="5.243">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-a7f9f-ige-Feld-leeren-alle-leeren-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D02 Alle sechs Testausdrücke sind ladbar und werden unverändert gelesen" classname="tests\eingabe\06-diagnose.spec.js" time="5.018">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-73dd5--werden-unverändert-gelesen-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D03 Diagnose kopieren" classname="tests\eingabe\06-diagnose.spec.js" time="3.852">
+<properties>
+<property name="Kopierergebnis" value="18:05:38 Diagnose kopiert">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-4f202-ehler-D03-Diagnose-kopieren-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D04 Ereignisprotokoll zeichnet Tasten und Fokus auf" classname="tests\eingabe\06-diagnose.spec.js" time="3.489">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-b8a79-ichnet-Tasten-und-Fokus-auf-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D05 Kontrollierter Ladeausfall: verständliche Meldung, Tasten gesperrt" classname="tests\eingabe\06-diagnose.spec.js" time="3.061">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-7ff0f-che-Meldung-Tasten-gesperrt-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="D – Diagnosebereich und Ladefehler › D06 Unbekannte Version wird abgewiesen" classname="tests\eingabe\06-diagnose.spec.js" time="2.652">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\06-diagnose-D-–-Diagnosebe-0ae3a-nte-Version-wird-abgewiesen-android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\07-responsive.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="3" failures="0" skipped="0" time="11.164" errors="0">
+<testcase name="R – Responsive Darstellung › R01 Viewports: keine Überbreite, Tastenzielgröße" classname="tests\eingabe\07-responsive.spec.js" time="3.391">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-a736c--Überbreite-Tastenzielgröße-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R02 Langer Ausdruck: Feld scrollt intern, Seite nicht" classname="tests\eingabe\07-responsive.spec.js" time="4.091">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-55830--scrollt-intern-Seite-nicht-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="R – Responsive Darstellung › R03 Aktives Feld nach Tasteneingabe im sichtbaren Bereich" classname="tests\eingabe\07-responsive.spec.js" time="3.682">
+<properties>
+<property name="Feld D" value="{&quot;y&quot;:50,&quot;h&quot;:60,&quot;vpH&quot;:722}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-real-chrome\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\07-responsive-R-–-Responsi-70a01-ngabe-im-sichtbaren-Bereich-android-real-chrome\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\eingabe\08-qwertz.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-chrome" tests="1" failures="0" skipped="0" time="3.79" errors="0">
+<testcase name="Q01 QWERTZ-Tastencodes (Chromium/CDP)" classname="tests\eingabe\08-qwertz.spec.js" time="3.79">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-real-chrome\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\08-qwertz-Q01-QWERTZ-Tastencodes-Chromium-CDP--android-real-chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer" tests="5" failures="0" skipped="2" time="49.313" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="22.552">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="3.568">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="16.049">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer" tests="7" failures="0" skipped="0" time="61.867" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="13.675">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="6.876">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="6.378">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="7.187">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="8.221">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="12.173">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="7.357">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer" tests="12" failures="0" skipped="5" time="61.447" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="5.71">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="5.126">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="7.206">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="11.859">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="9.015">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="Größenwechsel nur auf Desktop-Projekten (Telefone: feste Größe)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="4.041">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:411,&quot;h&quot;:722,&quot;feldOben&quot;:337,&quot;feldUnten&quot;:384,&quot;tasteOben&quot;:623,&quot;hoehe&quot;:722,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="0.668">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer" tests="22" failures="0" skipped="1" time="116.268" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="3.946">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="6.455">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="6.451">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="6.231">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="6.483">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="9.523">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="5.206">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="4.832">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V01 Gleichungsfeld heißt „umgeformte Gleichung“ (Platzhalter und Name für Bildschirmleser)" classname="tests\oberflaeche\trainer.spec.js" time="4.222">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-f93f2-d-Name-für-Bildschirmleser--android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-f93f2-d-Name-für-Bildschirmleser--android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V02 Fokusrahmen des Umformungsfelds vollständig sichtbar, in allen fünf Levels" classname="tests\oberflaeche\trainer.spec.js" time="6.293">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-3e6b2-chtbar-in-allen-fünf-Levels-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-3e6b2-chtbar-in-allen-fünf-Levels-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V03–V05 P05: 𝕃 mit Doppelstrich, Belohnung sichtbar im Bild, kein „✓ gelöst“" classname="tests\oberflaeche\trainer.spec.js" time="5.614">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-a5a33-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-a5a33-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V03–V05 P06: 𝕃 mit Doppelstrich, Belohnung sichtbar im Bild, kein „✓ gelöst“" classname="tests\oberflaeche\trainer.spec.js" time="5.706">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-59eec-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-59eec-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V06 P03: Belohnung auch bei eindeutiger Lösung im sichtbaren Bildausschnitt" classname="tests\oberflaeche\trainer.spec.js" time="6.45">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-17a63-m-sichtbaren-Bildausschnitt-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-17a63-m-sichtbaren-Bildausschnitt-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V07 (1.2.1) −7=1x, Umformung :1, −7=x wird als Lösung bestätigt (Fehlerbericht des Auftraggebers)" classname="tests\oberflaeche\trainer.spec.js" time="6.523">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-affdb-rbericht-des-Auftraggebers--android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-affdb-rbericht-des-Auftraggebers--android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.238">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.964">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.065">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.117">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.159">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.104">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="4.155">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-android-real-trainer\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\barrierefreiheit.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer-gebuendelt" tests="5" failures="0" skipped="2" time="47.485" errors="0">
+<testcase name="BF – Barrierefreiheit › BF01 axe-core in allen Zuständen: Start, Fehler, Hinweis, Lösungsmenge, gelöst mit Belohnung" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="22.017">
+<properties>
+<property name="axe bekannt (Start)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Fehlermeldung)" value="aria-input-field-name: #operation,span[aria-label=&quot;&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Hinweis)" value="aria-input-field-name: #operation,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq">
+</property>
+<property name="axe bekannt (Lösungsmenge)" value="aria-input-field-name: #operation,.ML__keyboard-sink[role=&quot;textbox&quot;][aria-autocomplete=&quot;none&quot;] | aria-input-field-name: #nextEq,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #operation | nested-interactive: #nextEq | nested-interactive: #menge">
+</property>
+<property name="axe bekannt (gelöst mit Belohnung)" value="aria-input-field-name: #menge,.ML__keyboard-sink[aria-label=&quot;&quot;][role=&quot;textbox&quot;] | nested-interactive: #menge">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-46543-smenge-gelöst-mit-Belohnung-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+<system-err>
+</system-err>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF02 Beschriftungen: Sprache, Tasten, Eingabefelder, Formeln mit deutschem Vorlesetext, Live-Bereiche" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="3.383">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-619b0-m-Vorlesetext-Live-Bereiche-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF03 Bedienung nur mit der Tastatur: Tab erreicht alle Bedienelemente, Aufgabe lösbar ohne Maus" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF04 Sichtbarer Tastaturfokus auf Knöpfen und Tasten" classname="tests\oberflaeche\barrierefreiheit.spec.js">
+<properties>
+<property name="skip" value="Tastaturbedienung nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="BF – Barrierefreiheit › BF05 Kontrast auf dem Standardhintergrund und allen sechs wählbaren Hintergründen" classname="tests\oberflaeche\barrierefreiheit.spec.js" time="15.633">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\barrierefreiheit-BF-–-Barr-7fae6-chs-wählbaren-Hintergründen-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\belohnung.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer-gebuendelt" tests="7" failures="0" skipped="0" time="60.133" errors="0">
+<testcase name="B – Belohnungen (Original P78/B201) › B01 Belohnung gleicht der laufenden Originaldatei für alle sechs Figuren (Markup, Maße, Animationen)" classname="tests\oberflaeche\belohnung.spec.js" time="13.333">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--cfee7-en-Markup-Maße-Animationen--android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B02 Belohnung erst nach vollständigem Abschluss, genau einmal; nicht für Zwischenschritte" classname="tests\oberflaeche\belohnung.spec.js" time="6.653">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--781ab--nicht-für-Zwischenschritte-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B03 Sonderfall: keine Belohnung bei Aussage oder falscher Lösungsmenge, erst nach richtiger (∅)" classname="tests\oberflaeche\belohnung.spec.js" time="6.127">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--0178a-enge-erst-nach-richtiger-∅--android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B04 Hinweis (ungekürzt) ohne Belohnung; Rundung (P04) mit Belohnung" classname="tests\oberflaeche\belohnung.spec.js" time="7.045">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--77b4c-g-Rundung-P04-mit-Belohnung-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B05 Neue Aufgabe und Levelwechsel blenden aus (hideReward); nächste Lösung belohnt erneut mit neu gestarteter Animation" classname="tests\oberflaeche\belohnung.spec.js" time="8.102">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--be41b-t-neu-gestarteter-Animation-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnungen (Original P78/B201) › B06 Belohnung passt auf den Bildschirm (320, 390, 1366 px), keine Überbreite" classname="tests\oberflaeche\belohnung.spec.js" time="11.761">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnungen--5267f-90-1366-px-keine-Überbreite-android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02) › B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert" classname="tests\oberflaeche\belohnung.spec.js" time="7.112">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\belohnung-B-–-Belohnung-be-aabbd-hne-Einstellung-unverändert-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\eingabe.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer-gebuendelt" tests="12" failures="0" skipped="5" time="58.383" errors="0">
+<testcase name="E – Eingabe im Trainer (§29) › E01 Cursor: Anfang (Pos1), Ende, Mitte mit Pfeiltasten (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E02 Cursor per Klick/Tipp in einen Term setzen, virtuelle Taste und Rücktaste wirken dort" classname="tests\oberflaeche\eingabe.spec.js" time="5.397">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-b8b84-e-und-Rücktaste-wirken-dort-android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E03 Rücktaste: Ziffer, Variable, Rechenzeichen, wiederholt bis leer, leeres Feld ohne Fehler" classname="tests\oberflaeche\eingabe.spec.js" time="4.95">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-6960a-eer-leeres-Feld-ohne-Fehler-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E04 Entf, Auswahl löschen, alles auswählen und überschreiben (physisch)" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E05 Bruch: Zähler, Wechsel in den Nenner per Klick/Tipp, Struktur verlassen, im Nenner löschen, Bruch ganz löschen" classname="tests\oberflaeche\eingabe.spec.js" time="7.042">
+<properties>
+<property name="Rücktasten bis Bruch gelöscht" value="7">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-1a0f6--löschen-Bruch-ganz-löschen-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E06 Bruch physisch: „/“, Pfeil in den Nenner, Pfeil hinaus" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E07 Testausdrücke §29 über die virtuelle Tastatur" classname="tests\oberflaeche\eingabe.spec.js" time="11.453">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-05d81-über-die-virtuelle-Tastatur-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E08 Wechsel virtuelle ↔ physische Tastatur im selben Feld" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E09 Feldwechsel nach Fehlermeldung, nach akzeptiertem Schritt und nach Levelwechsel" classname="tests\oberflaeche\eingabe.spec.js" time="8.71">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-4948b-hritt-und-nach-Levelwechsel-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E10 Fenstergröße ändern: Eingabe bleibt erhalten, keine Überbreite, aktives Feld bleibt aktiv" classname="tests\oberflaeche\eingabe.spec.js">
+<properties>
+<property name="skip" value="Größenwechsel nur auf Desktop-Projekten (Telefone: feste Größe)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="E – Eingabe im Trainer (§29) › E11 Sichtbarkeit des aktiven Feldes beim Tippen auf der virtuellen Tastatur (gemessen)" classname="tests\oberflaeche\eingabe.spec.js" time="3.957">
+<properties>
+<property name="Feld sichtbar beim Tippen" value="[{&quot;b&quot;:411,&quot;h&quot;:722,&quot;feldOben&quot;:337,&quot;feldUnten&quot;:384,&quot;tasteOben&quot;:623,&quot;hoehe&quot;:722,&quot;sichtbar&quot;:true}]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\eingabe-E-–-Eingabe-im-Tra-e473e-rtuellen-Tastatur-gemessen--android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E12 MathLive nicht ladbar: verständliche Meldung statt leerer Seite" classname="tests\oberflaeche\eingabe.spec.js" time="0.677">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\eingabe-E12-MathLive-nicht-e6791--Meldung-statt-leerer-Seite-android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\oberflaeche\trainer.spec.js" timestamp="2026-12-04T17:00:17.780Z" hostname="android-real-trainer-gebuendelt" tests="22" failures="0" skipped="1" time="107.338" errors="0">
+<testcase name="O – Trainer-Oberfläche › O01 Aufbau: Original-Design, MathLive 0.107.1, 27 Tasten in der vorgegebenen Anordnung" classname="tests\oberflaeche\trainer.spec.js" time="3.383">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-14712--der-vorgegebenen-Anordnung-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O02 Lösungsweg mit der virtuellen Tastatur bis zum Abschluss (P01 → P03), Belohnungssignal einmal" classname="tests\oberflaeche\trainer.spec.js" time="6.487">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-5ad59-P03-Belohnungssignal-einmal-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O03 Fehler: Rückmeldung rot, Verlauf und Eingaben bleiben, Korrektur möglich" classname="tests\oberflaeche\trainer.spec.js" time="6.2">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-e11d7-n-bleiben-Korrektur-möglich-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O04 Physische Tastatur: Eingabe, Enter wechselt zur Gleichung bzw. prüft, Variable y" classname="tests\oberflaeche\trainer.spec.js">
+<properties>
+<property name="skip" value="physische Tastatur nur auf Desktop-Projekten">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O05 Sondertaste T setzt die Termumformung, Klammer wird aufgelöst (P02); Klammerfehler K01" classname="tests\oberflaeche\trainer.spec.js" time="5.71">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-580df-elöst-P02-Klammerfehler-K01-android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig" classname="tests\oberflaeche\trainer.spec.js" time="6.153">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-37a76-cheint-ℝ-falsch-∅-⚡-richtig-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O07 Allgemeingültig mit ℝ; gerundete Lösung (P04) mit ≈; ungekürzter Bruch als Hinweis (orange)" classname="tests\oberflaeche\trainer.spec.js" time="8.817">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-4104e-r-Bruch-als-Hinweis-orange--android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O08 Level, neue Aufgabe, Hintergrundfarbe (sitzungsweise gespeichert)" classname="tests\oberflaeche\trainer.spec.js" time="3.746">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-9e7b8--sitzungsweise-gespeichert--android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="O – Trainer-Oberfläche › O09 Virtuelle Tasten halten Fokus und Ziel; Feldwechsel per Klick/Tipp" classname="tests\oberflaeche\trainer.spec.js" time="4.54">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-O-–-Trainer-Oberfl-ac1f3--Feldwechsel-per-Klick-Tipp-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V01 Gleichungsfeld heißt „umgeformte Gleichung“ (Platzhalter und Name für Bildschirmleser)" classname="tests\oberflaeche\trainer.spec.js" time="3.822">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-f93f2-d-Name-für-Bildschirmleser--android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-f93f2-d-Name-für-Bildschirmleser--android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V02 Fokusrahmen des Umformungsfelds vollständig sichtbar, in allen fünf Levels" classname="tests\oberflaeche\trainer.spec.js" time="5.793">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-3e6b2-chtbar-in-allen-fünf-Levels-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-3e6b2-chtbar-in-allen-fünf-Levels-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V03–V05 P05: 𝕃 mit Doppelstrich, Belohnung sichtbar im Bild, kein „✓ gelöst“" classname="tests\oberflaeche\trainer.spec.js" time="5.438">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-a5a33-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-a5a33-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V03–V05 P06: 𝕃 mit Doppelstrich, Belohnung sichtbar im Bild, kein „✓ gelöst“" classname="tests\oberflaeche\trainer.spec.js" time="5.384">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-59eec-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-59eec-bar-im-Bild-kein-„✓-gelöst“-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V06 P03: Belohnung auch bei eindeutiger Lösung im sichtbaren Bildausschnitt" classname="tests\oberflaeche\trainer.spec.js" time="6.072">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-17a63-m-sichtbaren-Bildausschnitt-android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-17a63-m-sichtbaren-Bildausschnitt-android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="V – Änderungen 1.2.0 › V07 (1.2.1) −7=1x, Umformung :1, −7=x wird als Lösung bestätigt (Fehlerbericht des Auftraggebers)" classname="tests\oberflaeche\trainer.spec.js" time="6.553">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-affdb-rbericht-des-Auftraggebers--android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-V-–-Änderungen-1-2-affdb-rbericht-des-Auftraggebers--android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 320×640: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.656">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-6efbb--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 360×740: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.85">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-d9be6--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 390×844: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.643">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91f16--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 414×896: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.652">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-a61cf--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 768×1024: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.96">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-0129b--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1024×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.624">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-91ff4--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L – responsive Darstellung › L 1366×768: keine horizontale Überbreite, alle Tasten und Felder sichtbar" classname="tests\oberflaeche\trainer.spec.js" time="3.762">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-1.png]]
+
+[[ATTACHMENT|artefakte\trainer-L-–-responsive-Dar-4fb6a--Tasten-und-Felder-sichtbar-android-real-trainer-gebuendelt\test-finished-2.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

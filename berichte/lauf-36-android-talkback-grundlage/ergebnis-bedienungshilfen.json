@@ -1,0 +1,84 @@
+{
+  "geraet": {
+    "modell": "SM-G973F",
+    "android": "12"
+  },
+  "url": "https://deramtmann.github.io/gleichungstrainer/",
+  "ergebnisse": [
+    {
+      "name": "B01 alle 27 Tasten als Schalter mit Namen",
+      "ok": true,
+      "info": "fehlend: []"
+    },
+    {
+      "name": "B02 kein Schalter ohne Namen",
+      "ok": true,
+      "info": "[]"
+    },
+    {
+      "name": "B03 Eingabefelder mit Rolle und Namen",
+      "ok": true,
+      "info": "operation math/Äquivalenzumformung, nextEq math/umgeformte Gleichung"
+    },
+    {
+      "name": "B04 Aufgabe als gesprochene Gleichung lesbar",
+      "ok": true,
+      "info": "[\"3 x plus 5 gleich 11\"]"
+    },
+    {
+      "name": "B05 Rückmeldung ist Live-Bereich (wird automatisch angesagt)",
+      "ok": true,
+      "info": "status/polite"
+    },
+    {
+      "name": "B06 Überschrift vorhanden",
+      "ok": true,
+      "info": "[\"Lineare Gleichungen Schritt für Schritt lösen\"]"
+    },
+    {
+      "name": "B07 Fehlermeldung steht im Live-Bereich",
+      "ok": true,
+      "info": "Die Subtraktion wurde nicht korrekt durchgeführt. Überprüfe die Terme und ihre Vorzeichen. (Code A03)"
+    },
+    {
+      "name": "B08 Verlauf lesbar: Gleichungen und Umformung gesprochen",
+      "ok": true,
+      "info": "Gleichungen [\"3 x plus 5 gleich 11\",\"3 x gleich 6\"], Umformungen [\"minus 5\"]"
+    },
+    {
+      "name": "B09 Lösung wird im Live-Bereich angesagt (Satz und Formel)",
+      "ok": true,
+      "info": "\"Richtig – die Gleichung ist vollständig gelöst.  Lösung:  x gleich 2 .\""
+    },
+    {
+      "name": "B10 Belohnung als ein Bild mit Namen, keine einzelnen Emoji",
+      "ok": true,
+      "info": "[\"Belohnung für die gelöste Aufgabe\"]"
+    },
+    {
+      "name": "B11 kein „gelöst“-Rest in der letzten Verlaufszeile vorlesbar",
+      "ok": true,
+      "info": ""
+    },
+    {
+      "name": "B12 Lösungsmengenfeld mit Namen „Lösungsmenge“, Frage lesbar",
+      "ok": true,
+      "info": "math/Lösungsmenge; Frage \"Welche Bedeutung hat dein Ergebnis für die Lösungsmenge der Gleichung?\""
+    },
+    {
+      "name": "B13 𝕃-Zeichen nicht doppelt bzw. als LaTeX vorgelesen",
+      "ok": true,
+      "info": ""
+    },
+    {
+      "name": "B14 Ergebnis der Lösungsmenge wird angesagt",
+      "ok": true,
+      "info": "Richtig! Keine reelle Zahl erfüllt die Gleichung."
+    },
+    {
+      "name": "B15 keine LaTeX-Reste in vorgelesenen Namen",
+      "ok": true,
+      "info": "[]"
+    }
+  ]
+}

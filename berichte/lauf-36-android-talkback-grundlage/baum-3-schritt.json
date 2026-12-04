@@ -1,0 +1,1547 @@
+[
+ {
+  "rolle": "RootWebArea",
+  "name": "Lineare Gleichungen Schritt für Schritt lösen",
+  "live": null,
+  "backend": 2,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "main",
+  "name": "",
+  "live": null,
+  "backend": 48,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "heading",
+  "name": "Lineare Gleichungen Schritt für Schritt lösen",
+  "live": null,
+  "backend": 49,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "paragraph",
+  "name": "",
+  "live": null,
+  "backend": 51,
+  "id": null,
+  "klasse": "sub"
+ },
+ {
+  "rolle": "generic",
+  "name": "Hintergrundfarbe wählen",
+  "live": null,
+  "backend": 53,
+  "id": null,
+  "klasse": "background-choice"
+ },
+ {
+  "rolle": "complementary",
+  "name": "Kurzanleitung",
+  "live": null,
+  "backend": 65,
+  "id": null,
+  "klasse": "quick-guide"
+ },
+ {
+  "rolle": "button",
+  "name": "Level 1",
+  "live": null,
+  "backend": 130,
+  "id": null,
+  "klasse": "lvl active"
+ },
+ {
+  "rolle": "button",
+  "name": "Level 2",
+  "live": null,
+  "backend": 132,
+  "id": null,
+  "klasse": "lvl"
+ },
+ {
+  "rolle": "button",
+  "name": "Level 3",
+  "live": null,
+  "backend": 134,
+  "id": null,
+  "klasse": "lvl"
+ },
+ {
+  "rolle": "button",
+  "name": "Level 4",
+  "live": null,
+  "backend": 136,
+  "id": null,
+  "klasse": "lvl"
+ },
+ {
+  "rolle": "button",
+  "name": "Level 5",
+  "live": null,
+  "backend": 138,
+  "id": null,
+  "klasse": "lvl"
+ },
+ {
+  "rolle": "button",
+  "name": "Neue Aufgabe",
+  "live": null,
+  "backend": 35,
+  "id": "newTask",
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 141,
+  "id": null,
+  "klasse": "sheet"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Lineare Gleichungen Schritt für Schritt lösen",
+  "live": null,
+  "backend": 50,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Finde deinen eigenen Lösungsweg und prüfe nach jedem Schritt deine Äquivalenzumformung.",
+  "live": null,
+  "backend": 52,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Hintergrundfarbe wählen:",
+  "live": null,
+  "backend": 55,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "button",
+  "name": "Hellgrau",
+  "live": null,
+  "backend": 57,
+  "id": null,
+  "klasse": "bg-swatch active"
+ },
+ {
+  "rolle": "button",
+  "name": "Lavendel",
+  "live": null,
+  "backend": 58,
+  "id": null,
+  "klasse": "bg-swatch"
+ },
+ {
+  "rolle": "button",
+  "name": "Pastellblau",
+  "live": null,
+  "backend": 59,
+  "id": null,
+  "klasse": "bg-swatch"
+ },
+ {
+  "rolle": "button",
+  "name": "Pastellgrün",
+  "live": null,
+  "backend": 60,
+  "id": null,
+  "klasse": "bg-swatch"
+ },
+ {
+  "rolle": "button",
+  "name": "Pastellapricot",
+  "live": null,
+  "backend": 61,
+  "id": null,
+  "klasse": "bg-swatch"
+ },
+ {
+  "rolle": "button",
+  "name": "Pastellrosa",
+  "live": null,
+  "backend": 62,
+  "id": null,
+  "klasse": "bg-swatch"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Wähle einen ruhigen Farbton für deinen Arbeitsplatz.",
+  "live": null,
+  "backend": 64,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 66,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "list",
+  "name": "",
+  "live": null,
+  "backend": 68,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 113,
+  "id": null,
+  "klasse": "quick-guide-note"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 1",
+  "live": null,
+  "backend": 131,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 2",
+  "live": null,
+  "backend": 133,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 3",
+  "live": null,
+  "backend": 135,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 4",
+  "live": null,
+  "backend": 137,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 5",
+  "live": null,
+  "backend": 139,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Neue Aufgabe",
+  "live": null,
+  "backend": 140,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": "polite",
+  "backend": 36,
+  "id": "task",
+  "klasse": "task"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 17,
+  "id": "nextRow",
+  "klasse": "workrow nextrow"
+ },
+ {
+  "inhalt": "Richtig – diese Äquivalenzumformung stimmt.",
+  "rolle": "status",
+  "name": "",
+  "live": "polite",
+  "backend": 42,
+  "id": "feedback",
+  "klasse": "feedback good"
+ },
+ {
+  "rolle": "button",
+  "name": "Schritt prüfen",
+  "live": null,
+  "backend": 43,
+  "id": "check",
+  "klasse": "check"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 44,
+  "id": "mathKeypad",
+  "klasse": "keypad"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "So arbeitest du mit dem Gleichungstrainer:",
+  "live": null,
+  "backend": 67,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "listitem",
+  "name": "",
+  "live": null,
+  "backend": 69,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "listitem",
+  "name": "",
+  "live": null,
+  "backend": 78,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "listitem",
+  "name": "",
+  "live": null,
+  "backend": 84,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "listitem",
+  "name": "",
+  "live": null,
+  "backend": 93,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "listitem",
+  "name": "",
+  "live": null,
+  "backend": 19,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "listitem",
+  "name": "",
+  "live": null,
+  "backend": 101,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 114,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " Unten findest du außerdem Eingabetasten für ",
+  "live": null,
+  "backend": 116,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 117,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": ", das ",
+  "live": null,
+  "backend": 119,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 120,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " für die Termumformung sowie ",
+  "live": null,
+  "backend": 122,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 123,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " und ",
+  "live": null,
+  "backend": 125,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 126,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " für die Lösungsmenge.",
+  "live": null,
+  "backend": 128,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 635,
+  "id": null,
+  "klasse": "historyline"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 726,
+  "id": null,
+  "klasse": "historyline eingabezeile"
+ },
+ {
+  "rolle": "math",
+  "name": "umgeformte Gleichung",
+  "live": null,
+  "backend": 39,
+  "id": "nextEq",
+  "klasse": "mathfield"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Richtig – diese Äquivalenzumformung stimmt.",
+  "live": null,
+  "backend": 634,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Schritt prüfen",
+  "live": null,
+  "backend": 305,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 306,
+  "id": null,
+  "klasse": "keypad-title"
+ },
+ {
+  "rolle": "button",
+  "name": "7",
+  "live": null,
+  "backend": 310,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "8",
+  "live": null,
+  "backend": 312,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "9",
+  "live": null,
+  "backend": 314,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "4",
+  "live": null,
+  "backend": 316,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "5",
+  "live": null,
+  "backend": 318,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "6",
+  "live": null,
+  "backend": 320,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "1",
+  "live": null,
+  "backend": 322,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "2",
+  "live": null,
+  "backend": 324,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "3",
+  "live": null,
+  "backend": 326,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "Rücktaste",
+  "live": null,
+  "backend": 328,
+  "id": null,
+  "klasse": "mathkey backspace-key"
+ },
+ {
+  "rolle": "button",
+  "name": "0",
+  "live": null,
+  "backend": 330,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "Komma",
+  "live": null,
+  "backend": 332,
+  "id": null,
+  "klasse": "mathkey comma-key"
+ },
+ {
+  "rolle": "button",
+  "name": "plus",
+  "live": null,
+  "backend": 335,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "minus",
+  "live": null,
+  "backend": 337,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "mal",
+  "live": null,
+  "backend": 339,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "geteilt",
+  "live": null,
+  "backend": 341,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "Klammer auf",
+  "live": null,
+  "backend": 343,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "Klammer zu",
+  "live": null,
+  "backend": 345,
+  "id": null,
+  "klasse": "mathkey"
+ },
+ {
+  "rolle": "button",
+  "name": "Bruch",
+  "live": null,
+  "backend": 347,
+  "id": null,
+  "klasse": "mathkey fraction-key"
+ },
+ {
+  "rolle": "button",
+  "name": "Wurzel",
+  "live": null,
+  "backend": 353,
+  "id": null,
+  "klasse": "mathkey root-key"
+ },
+ {
+  "rolle": "button",
+  "name": "x",
+  "live": null,
+  "backend": 358,
+  "id": null,
+  "klasse": "mathkey variable-key"
+ },
+ {
+  "rolle": "button",
+  "name": "y",
+  "live": null,
+  "backend": 360,
+  "id": null,
+  "klasse": "mathkey variable-key"
+ },
+ {
+  "rolle": "button",
+  "name": "z",
+  "live": null,
+  "backend": 362,
+  "id": null,
+  "klasse": "mathkey variable-key"
+ },
+ {
+  "rolle": "button",
+  "name": "Termumformung",
+  "live": null,
+  "backend": 364,
+  "id": null,
+  "klasse": "mathkey term-key"
+ },
+ {
+  "rolle": "button",
+  "name": "Reelle Zahlen",
+  "live": null,
+  "backend": 366,
+  "id": null,
+  "klasse": "mathkey set-key"
+ },
+ {
+  "rolle": "button",
+  "name": "Leere Menge",
+  "live": null,
+  "backend": 368,
+  "id": null,
+  "klasse": "mathkey set-key"
+ },
+ {
+  "rolle": "button",
+  "name": "gleich",
+  "live": null,
+  "backend": 370,
+  "id": null,
+  "klasse": "mathkey equals-key"
+ },
+ {
+  "rolle": "ListMarker",
+  "name": "1. ",
+  "live": null,
+  "backend": 70,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Wähle ein Level: ",
+  "live": null,
+  "backend": 71,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 72,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " ist leicht, ",
+  "live": null,
+  "backend": 74,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 75,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " schwierig.",
+  "live": null,
+  "backend": 77,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "ListMarker",
+  "name": "2. ",
+  "live": null,
+  "backend": 79,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Gib beim schrittweisen Lösen rechts vom Umformungsstrich zuerst deine ",
+  "live": null,
+  "backend": 80,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 81,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " ein.",
+  "live": null,
+  "backend": 83,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "ListMarker",
+  "name": "3. ",
+  "live": null,
+  "backend": 85,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Machst du nur eine ",
+  "live": null,
+  "backend": 86,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 87,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " (z. B. Klammern auflösen oder Terme zusammenfassen), schreibe dort ",
+  "live": null,
+  "backend": 89,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 90,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": ".",
+  "live": null,
+  "backend": 92,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "ListMarker",
+  "name": "4. ",
+  "live": null,
+  "backend": 94,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Gib danach die umgeformte Gleichung ein und klicke auf ",
+  "live": null,
+  "backend": 95,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 96,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": ".",
+  "live": null,
+  "backend": 98,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "ListMarker",
+  "name": "5. ",
+  "live": null,
+  "backend": 99,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Gib die Lösung entweder als vollständig gekürzten Bruch oder als Dezimalzahl auf zwei Nachkommastellen gerundet ein.",
+  "live": null,
+  "backend": 100,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "ListMarker",
+  "name": "6. ",
+  "live": null,
+  "backend": 102,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Fällt die Variable weg, gib die ",
+  "live": null,
+  "backend": 103,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 104,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " an: ",
+  "live": null,
+  "backend": 106,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 107,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " (Taste ⚡) bedeutet „keine Zahl erfüllt die Gleichung“, ",
+  "live": null,
+  "backend": 109,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "strong",
+  "name": "",
+  "live": null,
+  "backend": 110,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": " bedeutet „jede reelle Zahl erfüllt die Gleichung“.",
+  "live": null,
+  "backend": 112,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Hinweis:",
+  "live": null,
+  "backend": 115,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Brüche",
+  "live": null,
+  "backend": 118,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "T",
+  "live": null,
+  "backend": 121,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "∅",
+  "live": null,
+  "backend": 124,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "ℝ",
+  "live": null,
+  "backend": 127,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 638,
+  "id": null,
+  "klasse": "history-eq"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 696,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "|",
+  "live": null,
+  "backend": 699,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "image",
+  "name": "minus 5",
+  "live": null,
+  "backend": 701,
+  "id": null,
+  "klasse": "formel-huelle"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 730,
+  "id": null,
+  "klasse": "history-eq"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "|",
+  "live": null,
+  "backend": 778,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "math",
+  "name": "Äquivalenzumformung",
+  "live": null,
+  "backend": 37,
+  "id": "operation",
+  "klasse": "mathfield"
+ },
+ {
+  "rolle": "textbox",
+  "name": "",
+  "live": null,
+  "backend": 230,
+  "id": null,
+  "klasse": "ML__keyboard-sink"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 231,
+  "id": null,
+  "klasse": "ML__container"
+ },
+ {
+  "inhalt": "",
+  "rolle": "status",
+  "name": "",
+  "live": "assertive",
+  "backend": 255,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Mathematische Eingabe",
+  "live": null,
+  "backend": 307,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "7",
+  "live": null,
+  "backend": 311,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "8",
+  "live": null,
+  "backend": 313,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "9",
+  "live": null,
+  "backend": 315,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "4",
+  "live": null,
+  "backend": 317,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "5",
+  "live": null,
+  "backend": 319,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "6",
+  "live": null,
+  "backend": 321,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "1",
+  "live": null,
+  "backend": 323,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "2",
+  "live": null,
+  "backend": 325,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "3",
+  "live": null,
+  "backend": 327,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "🔙",
+  "live": null,
+  "backend": 329,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "0",
+  "live": null,
+  "backend": 331,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": ",",
+  "live": null,
+  "backend": 333,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "+",
+  "live": null,
+  "backend": 336,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "−",
+  "live": null,
+  "backend": 338,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "·",
+  "live": null,
+  "backend": 340,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "÷",
+  "live": null,
+  "backend": 342,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "(",
+  "live": null,
+  "backend": 344,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": ")",
+  "live": null,
+  "backend": 346,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "□",
+  "live": null,
+  "backend": 350,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "□",
+  "live": null,
+  "backend": 352,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "√",
+  "live": null,
+  "backend": 355,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "□",
+  "live": null,
+  "backend": 357,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "𝑥",
+  "live": null,
+  "backend": 359,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "𝑦",
+  "live": null,
+  "backend": 361,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "𝑧",
+  "live": null,
+  "backend": 363,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "T",
+  "live": null,
+  "backend": 365,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "ℝ",
+  "live": null,
+  "backend": 367,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "⚡",
+  "live": null,
+  "backend": 369,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "=",
+  "live": null,
+  "backend": 371,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 1",
+  "live": null,
+  "backend": 73,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Level 5",
+  "live": null,
+  "backend": 76,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Äquivalenzumformung",
+  "live": null,
+  "backend": 82,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Termumformung",
+  "live": null,
+  "backend": 88,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "T",
+  "live": null,
+  "backend": 91,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Schritt prüfen",
+  "live": null,
+  "backend": 97,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "Lösungsmenge",
+  "live": null,
+  "backend": 105,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "∅",
+  "live": null,
+  "backend": 108,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "StaticText",
+  "name": "ℝ",
+  "live": null,
+  "backend": 111,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "image",
+  "name": "3 x plus 5 gleich 11",
+  "live": null,
+  "backend": 639,
+  "id": null,
+  "klasse": "gleichung"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "✓",
+  "live": null,
+  "backend": null
+ },
+ {
+  "rolle": "image",
+  "name": "3 x gleich 6",
+  "live": null,
+  "backend": 731,
+  "id": null,
+  "klasse": "gleichung"
+ },
+ {
+  "rolle": "textbox",
+  "name": "",
+  "live": null,
+  "backend": 780,
+  "id": null,
+  "klasse": "ML__keyboard-sink"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 781,
+  "id": null,
+  "klasse": "ML__container"
+ },
+ {
+  "inhalt": "",
+  "rolle": "status",
+  "name": "",
+  "live": "assertive",
+  "backend": 797,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 232,
+  "id": null,
+  "klasse": "ML__content"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 782,
+  "id": null,
+  "klasse": "ML__content ML__focused"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 620,
+  "id": null,
+  "klasse": "ML__strut"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 621,
+  "id": null,
+  "klasse": "ML__base"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 628,
+  "id": null,
+  "klasse": "ML__strut"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 629,
+  "id": null,
+  "klasse": "ML__strut--bottom"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 630,
+  "id": null,
+  "klasse": "ML__base"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 784,
+  "id": null,
+  "klasse": "ML__strut"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 785,
+  "id": null,
+  "klasse": "ML__base"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 623,
+  "id": null,
+  "klasse": "ML__caret"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 625,
+  "id": null,
+  "klasse": "ML__caret"
+ },
+ {
+  "rolle": "StaticText",
+  "name": "umgeformte Gleichung",
+  "live": null,
+  "backend": 633,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 787,
+  "id": null,
+  "klasse": "ML__caret"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 789,
+  "id": null,
+  "klasse": "ML__caret"
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 607,
+  "id": null,
+  "klasse": null
+ },
+ {
+  "rolle": "generic",
+  "name": "",
+  "live": null,
+  "backend": 608,
+  "id": null,
+  "klasse": null
+ }
+]

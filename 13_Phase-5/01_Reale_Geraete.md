@@ -19,6 +19,8 @@ Stand: 2026-12-03. Geprüft wurde die abgenommene Version 1.0.0, Online-Fassung 
 | 32 | iPad 8. Generation (iPad11,6), **Version 1.2.1** | iPadOS 18.6.2, Safari 18.6 – Bedienungshilfen (VoiceOver-Grundlage) | **15/15 bestanden** (B01–B15) | `berichte/lauf-32-ipad-voiceover/` |
 | 33 | iPhone 13 mini (iPhone14,4), **Version 1.2.1** | iOS 27.2.1, Safari 27.2, 375 × 664 CSS-Pixel | **19/19 bestanden** (G01–G14) | `berichte/lauf-33-iphone-1.2.1/` |
 | 34 | iPhone 13 mini (iPhone14,4), **Version 1.2.1** | iOS 27.2.1, Safari 27.2 – Bedienungshilfen (VoiceOver-Grundlage) | **15/15 bestanden** (B01–B15) | `berichte/lauf-34-iphone-voiceover/` |
+| 35 | Samsung Galaxy S10 (SM-G973F), **Version 1.2.1** | Android 12, Chrome 158, 411 CSS-Pixel breit | **158 bestanden**, 2 fehlgeschlagen: der bekannte Laborbefund F07/F08 bei 0 ms, kein Trainerbefund; Trainer und gebündelte Fassung je 38/38 (8 nur für Desktop übersprungen), einschließlich V01–V07 | `berichte/lauf-35-android-s10-1.2.1/` |
+| 36 | Samsung Galaxy S10 (SM-G973F), **Version 1.2.1** | Android 12, Chrome 158 – Bedienungshilfen-Baum (TalkBack-Grundlage) | **15/15 bestanden** (B01–B15) | `berichte/lauf-36-android-talkback-grundlage/` |
 | – | Samsung Galaxy A04s | – | **nicht prüfbar**: Das Gerät wird per Google Family Link beaufsichtigt, der Entwicklermodus ist deshalb gesperrt („Aktion nicht zulässig“). Die Sperre wurde bewusst nicht umgangen. | – |
 
 ### Prüfpunkte (`geraetetest/ios_safari.py`)
@@ -94,6 +96,20 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
   - Das Prüfskript hat deshalb den einzigen, **leeren** Safari-Tab benutzt und dort den Trainer geladen.
   - Tabs mit anderen Seiten werden vom Skript nie benutzt.
 - **Grenzen:** wie Lauf 32. Die gesprochene Ausgabe und die VoiceOver-Gesten sind nicht geprüft.
+
+## Läufe 35 und 36 – Galaxy S10 mit Version 1.2.1 (2026-12-04)
+- **Lauf 35:** Dieselbe Testsammlung wie Lauf 27, jetzt mit den Tests V01–V07 zu den Versionen 1.2.0 und 1.2.1.
+  - Ergebnis: 158 bestanden.
+  - Fehlgeschlagen sind nur F07 und F08: Eingabe 0 ms nach dem Feldwechsel über eine Hardwaretastatur. Das ist der bekannte Laborbefund aus Phase 4.2, unverändert seit Lauf 27.
+- **Lauf 36:** Bildschirmleser-Grundlage mit `geraetetest/android_bedienungshilfen.mjs`.
+  - Ausgelesen wird der Bedienungshilfen-Baum, den Chrome auf dem Gerät berechnet (`Accessibility.getFullAXTree`). Aus ihm erzeugt Chrome die Knoten, die TalkBack vorliest.
+  - Die Prüfpunkte B01–B15 sind dieselben wie auf iPad und iPhone. Ergebnis: **15/15**.
+  - Namen und Ansagen sind identisch mit iOS, z. B. „3 x plus 5 gleich 11“ und für den Live-Bereich „Richtig – die Gleichung ist vollständig gelöst. Lösung: x gleich 2.“
+  - TalkBack blieb ausgeschaltet, am Gerät wurde nichts verändert.
+- **Korrektur am Prüfskript, kein Trainerbefund:**
+  - Im ersten Durchlauf wurden die Tasten per Skript-`click()` ausgelöst, „Schritt prüfen“ aber per echtem Tipp. Diese Mischung kann ein Mensch nicht erzeugen, und der Tipp löste keine Prüfung aus (B07 fehlgeschlagen).
+  - Seitdem bedient das Skript alles per Tipp wie die regulären Gerätetests.
+- **Grenzen:** Die Sprachausgabe von TalkBack und die TalkBack-Gesten sind nicht geprüft.
 
 ## Lauf 23 – Fingertest auf dem iPad (2026-12-03)
 **Verfahren:**
@@ -202,7 +218,7 @@ Der erste Lauf deckte Annahmen der Testumgebung auf, die nur in Emulationen zutr
    $env:GERAET = "iPad"   # oder "iPhone"; entfällt bei nur einem Gerät
    C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_safari.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-geraet
    ```
-4. Bildschirmleser-Prüfung. Voraussetzung ist ein Safari-Tab, der den Trainer bereits zeigt.
+4. Bildschirmleser-Prüfung (Android: `node geraetetestndroid_bedienungshilfen.mjs URL berichte\lauf-NN-talkback`). Für iOS ist Voraussetzung ein Safari-Tab, der den Trainer bereits zeigt.
    ```powershell
    C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_bedienungshilfen.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-voiceover
    ```
