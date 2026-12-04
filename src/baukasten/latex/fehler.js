@@ -1,6 +1,6 @@
 // M4 – Fehlerobjekt des mathematischen Kerns.
 // `code` verweist auf den zentralen Katalog (03_Dokumentation/03_Fehlermeldungen.md);
-// Schülertexte liegen NICHT hier, sondern später in M9 (feedback.js).
+// Schülertexte liegen NICHT hier, sondern in M9 (src/rueckmeldung/texte.js).
 // `detail` ist eine interne, maschinenlesbare Ursache (für Tests und Diagnose, nicht für Schüler).
 
 export const CODES = Object.freeze({

@@ -13,7 +13,7 @@
 // Prüfreihenfolge: E01/E02 (Felder leer) → Operation lesen (O03, E03–E10) → Folgegleichung lesen
 // (E03–E08) → O04 → Annahme → Rundungsausnahme (M8, nur Äquivalenzumformung) → Diagnose.
 // Gerundete Werte werden sonst nie angenommen; insbesondere ist T kein Rundungsschlupfloch.
-import { leseGleichung, leseOperation, wendeAn, zahlZuLatex, CODES, KernFehler } from '../kern/index.js';
+import { leseGleichung, leseOperation, wendeAn, werte, zahlZuLatex, CODES, KernFehler } from '../kern/index.js';
 import { rundungsausnahme } from '../abschluss/index.js';
 import { diagnoseAequivalenz, diagnoseTermumformung } from './diagnose.js';
 
@@ -36,8 +36,6 @@ function istNeutral(op) {
   }
 }
 
-const werteGl = (g) => ({ links: g.links.wert, rechts: g.rechts.wert });
-
 /**
  * Prüft einen Schritt.
  * @param {{vorher: object|string, operation: string, folge: string, variable: 'x'|'y'|'z'}} e
@@ -59,8 +57,8 @@ export function pruefeSchritt({ vorher, operation, folge, variable }) {
   const sL = schluessel(neu.links.ast), sR = schluessel(neu.rechts.ast);
   const aL = schluessel(alt.links.ast), aR = schluessel(alt.rechts.ast);
   if (sL === aL && sR === aR) return { ok: false, code: 'O04', detail: 'unveraendert', feld: 'gleichung' };
-  const N = werteGl(neu);
-  const soll = op.art === 'termumformung' ? werteGl(alt) : wendeAn(werteGl(alt), op);
+  const N = werte(neu);
+  const soll = op.art === 'termumformung' ? werte(alt) : wendeAn(werte(alt), op);
   const direkt = N.links.gleich(soll.links) && N.rechts.gleich(soll.rechts);
   const vertauscht = N.links.gleich(soll.rechts) && N.rechts.gleich(soll.links);
 

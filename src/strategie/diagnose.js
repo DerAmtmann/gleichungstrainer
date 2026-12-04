@@ -3,7 +3,7 @@
 // NACHWEISLICH durch das jeweilige Fehlermodell erklären lässt (exakter Wertvergleich, kein Epsilon,
 // keine Vermutung aus der bloßen Anwesenheit einer Klammer). Sonst folgt die allgemeinere Meldung.
 // Die Diagnose entscheidet nie über Annahme/Ablehnung – das tut ausschließlich schritt.js.
-import { Affin, Rational, werteAus, wendeAn, zaehleKlammern, gleicheLoesungsmenge } from '../kern/index.js';
+import { Affin, Rational, werteAus, wendeAn, werte, zaehleKlammern, gleicheLoesungsmenge } from '../kern/index.js';
 import { nahe, vorzeitigGerundet } from '../abschluss/index.js';
 
 const MAX_INNERE_GLIEDER = 4; // 4^4 = 256 Varianten je Klammer – genügt für alle Schülerterme dieser Level
@@ -79,7 +79,7 @@ export function klammerFehlerwerte(ast) {
       if (!alleKorrekt && !wert.gleich(korrekt)) aus.push(wert);
     }
   }
-  return eindeutigAffin(aus);
+  return eindeutig(aus);
 }
 
 /**
@@ -97,7 +97,7 @@ export function ungleichartigWerte(ast) {
     if (w.b.istNull() && !w.a.istNull()) aus.push(new Affin(a.minus(w.a), b.plus(w.a)));
   }
   const korrekt = new Affin(a, b);
-  return eindeutigAffin(aus.filter((w) => !w.gleich(korrekt)));
+  return eindeutig(aus.filter((w) => !w.gleich(korrekt)));
 }
 
 /** Anzahl sichtbarer Variablen- bzw. Konstantensummanden (Klammerinhalte einzeln gezählt). */
@@ -124,6 +124,8 @@ function enthaelt(k, pruef) {
     case 'vorzeichen': return enthaelt(k.operand, pruef);
     case 'summe': return k.glieder.some((g) => enthaelt(g.term, pruef));
     case 'produkt': return k.faktoren.some((f) => enthaelt(f.faktor, pruef));
+    // Ein Bruch gilt als Treffer, ohne Zähler und Nenner zu durchsuchen. Für hatDezimal heißt das:
+    // \frac{33}{100} zählt wie 0,33 (Z02/O02 statt D01/B01). Befund der Durchsicht zu 1.2.5, offen.
     case 'bruch': return true;
     default: return false;
   }
@@ -132,8 +134,8 @@ const hatBruch = (ast) => enthaelt(ast, (k) => k.art === 'bruch' || (k.art === '
 const hatDezimal = (ast) => enthaelt(ast, (k) => k.art === 'zahl' && k.nachkomma !== null);
 const unganz = (w) => !w.a.istGanz() || !w.b.istGanz();
 
-function eindeutig(rs) { return rs.filter((r, i) => rs.findIndex((s) => s.gleich(r)) === i); }
-function eindeutigAffin(ws) { return ws.filter((w, i) => ws.findIndex((v) => v.gleich(w)) === i); }
+/** Liste ohne Doppelte (Rational oder Affin, Vergleich mit gleich) */
+const eindeutig = (ws) => ws.filter((w, i) => ws.findIndex((v) => v.gleich(w)) === i);
 const enthaeltWert = (liste, w) => liste.some((v) => v.gleich(w));
 
 /** Wendet die Operation auf einen einzelnen Seitenwert an. */
@@ -163,23 +165,20 @@ function diagnoseTermSeite(alt, neu) {
 }
 
 const PRIORITAET_T = ['K01', 'O01', 'T02', 'T01', 'V01', 'B01', 'Z01', 'O02'];
-const PRIORITAET_AE = ['A01', 'K01', 'O01', 'A02', 'A03', 'M01', 'D01'];
 const erster = (codes, prio) => prio.find((c) => codes.includes(c));
 
-/** Wählt die Seitenzuordnung (direkt/vertauscht) mit den meisten korrekten Seiten; Gleichstand → direkt. */
-function zuordnungen(alt, neu) {
-  const direkt = [[alt.links, neu.links], [alt.rechts, neu.rechts]];
-  const vertauscht = [[alt.links, neu.rechts], [alt.rechts, neu.links]];
-  return [direkt, vertauscht];
-}
-
 /**
- * Diagnose einer abgelehnten Termumformung.
+ * Diagnose einer abgelehnten Termumformung. Gewählt wird die Seitenzuordnung (direkt/vertauscht)
+ * mit den meisten korrekten Seiten; Gleichstand → direkt.
  * @param alt,neu gelesene Gleichungen (leseGleichung)
  */
 export function diagnoseTermumformung(alt, neu) {
+  const zuordnungen = [
+    [[alt.links, neu.links], [alt.rechts, neu.rechts]],     // direkt
+    [[alt.links, neu.rechts], [alt.rechts, neu.links]],     // vertauscht
+  ];
   let best = null;
-  for (const [i, paare] of zuordnungen(alt, neu).entries()) {
+  for (const [i, paare] of zuordnungen.entries()) {
     const codes = paare.map(([a, n]) => diagnoseTermSeite(a, n));
     const richtig = codes.filter((c) => c === null).length;
     if (!best || richtig > best.richtig) best = { richtig, codes: codes.filter(Boolean), vertauscht: i === 1 };
@@ -190,14 +189,12 @@ export function diagnoseTermumformung(alt, neu) {
   const modell = erster(best.codes, ['K01', 'T02']);
   if (modell) return { code: modell, detail };
   // 2. Äquivalente Gleichung, aber keine Termumformung (z. B. im Kopf beide Seiten umgeformt).
-  if (alt.analyse.typ === 'eindeutig' && gleicheLoesungsmenge(werteGl(alt), werteGl(neu))) return { code: 'O01', detail: 'aequivalent_aber_keine_termumformung' };
+  if (alt.analyse.typ === 'eindeutig' && gleicheLoesungsmenge(werte(alt), werte(neu))) return { code: 'O01', detail: 'aequivalent_aber_keine_termumformung' };
   // 3. Rechenart-Hinweise B01/Z01 nur bei genau einer falschen Seite; sind beide Seiten ohne
   //    erkennbares Muster falsch, ist die Art der Umformung selbst fraglich → O02.
   const codes = best.codes.length > 1 ? best.codes.filter((c) => !['B01', 'Z01'].includes(c)) : best.codes;
   return { code: erster(codes, PRIORITAET_T) ?? 'O02', detail };
 }
-
-const werteGl = (g) => ({ links: g.links.wert, rechts: g.rechts.wert });
 
 // ------------------------------------------------------------------ Äquivalenzumformung
 
@@ -208,8 +205,7 @@ const OP_CODE = (op) => op.art === 'addition' ? (op.zeichen === '-' ? 'A03' : 'A
  * @param alt,neu gelesene Gleichungen, op gelesene Operation
  */
 export function diagnoseAequivalenz(alt, op, neu) {
-  const erwartet = wendeAn(werteGl(alt), op);
-  const N = werteGl(neu), A = werteGl(alt);
+  const A = werte(alt), N = werte(neu), erwartet = wendeAn(A, op);
   // A01: eine Seite korrekt umgeformt, die andere unverändert (auch mit Seitenwechsel)
   const einseitig =
     (N.links.gleich(erwartet.links) && N.rechts.gleich(A.rechts) && !A.rechts.gleich(erwartet.rechts)) ||
@@ -237,4 +233,3 @@ export function diagnoseAequivalenz(alt, op, neu) {
   return { code: OP_CODE(op), detail: 'rechenfehler' };
 }
 
-export const _prioritaeten = { PRIORITAET_T, PRIORITAET_AE };

@@ -11,4 +11,3 @@ export {
   analysiere, gleicheLoesungsmenge, vergleicheSeiten, werte, aussage, wendeAn,
 } from './gleichung.js';
 export { zahlZuLatex, affinZuLatex, gleichungZuLatex, loesungsmengeZuLatex } from './format.js';
-export const KERN_VERSION = '0.3.0-entwurf';

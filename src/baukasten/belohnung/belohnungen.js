@@ -67,5 +67,3 @@ export function erstelleBelohnung(bereich, { zufall } = {}) {
 
   return Object.freeze({ zeige, verberge, zuruecksetzen, anzahl: () => anzahl, gezeigtFuer: () => gezeigtFuer });
 }
-
-export const BELOHNUNG_VERSION = '0.8.0-entwurf';

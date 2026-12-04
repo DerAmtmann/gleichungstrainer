@@ -47,7 +47,6 @@ const WORTE = {
   '\\cdot': 'mal', '\\times': 'mal', '\\div': 'geteilt durch', ':': 'geteilt durch', '=': 'gleich',
   '\\approx': 'ungefähr gleich', '+': 'plus', '-': 'minus', '(': 'Klammer auf', ')': 'Klammer zu',
   '\\varnothing': 'leere Menge', '\\emptyset': 'leere Menge', '\\R': 'die reellen Zahlen',
-  '\\sqrt': 'Wurzel aus', '\\placeholder': 'Lücke',
 };
 /** Liest ein Argument {…} oder ein einzelnes Zeichen (\frac73) ab Position i. */
 function argument(s, i) {

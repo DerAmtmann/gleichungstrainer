@@ -80,5 +80,3 @@ export function verarbeite(z, e) {
       throw new Error(`Unbekanntes Ereignis ${e?.typ}`);
   }
 }
-
-export const ABLAUF_VERSION = '0.9.0-entwurf';

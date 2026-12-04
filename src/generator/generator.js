@@ -9,7 +9,7 @@
 //   – keine Lockerung von Zahlenbereichen (gezählt werden nur zulässige Belegungen).
 // Jede Aufgabe wird vor der Ausgabe unabhängig über den mathematischen Kern geprüft (pruefer.js, §19.1).
 import { KONFIG } from '../konfiguration.js';
-import { Rational, q, zahlZuLatex } from '../kern/index.js';
+import { q, zahlZuLatex } from '../kern/index.js';
 import { zufallsquelle } from '../baukasten/zufall/zufall.js';
 import { pruefeAufgabe } from './pruefer.js';
 
@@ -83,7 +83,7 @@ function seitentabelle(seite) {
 }
 
 // CA[m] = Σ_A NA_L(A)·NA_R(A−m)   (m = A_L − A_R);   CB[D] = Σ_B NB_L(B)·NB_R(B+D)   (D = B_R − B_L)
-function faltung(links, rechts, max, vorzeichen) {
+function faltung(links, rechts, vorzeichen) {
   const n = links.length, mitte = (n - 1) / 2, aus = new Array(4 * mitte + 1).fill(0);
   for (let i = 0; i < n; i++) {
     if (!links[i]) continue;
@@ -93,7 +93,7 @@ function faltung(links, rechts, max, vorzeichen) {
       aus[diff + 2 * mitte] += links[i] * rechts[j];
     }
   }
-  return { werte: aus, mitte: 2 * mitte, max };
+  return { werte: aus, mitte: 2 * mitte };
 }
 const bei = (f, d) => (Math.abs(d) <= f.mitte ? f.werte[d + f.mitte] : 0);
 
@@ -102,8 +102,8 @@ function strukturdaten(seiten) {
   const schluessel = JSON.stringify(seiten);
   if (strukturCache.has(schluessel)) return strukturCache.get(schluessel);
   const [L, R] = seiten.map(seitentabelle);
-  const CA = faltung(L.va.zaehl, R.va.zaehl, K.grund.koeffizient, +1);
-  const CB = faltung(L.ko.zaehl, R.ko.zaehl, K.grund.konstante, -1);
+  const CA = faltung(L.va.zaehl, R.va.zaehl, +1);
+  const CB = faltung(L.ko.zaehl, R.ko.zaehl, -1);
   // Gewicht je Lösungskandidat: Σ_{m≠0, m·s ganz} CA(m)·CB(m·s)
   const gewicht = (s) => {
     let w = 0;
@@ -317,5 +317,3 @@ export function erzeugeAufgaben(level, anzahl, seed) {
 
 /** Für Tests: Kandidaten, Strukturgewichte und Wahlwege offenlegen. */
 export const _intern = { waehleStruktur, strukturdaten, komponente, LOESUNGSKANDIDATEN };
-export { Rational };
-export const GENERATOR_VERSION = '0.4.0-entwurf';

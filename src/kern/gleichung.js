@@ -13,7 +13,7 @@
 //   8. Auswertung: Produkt variabler Terme E06, variabler Divisor E07, Divisor 0 E08
 import { tokenisiere } from '../baukasten/latex/latex-tokenizer.js';
 import { parseAusdruck, enthaeltVariable } from '../baukasten/latex/parser.js';
-import { werteAus, Affin } from './affin.js';
+import { werteAus } from './affin.js';
 import { CODES, fehler, ergebnis } from '../baukasten/latex/fehler.js';
 
 export const VARIABLEN = Object.freeze(['x', 'y', 'z']);
@@ -53,7 +53,7 @@ function pruefeMerkmale(m, variable, { gleichErwartet }) {
   if (m.symbole) throw fehler(CODES.UNVOLLSTAENDIG, 'symbol_im_term');
 }
 
-function terminAusToken(token) {
+function termAusToken(token) {
   const ast = parseAusdruck(token);
   const { wert, variabel } = werteAus(ast);
   return { ast, wert, variabel };
@@ -67,7 +67,7 @@ export function leseTerm(latex, variable) {
   const token = tokenisiere(latex);
   if (!token.length) throw fehler(CODES.UNVOLLSTAENDIG, 'ausdruck_leer');
   pruefeMerkmale(merkmale(token), variable, { gleichErwartet: false });
-  return terminAusToken(token);
+  return termAusToken(token);
 }
 
 /**
@@ -82,8 +82,8 @@ export function leseGleichung(latex, variable) {
   const g = token.findIndex((t) => t.t === 'gleich');
   const lt = token.slice(0, g), rt = token.slice(g + 1);
   if (!lt.length || !rt.length) throw fehler(CODES.UNVOLLSTAENDIG, 'seite_leer');
-  const links = terminAusToken(lt);
-  const rechts = terminAusToken(rt);
+  const links = termAusToken(lt);
+  const rechts = termAusToken(rt);
   return { latex, variable, links, rechts, analyse: analysiere({ links: links.wert, rechts: rechts.wert }) };
 }
 
@@ -147,12 +147,12 @@ export function leseOperation(latex, variable) {
 
   if (erstes.v === '+' || erstes.v === '-') {
     if (token.length === 1) throw fehler(CODES.UNVOLLSTAENDIG, 'operand_fehlt');
-    const t = terminAusToken(token);
+    const t = termAusToken(token);
     return { art: 'addition', zeichen: erstes.v, ast: t.ast, summand: t.wert };
   }
   const rest = token.slice(1);
   if (!rest.length) throw fehler(CODES.UNVOLLSTAENDIG, 'operand_fehlt');
-  const t = terminAusToken(rest);
+  const t = termAusToken(rest);
   if (erstes.v === 'mal') {
     if (t.variabel) throw fehler(CODES.VARIABLER_FAKTOR, 'faktor_mit_variable');
     if (t.wert.b.istNull()) throw fehler(CODES.MULTIPLIKATION_MIT_NULL, 'faktor_null');
@@ -195,5 +195,3 @@ export const pruefeTerm = (latex, variable) => ergebnis(() => ({ term: leseTerm(
 export const pruefeGleichung = (latex, variable) => ergebnis(() => ({ gleichung: leseGleichung(latex, variable) }));
 export const pruefeOperation = (latex, variable) => ergebnis(() => ({ operation: leseOperation(latex, variable) }));
 export const pruefeLoesungsmenge = (latex) => ergebnis(() => ({ menge: leseLoesungsmenge(latex) }));
-
-export { Affin };
