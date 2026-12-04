@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 |
 | Anlass | Wunsch des Auftraggebers: aus mathematischer Sicht das Zeichen der leeren Menge ∅ statt des Blitzes ⚡ |
 | Grundlage | Version 1.2.2 (Markierung `v1.2.2`) |
-| Status | Kandidat, **Abnahme durch den Auftraggeber steht aus** |
+| Status | **Abgenommen als 1.2.3 am 2026-12-04**, siehe `02_Abnahme_1.2.3.md` |
 
 ## Bestandsaufnahme: wo der Blitz vorkam
 | Stelle | Vorher | Nachher |
