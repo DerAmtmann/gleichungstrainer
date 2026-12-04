@@ -56,15 +56,19 @@ async def main():
             # deshalb ein normaler Safari-Tab, der den Trainer bereits zeigt; er wird neu geladen. Andere Tabs bleiben unberührt.
             seiten = await inspector.get_open_application_pages(timeout=2)
             ziel = [s for s in seiten if (getattr(s.page, 'web_url', '') or '').startswith(URL.rstrip('/'))]
-            if not ziel:
-                sys.exit('Kein Safari-Tab mit dem Trainer offen. Bitte den Trainer einmal in Safari öffnen.')
-            ins = await asyncio.wait_for(inspector.inspector_session(ziel[0].application, ziel[0].page), 30)
+            # Ausweichweg: ein LEERER Tab (about:blank) wird benutzt – dabei geht nichts verloren. Tabs mit anderen Seiten nie.
+            leer = [s for s in seiten if (getattr(s.page, 'web_url', '') or '') in ('', 'about:blank') and not getattr(s.page, 'automation_is_paired_key', False)]
+            if not ziel and not leer:
+                sys.exit('Kein Safari-Tab mit dem Trainer und kein leerer Tab offen. Bitte den Trainer einmal in Safari öffnen.')
+            seite = (ziel or leer)[0]
+            ins = await asyncio.wait_for(inspector.inspector_session(seite.application, seite.page), 30)
             await ins.runtime_enable()
 
             async def js(ausdruck):
                 return await asyncio.wait_for(ins.runtime_evaluate(ausdruck, return_by_value=True), 20)
 
-            await js("location.reload()")
+            await js("location.reload()" if ziel else f"location.href = {json.dumps(URL)}")
+            print('Tab:', 'Trainer neu geladen' if ziel else 'leerer Tab, Trainer geladen', flush=True)
             await asyncio.sleep(2)
             ende = time.time() + 30
             while time.time() < ende:

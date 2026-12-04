@@ -1,0 +1,107 @@
+{
+  "geraet": {
+    "ProductType": "iPhone14,4",
+    "ProductVersion": "27.2.1",
+    "BuildVersion": "24B156",
+    "DeviceClass": "iPhone"
+  },
+  "url": "https://deramtmann.github.io/gleichungstrainer/",
+  "ergebnisse": [
+    {
+      "name": "G01 Trainer lädt in echtem Safari (MathLive bereit)",
+      "ok": true,
+      "info": ""
+    },
+    {
+      "name": "G02 kein waagrechtes Überlaufen der Seite",
+      "ok": true,
+      "info": "Überstand 0 px"
+    },
+    {
+      "name": "G03 alle 27 Tasten mindestens 40×40 CSS-Pixel",
+      "ok": true,
+      "info": "27 von 27"
+    },
+    {
+      "name": "G04 Tasteneingabe über MathLive (Operation, Gleichung)",
+      "ok": true,
+      "info": "Operation '-1', Gleichung 'x=1'"
+    },
+    {
+      "name": "G05 Aufgabe gelöst, Belohnung sichtbar",
+      "ok": true,
+      "info": "Phase geloest, Belohnungen 1"
+    },
+    {
+      "name": "G06 falscher Schritt wird erkannt und gemeldet",
+      "ok": true,
+      "info": "Code D01: Die Division wurde nicht korrekt durchgeführt. Überprüfe, durch welche Zahl du d"
+    },
+    {
+      "name": "G07 Rücktaste löscht ein Zeichen",
+      "ok": true,
+      "info": "x="
+    },
+    {
+      "name": "G08 Bruchtaste setzt Bruch mit Platzhalter",
+      "ok": true,
+      "info": "\\frac{1}{\\placeholder{}}"
+    },
+    {
+      "name": "G09.1 Level 1 erzeugt Aufgabe",
+      "ok": true,
+      "info": "20-4y=-10"
+    },
+    {
+      "name": "G09.2 Level 2 erzeugt Aufgabe",
+      "ok": true,
+      "info": "4z+10=6z+13"
+    },
+    {
+      "name": "G09.3 Level 3 erzeugt Aufgabe",
+      "ok": true,
+      "info": "8-(-y-8)+2y=6y+18"
+    },
+    {
+      "name": "G09.4 Level 4 erzeugt Aufgabe",
+      "ok": true,
+      "info": "7z+(5+3z)-4=-3(-3z-5)"
+    },
+    {
+      "name": "G09.5 Level 5 erzeugt Aufgabe",
+      "ok": true,
+      "info": "1+6z-(-1+9z)-(-5z+8)=14-(9+8z)+9z"
+    },
+    {
+      "name": "G11 Gleichungsfeld heißt „umgeformte Gleichung“ (Name und Platzhalter)",
+      "ok": true,
+      "info": "['umgeformte Gleichung', '\\\\textcolor{#757575}{\\\\textrm{umgeformte Gleichung}}']"
+    },
+    {
+      "name": "G12 Platz für den Fokusrahmen rundum (≥ 4 px), Level 1–5",
+      "ok": true,
+      "info": "kleinster Abstand je Level [5, 5, 5, 5, 5]"
+    },
+    {
+      "name": "G13 P05: 𝕃 als \\mathbb{L}, Belohnung im Bild, kein „gelöst“",
+      "ok": true,
+      "info": "L '\\\\mathbb{L}=', Code P05, Belohnungen 1, im Bild True, „gelöst“ False"
+    },
+    {
+      "name": "G13 P06: 𝕃 als \\mathbb{L}, Belohnung im Bild, kein „gelöst“",
+      "ok": true,
+      "info": "L '\\\\mathbb{L}=', Code P06, Belohnungen 1, im Bild True, „gelöst“ False"
+    },
+    {
+      "name": "G14 −7=1x, Umformung :1, −7=x wird als Lösung bestätigt (1.2.1)",
+      "ok": true,
+      "info": "nach +6x L01, nach :1 P03, Belohnungen 1"
+    },
+    {
+      "name": "G10 keine Seiten- oder Konsolenfehler",
+      "ok": true,
+      "info": ""
+    }
+  ],
+  "bildschirmfotos_fehlen": []
+}

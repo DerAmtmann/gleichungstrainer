@@ -17,6 +17,8 @@ Stand: 2026-12-03. Geprüft wurde die abgenommene Version 1.0.0, Online-Fassung 
 | 26/27 | Samsung Galaxy S10 (SM-G973F) | Android 12, Chrome 158, 411 × 722 CSS-Pixel | **146 bestanden**, 2 fehlgeschlagen: der bekannte Laborbefund F07/F08 bei 0 ms, kein Trainerbefund; Trainer 32/32 | `berichte/lauf-27-android-s10/` |
 | 31 | iPad 8. Generation (iPad11,6), **Version 1.2.1** | iPadOS 18.6.2, Safari 18.6, 1080 × 740 CSS-Pixel | **19/19 bestanden** (G01–G14, inklusive der Prüfpunkte zu 1.2.0 und 1.2.1) | `berichte/lauf-31-ipad-1.2.1/` |
 | 32 | iPad 8. Generation (iPad11,6), **Version 1.2.1** | iPadOS 18.6.2, Safari 18.6 – Bedienungshilfen (VoiceOver-Grundlage) | **15/15 bestanden** (B01–B15) | `berichte/lauf-32-ipad-voiceover/` |
+| 33 | iPhone 13 mini (iPhone14,4), **Version 1.2.1** | iOS 27.2.1, Safari 27.2, 375 × 664 CSS-Pixel | **19/19 bestanden** (G01–G14) | `berichte/lauf-33-iphone-1.2.1/` |
+| 34 | iPhone 13 mini (iPhone14,4), **Version 1.2.1** | iOS 27.2.1, Safari 27.2 – Bedienungshilfen (VoiceOver-Grundlage) | **15/15 bestanden** (B01–B15) | `berichte/lauf-34-iphone-voiceover/` |
 | – | Samsung Galaxy A04s | – | **nicht prüfbar**: Das Gerät wird per Google Family Link beaufsichtigt, der Entwicklermodus ist deshalb gesperrt („Aktion nicht zulässig“). Die Sperre wurde bewusst nicht umgangen. | – |
 
 ### Prüfpunkte (`geraetetest/ios_safari.py`)
@@ -82,6 +84,16 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
   - Web-Inspektor-Sitzungen sind auf ferngesteuerten Seiten gesperrt, gemessen am 2026-12-04.
   - Geprüft wurde deshalb ein bereits offener Safari-Tab mit dem Trainer. Er wurde neu geladen und zeigte damit Version 1.2.1.
   - Andere Tabs blieben unberührt.
+
+## Läufe 33 und 34 – iPhone mit Version 1.2.1 (2026-12-04)
+- **Lauf 33:** Echtes Safari auf dem iPhone 13 mini, **19/19 bestanden**.
+  - Auf dem kleinen Bildschirm (375 × 664 CSS-Pixel) ist die Belohnung bei ∅ und ℝ jetzt im sichtbaren Bereich (G13).
+  - Damit ist Punkt 5 der Änderungen 1.2.0 auch auf echter Hardware bestätigt.
+- **Lauf 34:** Bildschirmleser-Grundlage, Verfahren wie Lauf 32, **15/15 bestanden**, mit denselben Namen und Ansagen wie auf dem iPad.
+  - Auf dem iPhone war kein Safari-Tab mit dem Trainer offen.
+  - Das Prüfskript hat deshalb den einzigen, **leeren** Safari-Tab benutzt und dort den Trainer geladen.
+  - Tabs mit anderen Seiten werden vom Skript nie benutzt.
+- **Grenzen:** wie Lauf 32. Die gesprochene Ausgabe und die VoiceOver-Gesten sind nicht geprüft.
 
 ## Lauf 23 – Fingertest auf dem iPad (2026-12-03)
 **Verfahren:**
