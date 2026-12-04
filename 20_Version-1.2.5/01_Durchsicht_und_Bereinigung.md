@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 |
 | Anlass | Wunsch des Auftraggebers: Den gesamten Trainer und seinen Quelltext durchsehen, die Module klar erkennbar machen, kürzen, wo es die Lesbarkeit für folgende Trainer verbessert, alles auf Plausibilität prüfen und einen sauberen Schlussstrich unter die aktuelle Version ziehen. |
 | Grundlage | Version 1.2.4 (Markierung `v1.2.4`) |
-| Status | **Abnahme offen** |
+| Status | **Abgenommen als 1.2.5 am 2026-12-04**, siehe `02_Abnahme_1.2.5.md` |
 | Verhalten für Schüler | **unverändert.** Jede Änderung ist eine reine Bereinigung. |
 
 ## 1. Durchgesehen
