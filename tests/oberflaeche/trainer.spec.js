@@ -42,7 +42,9 @@ test.describe('O – Trainer-Oberfläche', () => {
     await t.feld('nextEq'); await t.drücke('x', 'gleich', '3');
     await t.prüfen();
     await expect(t.feedback()).toContainText('Richtig – die Gleichung ist vollständig gelöst. Lösung:');
-    await expect(page.locator('.historyline').last()).toContainText('✓ gelöst');
+    // 1.2.0: kein zusätzliches „✓ gelöst“ und kein Umformungsstrich mehr in der letzten Zeile
+    await expect(page.locator('.historyline').last().locator('.opwrap')).toBeEmpty();
+    await expect(page.locator('.historyline').last()).not.toContainText('gelöst');
     await expect(page.locator('#nextRow')).toBeHidden();
     await expect(page.locator('#check')).toBeDisabled();
     expect((await t.zustand()).belohnungen).toBe(1);
@@ -53,7 +55,7 @@ test.describe('O – Trainer-Oberfläche', () => {
     await t.feld('operation'); await t.drücke('minus', '6');
     await t.feld('nextEq'); await t.drücke('x', 'gleich', '3');
     await t.prüfen();
-    await expect(t.feedback()).toHaveText('Deine neue Gleichung passt nicht zur angegebenen Umformung. Überprüfe deine Umformungsoperation.');
+    await expect(t.feedback()).toHaveText('Deine umgeformte Gleichung passt nicht zur angegebenen Umformung. Überprüfe deine Umformungsoperation.');
     await expect(t.feedback()).toHaveClass(/bad/);
     await expect(page.locator('.historyline')).toHaveCount(1);
     expect(await t.wert('operation')).toBe('-6');
@@ -172,6 +174,70 @@ test.describe('O – Trainer-Oberfläche', () => {
     await t.feld('operation'); await t.drücke('minus', '1');
     expect(await t.wert('operation')).toBe('-1');
     expect(await t.wert('nextEq')).toBe('x+');
+  });
+});
+
+// Änderungswünsche des Auftraggebers zu Version 1.2.0 (15_Version-1.2.0/01_Aenderungen.md)
+test.describe('V – Änderungen 1.2.0', () => {
+  test('V01 Gleichungsfeld heißt „umgeformte Gleichung“ (Platzhalter und Name für Bildschirmleser)', async ({ trainer: t, page }) => {
+    const f = page.locator('#nextEq');
+    await expect(f).toHaveAttribute('aria-label', 'umgeformte Gleichung');
+    expect(await f.getAttribute('placeholder')).toContain('{umgeformte Gleichung}');
+    await expect(page.locator('main')).not.toContainText('neue Gleichung');
+    await t.aufgabe('3x=9');
+    await t.feld('operation'); await t.drücke('geteilt', '3');
+    await t.prüfen();
+    await expect(t.feedback()).toHaveText('Gib die umgeformte Gleichung ein.');
+  });
+
+  test('V02 Fokusrahmen des Umformungsfelds vollständig sichtbar, in allen fünf Levels', async ({ trainer: t, page }) => {
+    for (const level of [1, 2, 3, 4, 5]) {
+      await t.klick(page.locator(`.lvl[data-level="${level}"]`));
+      await t.feld('operation');
+      const m = await page.evaluate(() => {
+        const f = document.getElementById('operation'), zeile = f.closest('.historyline');
+        const s = getComputedStyle(f), rand = parseFloat(s.outlineWidth) + parseFloat(s.outlineOffset);
+        const a = f.getBoundingClientRect(), z = zeile.getBoundingClientRect();
+        // Die Zeile schneidet an ihrem Rand ab (overflow); der Rahmen muss auf allen Seiten hineinpassen.
+        return { rand, stil: s.outlineStyle, oben: a.top - rand - z.top, rechts: z.right - (a.right + rand), unten: z.bottom - (a.bottom + rand), links: a.left - rand - z.left };
+      });
+      expect(m.stil, `Level ${level}`).not.toBe('none');
+      expect(m.rand, `Level ${level}`).toBeGreaterThan(0);
+      for (const seite of ['oben', 'rechts', 'unten', 'links']) expect(m[seite], `Level ${level}, ${seite}`).toBeGreaterThanOrEqual(-0.5);
+    }
+  });
+
+  for (const [aufgabe, op, aussage, taste, code] of [['3x+5=3x+7', ['minus', '3', 'x'], ['5', 'gleich', '7'], 'Leere Menge', 'P05'], ['2x+1=2x+1', ['minus', '2', 'x'], ['1', 'gleich', '1'], 'Reelle Zahlen', 'P06']]) {
+    test(`V03–V05 ${code}: 𝕃 mit Doppelstrich, Belohnung sichtbar im Bild, kein „✓ gelöst“`, async ({ trainer: t, page }) => {
+      await t.aufgabe(aufgabe);
+      await t.feld('operation'); await t.drücke(...op);
+      await t.feld('nextEq'); await t.drücke(...aussage);
+      await t.prüfen();
+      // 𝕃 von MathLive gesetzt (\mathbb{L}), wie ℝ auf der Taste
+      await expect(page.locator('#mengenZeile')).toBeVisible();
+      expect(await page.locator('.mengen-L math-field').evaluate((m) => m.value)).toBe('\\mathbb{L}=');
+      await expect(page.locator('.mengen-L')).toHaveAttribute('aria-hidden', 'true');
+      await t.drücke(taste); await t.prüfen();
+      expect((await t.zustand()).feedback).toBe(code);
+      await expect(page.locator('#successReward')).toBeVisible();
+      await expect(page.locator('#successReward .reward-figure')).toBeInViewport();
+      expect((await t.zustand()).belohnungen).toBe(1);
+      await expect(page.locator('.historyline').last().locator('.opwrap')).toBeEmpty();
+      await expect(page.locator('#task')).not.toContainText('gelöst');
+    });
+  }
+
+  test('V06 P03: Belohnung auch bei eindeutiger Lösung im sichtbaren Bildausschnitt', async ({ trainer: t, page }) => {
+    await t.aufgabe('3x+6=15');
+    await t.feld('operation'); await t.drücke('minus', '6');
+    await t.feld('nextEq'); await t.drücke('3', 'x', 'gleich', '9');
+    await t.prüfen();
+    await t.drücke('geteilt', '3');
+    await t.feld('nextEq'); await t.drücke('x', 'gleich', '3');
+    await t.prüfen();
+    expect((await t.zustand()).feedback).toBe('P03');
+    await expect(page.locator('#successReward .reward-figure')).toBeInViewport();
+    await expect(t.feedback()).toBeInViewport();
   });
 });
 

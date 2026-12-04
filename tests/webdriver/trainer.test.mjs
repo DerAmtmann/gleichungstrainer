@@ -62,7 +62,7 @@ test('WT03 Physische Tastatur und Enter, falsche Operation (O01)', async () => {
   await feld('operation'); await tippe('-1');
   await feld('nextEq'); await tippe('x=3');
   await pruefen();
-  assert.equal(await rueckmeldung(), 'Deine neue Gleichung passt nicht zur angegebenen Umformung. Überprüfe deine Umformungsoperation.');
+  assert.equal(await rueckmeldung(), 'Deine umgeformte Gleichung passt nicht zur angegebenen Umformung. Überprüfe deine Umformungsoperation.');
   assert.equal(await wert('operation'), '-1');
 });
 

@@ -2,7 +2,7 @@
 // verbindet Design (M2), MathLive-Eingabe (M6), Tastatur (M7), Rückmeldetexte (M9) und Belohnungen (M10)
 // mit der Ablaufsteuerung (src/ablauf), die Generator (M3), Schrittprüfung (M5) und Abschluss (M8) koordiniert.
 // Enthält KEINE mathematische Prüfung und keinen eigenen Ablaufzustand – sie führt nur Effekte aus.
-// Ablauf nach Original §15: Operation rechts vom Umformungsstrich, neue Gleichung, „Schritt prüfen“.
+// Ablauf nach Original §15: Operation rechts vom Umformungsstrich, umgeformte Gleichung, „Schritt prüfen“.
 import { ladeMathLive, richteEingabefeldEin, statischeFormel, statischeGleichung, wert, leere } from '../baukasten/eingabe/mathfeld.js';
 import { baueTastatur, Fokusverwalter } from '../baukasten/tastatur/tastatur.js';
 import { BELEGUNG_LINEAR } from '../tastatur/belegung.js';
@@ -41,17 +41,27 @@ function zeileHtml(i, schritt, letzte) {
 
   const rechts = document.createElement('div');
   rechts.className = 'opwrap';
+  const w = z.weg;
+  // 1.2.0: Nach dem Lösen bleibt rechts nichts stehen (vorher „| ✓ gelöst“); Rückmeldesatz und
+  // Belohnung zeigen den Abschluss bereits (Wunsch des Auftraggebers).
+  // Ein unsichtbarer Platzhalter in den Maßen des bisherigen Textes (trainer.css, .loesungs-platzhalter)
+  // hält das Layout exakt wie in 1.1.0: Ohne ihn „zitterte“ die Seite in WebKit nach dem Lösen um 1 px
+  // (gemessen bis 14 Rollereignisse je Sekunde; Diagnose 2026-12-04).
+  if (letzte && w.zustand === 'abgeschlossen') {
+    const halter = document.createElement('span');
+    halter.className = 'usedop loesungs-platzhalter';
+    halter.setAttribute('aria-hidden', 'true');
+    rechts.append(halter);
+    line.append(ewrap, rechts);
+    return line;
+  }
   const bar = document.createElement('span');
   bar.className = 'bar';
   bar.textContent = '|';
   rechts.append(bar);
-  const w = z.weg;
-  if (letzte && w.zustand !== 'abgeschlossen') rechts.append(opFeld);
-  else if (letzte) {
-    const fertig = document.createElement('span');
-    fertig.className = 'usedop';
-    fertig.textContent = '✓ gelöst';
-    rechts.append(fertig);
+  if (letzte) {
+    rechts.append(opFeld);
+    line.classList.add('eingabezeile'); // Platz für den Fokusrahmen (trainer.css, Abschnitt 3)
   } else {
     const used = document.createElement('span');
     used.className = 'usedop history-op';
@@ -93,7 +103,20 @@ function rueckmeldung(ergebnis) {
 function belohnung(aufgabenNr) {
   // M10 erhält nur die Nummer der vollständig gelösten Aufgabe; je Aufgabe höchstens eine Belohnung.
   const figur = belohnungen.zeige(aufgabenNr);
-  if (figur !== null) document.dispatchEvent(new CustomEvent('trainer-belohnung', { detail: { anzahl: z.belohnungen, aufgabenNr, figur } }));
+  if (figur === null) return;
+  // 1.2.0: Auf kleinen Bildschirmen steht die Seite nach dem Tippen auf „Schritt prüfen“ unten bei der
+  // Tastatur, die Belohnung erscheint darüber außerhalb des Bildes (Meldung des Auftraggebers zu ∅/ℝ,
+  // ebenso bei eindeutiger Lösung). Deshalb wird – nur falls nötig und so wenig wie möglich – so gerollt,
+  // dass Belohnung und Rückmeldesatz zu sehen sind; passt beides nicht, hat die Belohnung Vorrang.
+  // Sofort statt sanft: sanftes Rollen brach in WebKit ab (Diagnose 2026-12-04).
+  const rand = 8;
+  const oben = $('successReward').getBoundingClientRect().top;
+  const unten = $('feedback').getBoundingClientRect().bottom;
+  let weg = 0;
+  if (unten > window.innerHeight - rand) weg = unten - window.innerHeight + rand;
+  if (oben - weg < rand) weg = oben - rand;
+  if (Math.abs(weg) >= 1) window.scrollBy(0, weg);
+  document.dispatchEvent(new CustomEvent('trainer-belohnung', { detail: { anzahl: z.belohnungen, aufgabenNr, figur } }));
 }
 
 // ---------------------------------------------------------------- Ereignisse → Ablaufsteuerung → Effekte
@@ -163,8 +186,10 @@ async function start() {
   // erst zum MathLive-Element aufwerten, dann konfigurieren (sonst verdecken eigene Eigenschaften die API).
   customElements.upgrade(opFeld);
   richteEingabefeldEin(opFeld, { platzhalter: 'Äquivalenzumformung' });
-  richteEingabefeldEin(glFeld, { platzhalter: 'neue Gleichung' });
+  richteEingabefeldEin(glFeld, { platzhalter: 'umgeformte Gleichung' });
   richteEingabefeldEin(mengeFeld);
+  // 1.2.0: Lösungsmengen-Symbol mit Doppelstrich (\mathbb{L}) wie ℝ auf der Taste, gesetzt von MathLive
+  document.querySelector('.mengen-L').replaceChildren(statischeFormel('\\mathbb{L}='));
   for (const f of [opFeld, glFeld, mengeFeld]) fokus.registriere(f);
   // Enter (Entwurf): im Operationsfeld weiter zur Gleichung, sonst „Schritt prüfen“
   const enter = (f, aktion) => f.addEventListener('keydown', (e) => {

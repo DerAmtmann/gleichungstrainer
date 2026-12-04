@@ -65,7 +65,7 @@ test.describe('BF – Barrierefreiheit', () => {
       belohnung: document.getElementById('successReward').getAttribute('aria-live'),
     }));
     expect(m).toEqual({
-      lang: 'de', tastenOhneName: 0, felder: ['Äquivalenzumformung', 'neue Gleichung', 'Lösungsmenge'],
+      lang: 'de', tastenOhneName: 0, felder: ['Äquivalenzumformung', 'umgeformte Gleichung', 'Lösungsmenge'],
       aufgabe: 'minus 3 Klammer auf 2 x minus 5 Klammer zu gleich 1 durch 2 x', rolle: 'img',
       formelnBedienbar: 0, feedback: 'status', belohnung: 'polite',
     });

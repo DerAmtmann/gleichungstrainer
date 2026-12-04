@@ -41,6 +41,14 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 
 /* 3. Operationsfeld rechts im Verlauf (Original: contenteditable #operation in .opwrap) */
 .opwrap math-field.mathfield{min-width:0}
+/* 1.2.0: Die Verlaufszeile schneidet überstehende Inhalte ab (Original: overflow-y:hidden, overflow-x:auto).
+   Der Fokusrahmen des Operationsfelds (bis 3 px + 2 px Abstand) lag deshalb oben, rechts und unten
+   außerhalb und war nur links sichtbar. Die Eingabezeile erhält 5 px Innenabstand; gleich große negative
+   Außenabstände halten Lage und Breite aller Elemente unverändert (unten bleiben die 10 px des Originals). */
+.historyline.eingabezeile{padding:5px;margin:-5px -5px 5px -5px !important}
+/* 1.2.0: „✓ gelöst“ entfällt auf Wunsch des Auftraggebers. Der Platz bleibt unsichtbar in denselben Maßen
+   belegt (nur CSS, nicht im Text und nicht für Bildschirmleser), sonst wackelt die Seite in WebKit. */
+.loesungs-platzhalter::before{content:"✓ gelöst";visibility:hidden}
 
 /* 4. Neue Taste Wurzel und Mengen-Tasten (Tastaturvorgabe), Optik der Originaltasten */
 .key-root{white-space:nowrap;font-family:"Cambria Math","Times New Roman",serif}

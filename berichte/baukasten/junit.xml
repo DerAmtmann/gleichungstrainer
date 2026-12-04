@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="AB01 Baukastenmodule importieren nur aus src/baukasten/" time="0.015442" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
-	<testcase name="AB02 zahlen/, latex/, zufall/ ohne Browserabhängigkeit" time="0.005887" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
-	<testcase name="AB03 index.js erreicht jedes Modul und lädt in Node.js" time="0.022788" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
-	<testcase name="AB04 keine Kopien von Baukastenmodulen außerhalb von src/baukasten/" time="0.020195" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
+	<testcase name="AB01 Baukastenmodule importieren nur aus src/baukasten/" time="0.020877" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
+	<testcase name="AB02 zahlen/, latex/, zufall/ ohne Browserabhängigkeit" time="0.006125" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
+	<testcase name="AB03 index.js erreicht jedes Modul und lädt in Node.js" time="0.023892" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
+	<testcase name="AB04 keine Kopien von Baukastenmodulen außerhalb von src/baukasten/" time="0.018813" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\baukasten\abhaengigkeiten.test.mjs"/>
 	<!-- tests 4 -->
 	<!-- suites 0 -->
 	<!-- pass 4 -->
@@ -11,5 +11,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 281.081 -->
+	<!-- duration_ms 308.0173 -->
 </testsuites>
