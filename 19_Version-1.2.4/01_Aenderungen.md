@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 |
 | Anlass | Hinweis des Auftraggebers: Die Wurzeltaste der virtuellen Tastatur sah aus wie ein Wurzelzeichen, gefolgt von einem leeren Kästchen mit Überstrich. Gesucht war eine bessere Lösung mit MathLive oder LaTeX. |
 | Grundlage | Version 1.2.3 (Markierung `v1.2.3`) |
-| Status | **Abnahme offen** |
+| Status | **Abgenommen als 1.2.4 am 2026-12-04**, siehe `02_Abnahme_1.2.4.md` |
 
 ## Ursache
 Die Beschriftung bestand bisher aus HTML-Ersatzzeichen (`src/tastatur/belegung.js`):
