@@ -59,7 +59,7 @@ class Leser {
         let vorher = faktoren[faktoren.length - 1].faktor;
         while (vorher.art === 'vorzeichen') vorher = vorher.operand;
         // 2\frac12 wäre als Produkt 2·½ = 1 zu lesen, Schüler meinen aber meist die gemischte Zahl 2½.
-        // Diese Mehrdeutigkeit wird nicht still aufgelöst (offene Entwurfsentscheidung, Pflichtenheft-Nachtrag).
+        // Diese Mehrdeutigkeit wird nicht still aufgelöst; gemischte Zahlen entfallen (Entscheidung des Auftraggebers 2026-12-04).
         if (t.t === 'bruch' && vorher.art === 'zahl') {
           throw fehler(CODES.UNVOLLSTAENDIG, 'gemischte_zahl_mehrdeutig');
         }

@@ -81,7 +81,7 @@ Die Modelle K01 und T02 haben Vorrang vor O01. Beispiel: Bei 3x+5=8 → 8x=8 ist
 | Rundung | in Phase 8 nie angenommen; die eng begrenzte Ausnahme beim abschließenden Isolieren folgt in Phase 9 (M8). Rundung mit T bleibt abgelehnt (3x=1 → T → x=0,33: O02) | Pflichtenheft „nicht als T-Schlupfloch“; Katalogbeispiel |
 | Ungekürzter Endbruch | x=4/6 nach ÷6 ist ein exakt richtiger Schritt (P01); Hinweis B05 und Abschluss folgen in Phase 9 | Katalog B05 „akzeptiert, offen“ |
 | O02 und T06 | gleichbedeutend im Katalog; verwendet wird O02, T06 bleibt als Text erhalten | Katalog |
-| Gemischte Zahl `2\frac12` | **vorläufig weiter E03** („unvollständig“). Befund: Die Originaldatei hatte eine eigene Taste für gemischte Zahlen und las 2 ½ als 2 + ½. Die neueste Tastaturvorgabe streicht diese Taste („nicht mehr benötigt“). Physisch eingetippt bleibt `2\frac12` mehrdeutig. | Auftraggeber hat Phase 8 ohne Entscheidung freigegeben; Empfehlung beibehalten, Änderung jederzeit mit einer Zeile möglich |
+| Gemischte Zahl `2\frac12` | **E03** („unvollständig“), **endgültig: Entscheidung des Auftraggebers 2026-12-04, gemischte Zahlen entfallen** (viele Schüler verwirrt). Bis dahin vorläufig. Befund: Die Originaldatei hatte eine eigene Taste für gemischte Zahlen und las 2 ½ als 2 + ½. Die neueste Tastaturvorgabe streicht diese Taste („nicht mehr benötigt“). Physisch eingetippt bleibt `2\frac12` mehrdeutig. | Auftraggeber hat Phase 8 ohne Entscheidung freigegeben; Empfehlung beibehalten, Änderung jederzeit mit einer Zeile möglich |
 
 ## Kritische Prüfung der Referenzdatei (§27)
 Übernommen wurden:

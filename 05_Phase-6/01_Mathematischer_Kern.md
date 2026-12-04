@@ -50,7 +50,7 @@ Bei Operationen zusätzlich: leer → E01, kein Rechenzeichen → O03, Faktor mi
 ## Entscheidungen, die NICHT als Nutzerfreigabe gelten
 | Punkt | Umsetzung jetzt | Begründung |
 |---|---|---|
-| Gemischte Zahl `2\frac12` (physisch eingebbar) | abgelehnt als unvollständig (E03, `gemischte_zahl_mehrdeutig`); `2\cdot\frac12` ist eindeutig zulässig | Pflichtenheft-Nachtrag führt den Umgang als offene Entscheidung; still als Produkt 2·½ = 1 zu lesen, wäre für Schüler irreführend |
+| Gemischte Zahl `2\frac12` (physisch eingebbar) | abgelehnt als unvollständig (E03, `gemischte_zahl_mehrdeutig`); `2\cdot\frac12` ist eindeutig zulässig | Entscheidung des Auftraggebers 2026-12-04: gemischte Zahlen entfallen, Ablehnung bleibt endgültig; still als Produkt 2·½ = 1 zu lesen, wäre für Schüler irreführend |
 | Linearität strukturell | `(x−x)(x+1)` → E06, `\frac{2}{x−x+1}` → E07 | Original §13/§15.3: keine Produkte variabler Terme, keine Division durch variablenhaltige Terme |
 | Potenzen auch mit Zahlen (`2^3`) | E06 | Katalog E06 „Potenz/Wurzel nicht zulässig“ |
 | Eckige Klammern `[ ]` | wie runde Klammern | mathematisch eindeutig; Tastatur hat sie nicht, physisch möglich |

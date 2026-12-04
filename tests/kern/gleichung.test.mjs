@@ -227,7 +227,7 @@ describe('Unzulässige Eingaben', () => {
     assert.equal(gFehler(L`\alpha=1`), 'E03', 'unbekannter Befehl');
     assert.equal(gFehler('x=1;'), 'E03');
   });
-  test('F09 gemischte Zahl 2\\frac12 wird nicht still als Produkt gelesen (offene Entwurfsentscheidung)', () => {
+  test('F09 gemischte Zahl 2\\frac12 wird nicht still als Produkt gelesen (gemischte Zahlen entfallen, Auftraggeber 2026-12-04)', () => {
     const r = pruefeGleichung(L`x=2\frac{1}{2}`, 'x');
     assert.equal(r.fehler.code, 'E03');
     assert.equal(r.fehler.detail, 'gemischte_zahl_mehrdeutig');
