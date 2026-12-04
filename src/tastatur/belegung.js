@@ -23,7 +23,7 @@ export const OPERATORBLOCK = Object.freeze([
   ['𝑧', { einfuegen: 'z' }, 'z', 'variable-key'],
   ['T', { sonder: 'termumformung' }, 'Termumformung', 'term-key'],
   ['ℝ', { einfuegen: '\\mathbb{R}' }, 'Reelle Zahlen', 'set-key'],
-  ['⚡', { einfuegen: '\\varnothing' }, 'Leere Menge', 'set-key'],
+  ['∅', { einfuegen: '\\varnothing' }, 'Leere Menge', 'set-key'], // 1.2.3: ∅ statt ⚡ (Auftraggeber 2026-12-04)
   ['=', { einfuegen: '=' }, 'gleich', 'equals-key'],
 ]);
 

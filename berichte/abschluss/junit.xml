@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testsuite name="Sichtbare Endform (§17)" time="0.014996" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T17:29:18.033Z" hostname="ASB-NB-R011">
-		<testcase name="vollständig gelöst: ganze Zahl, Dezimalzahl, gekürzter Bruch, beide Seiten" time="0.005039" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="B05 ungekürzt, B06 Bruch mit ganzem Wert" time="0.003943" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="L02 Zahlenseite nicht vereinfacht, L01 Variablenseite nicht isoliert" time="0.002760" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="offen ohne Hinweis, Aussage → Lösungsmenge" time="0.000850" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+	<testsuite name="Sichtbare Endform (§17)" time="0.005433" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T18:16:27.797Z" hostname="ASB-NB-R011">
+		<testcase name="vollständig gelöst: ganze Zahl, Dezimalzahl, gekürzter Bruch, beide Seiten" time="0.002961" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="B05 ungekürzt, B06 Bruch mit ganzem Wert" time="0.000368" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="L02 Zahlenseite nicht vereinfacht, L01 Variablenseite nicht isoliert" time="0.000741" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="offen ohne Hinweis, Aussage → Lösungsmenge" time="0.000353" classname="Sichtbare Endform (§17)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
 	</testsuite>
-	<testsuite name="Abschluss im Lösungsweg (Katalog)" time="0.009605" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-04T17:29:18.048Z" hostname="ASB-NB-R011">
-		<testcase name="6x=4 → ÷6 → x=4/6: richtig, Hinweis B05, Aufgabe offen; danach T → x=2/3: P03 mit Belohnung" time="0.002677" classname="Abschluss im Lösungsweg (Katalog)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="6x=4 → ÷6 → x=2/3 direkt: P03" time="0.000764" classname="Abschluss im Lösungsweg (Katalog)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="x=6/3 → B06, x=2+3 → L02, 1x=5 → L01 – jeweils Schritt übernommen, Aufgabe offen" time="0.005526" classname="Abschluss im Lösungsweg (Katalog)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+	<testsuite name="Abschluss im Lösungsweg (Katalog)" time="0.002517" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-04T18:16:27.808Z" hostname="ASB-NB-R011">
+		<testcase name="6x=4 → ÷6 → x=4/6: richtig, Hinweis B05, Aufgabe offen; danach T → x=2/3: P03 mit Belohnung" time="0.001417" classname="Abschluss im Lösungsweg (Katalog)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="6x=4 → ÷6 → x=2/3 direkt: P03" time="0.000258" classname="Abschluss im Lösungsweg (Katalog)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="x=6/3 → B06, x=2+3 → L02, 1x=5 → L01 – jeweils Schritt übernommen, Aufgabe offen" time="0.000592" classname="Abschluss im Lösungsweg (Katalog)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
 	</testsuite>
-	<testsuite name="Zulässige Rundung (§8.1)" time="0.039535" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T17:29:18.024Z" hostname="ASB-NB-R011">
-		<testcase name="nicht abbrechende Lösung korrekt auf zwei Stellen gerundet → P04, exakter Wert gespeichert, Anzeige ≈" time="0.010542" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="falsch gerundet → Z03 (abgeschnitten, eine/drei Stellen); weit daneben → Rechenart" time="0.002641" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="abbrechende Lösung muss exakt angegeben werden (keine Rundung, §8.1)" time="0.004069" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="kein Rundungsschlupfloch: T, Zwischenschritte, nicht isolierte Gleichungen" time="0.003712" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+	<testsuite name="Zulässige Rundung (§8.1)" time="0.005997" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T18:16:27.806Z" hostname="ASB-NB-R011">
+		<testcase name="nicht abbrechende Lösung korrekt auf zwei Stellen gerundet → P04, exakter Wert gespeichert, Anzeige ≈" time="0.001846" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="falsch gerundet → Z03 (abgeschnitten, eine/drei Stellen); weit daneben → Rechenart" time="0.002081" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="abbrechende Lösung muss exakt angegeben werden (keine Rundung, §8.1)" time="0.000544" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="kein Rundungsschlupfloch: T, Zwischenschritte, nicht isolierte Gleichungen" time="0.001159" classname="Zulässige Rundung (§8.1)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
 	</testsuite>
-	<testsuite name="Unlösbare und allgemeingültige Gleichungen (§18)" time="0.005817" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T17:29:18.064Z" hostname="ASB-NB-R011">
-		<testcase name="unlösbar: Aussage wird übernommen, kein Abschluss, keine Belohnung; ℝ falsch (L04, korrigierbar), ∅ richtig (P05)" time="0.001565" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="allgemeingültig: ∅ falsch, ℝ richtig (P06)" time="0.000494" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="weitere Umformungen der Aussage bleiben möglich (0=2 nach 5=7)" time="0.000364" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
-		<testcase name="L03 zu früh, L05 ungültige Symbole (auch ∞ ist kein Ersatz für ℝ)" time="0.003031" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+	<testsuite name="Unlösbare und allgemeingültige Gleichungen (§18)" time="0.001909" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-04T18:16:27.811Z" hostname="ASB-NB-R011">
+		<testcase name="unlösbar: Aussage wird übernommen, kein Abschluss, keine Belohnung; ℝ falsch (L04, korrigierbar), ∅ richtig (P05)" time="0.000487" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="allgemeingültig: ∅ falsch, ℝ richtig (P06)" time="0.000185" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="weitere Umformungen der Aussage bleiben möglich (0=2 nach 5=7)" time="0.000184" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
+		<testcase name="L03 zu früh, L05 ungültige Symbole (auch ∞ ist kein Ersatz für ℝ)" time="0.000907" classname="Unlösbare und allgemeingültige Gleichungen (§18)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\abschluss.test.mjs"/>
 	</testsuite>
-	<testcase name="Level 1: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.342102" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
-	<testcase name="Level 2: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.252030" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
-	<testcase name="Level 3: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.380738" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
-	<testcase name="Level 4: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="1.665011" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
-	<testcase name="Level 5: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.553331" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
-	<testcase name="Bericht schreiben" time="0.006554" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
+	<testcase name="Level 1: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.185658" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
+	<testcase name="Level 2: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.122481" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
+	<testcase name="Level 3: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.140253" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
+	<testcase name="Level 4: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="1.323368" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
+	<testcase name="Level 5: Abschluss aller eindeutigen Aufgaben (2000 erzeugt)" time="0.559033" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
+	<testcase name="Bericht schreiben" time="0.007208" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\abschluss\zufall.test.mjs"/>
 	<!-- tests 21 -->
 	<!-- suites 4 -->
 	<!-- pass 21 -->
@@ -36,5 +36,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 3730.0253 -->
+	<!-- duration_ms 2667.8772 -->
 </testsuites>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="SP01 Vorlesetexte für typische Formeln des Trainers" time="0.000977" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\barrierefreiheit\sprechtext.test.mjs"/>
-	<testcase name="SP02 kein LaTeX-Rest (Backslash, Klammern { }) im Vorlesetext" time="0.000301" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\barrierefreiheit\sprechtext.test.mjs"/>
+	<testcase name="SP01 Vorlesetexte für typische Formeln des Trainers" time="0.000909" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\barrierefreiheit\sprechtext.test.mjs"/>
+	<testcase name="SP02 kein LaTeX-Rest (Backslash, Klammern { }) im Vorlesetext" time="0.000327" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\barrierefreiheit\sprechtext.test.mjs"/>
 	<!-- tests 2 -->
 	<!-- suites 0 -->
 	<!-- pass 2 -->
@@ -9,5 +9,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 236.5208 -->
+	<!-- duration_ms 227.5671 -->
 </testsuites>

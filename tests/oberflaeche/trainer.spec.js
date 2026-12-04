@@ -11,6 +11,9 @@ test.describe('O – Trainer-Oberfläche', () => {
     expect(namen).toEqual(['7', '8', '9', '4', '5', '6', '1', '2', '3', 'Rücktaste', '0', 'Komma',
       'plus', 'minus', 'mal', 'geteilt', 'Klammer auf', 'Klammer zu', 'Bruch', 'Wurzel', 'x', 'y', 'z', 'Termumformung',
       'Reelle Zahlen', 'Leere Menge', 'gleich']);
+    // 1.2.3: Taste „Leere Menge“ beschriftet mit ∅ statt ⚡; der Blitz kommt nirgends mehr vor (auch nicht in der Kurzanleitung)
+    await expect(page.locator('#mathKeypad .mathkey[aria-label="Leere Menge"]')).toHaveText('∅');
+    expect(await page.evaluate(() => document.body.innerText.includes('⚡'))).toBe(false);
     // Originalwerte aus dem Original-CSS
     const stil = await page.evaluate(() => {
       const g = (s, p) => getComputedStyle(document.querySelector(s))[p];
@@ -103,7 +106,7 @@ test.describe('O – Trainer-Oberfläche', () => {
     await expect(page.locator('.historyline').first().locator('.usedop')).toContainText('T');
   });
 
-  test('O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ (⚡) richtig', async ({ trainer: t, page }) => {
+  test('O06 Unlösbare Gleichung: Lösungsmengenfeld erscheint, ℝ falsch, ∅ richtig', async ({ trainer: t, page }) => {
     await t.aufgabe('3x+5=3x+7');
     await expect(page.locator('#mengenZeile')).toBeHidden();
     await t.feld('operation'); await t.drücke('minus', '3', 'x');
