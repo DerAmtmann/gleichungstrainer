@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 |
 | Anlass | Beobachtung bei der Geräteprüfung (Lauf 36), Entscheidung des Auftraggebers „Ja, Farbe zeigen“ |
 | Grundlage | Version 1.2.1 (Markierung `v1.2.1`) |
-| Status | Kandidat, **Abnahme durch den Auftraggeber steht aus** |
+| Status | **Abgenommen als 1.2.2 am 2026-12-04**, siehe `02_Abnahme_1.2.2.md` |
 
 ## Befund
 - Der ausgewählte Kreis der Hintergrundfarbe war schwarz gefüllt, mit Ring, statt in seiner Farbe.
