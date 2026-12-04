@@ -111,6 +111,21 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
   - Seitdem bedient das Skript alles per Tipp wie die regulären Gerätetests.
 - **Grenzen:** Die Sprachausgabe von TalkBack und die TalkBack-Gesten sind nicht geprüft.
 
+### Versuch mit eingeschaltetem TalkBack (2026-12-04, mit Zustimmung des Auftraggebers)
+- **Einschalten:** Samsung TalkBack 13.1 wurde per adb eingeschaltet (`enabled_accessibility_services`, `accessibility_enabled`). TalkBack war danach gebunden und sprach.
+- **Sprachausgabe:** Die Sprachausgabe (Samsung TTS, Deutsch) schreibt den gesprochenen Text nur als Prüfsumme ins Systemprotokoll. Mitlesen ist so nicht möglich.
+- **Bedienung:** Per Kabel erzeugte Eingaben erreichen TalkBack nicht:
+  - Wischgesten (`input swipe`) gehen direkt an Chrome, die Seite scrollt nur.
+  - Die Tastenkombination Alt + Pfeil rechts (`input keycombination`) bewirkt nichts.
+  - Android reicht nachgebildete Eingaben am Eingabefilter der Bedienungshilfen vorbei.
+- **Ergebnis:** Die echte TalkBack-Bedienung ist ohne gerootetes Gerät nicht automatisierbar. Es bleibt bei der Prüfung des Bedienungshilfen-Baums (Lauf 36), aus dem TalkBack seine Ansagen bildet.
+- **Ausschalten:** Danach wurde TalkBack ausgeschaltet. Der Ausgangszustand ist wiederhergestellt und geprüft: `enabled_accessibility_services` null, `accessibility_enabled` 0, `touch_exploration_enabled` 0, kein Dienst gebunden.
+
+### Beobachtung (kein Gerätebefund): ausgewählter Farbkreis schwarz
+- **Befund:** Der ausgewählte Hintergrund-Farbkreis erscheint schwarz gefüllt mit Ring statt in seiner Farbe.
+- **Ursache:** Das Original-CSS enthält die allgemeine Regel `button.active{background:#171717}`. Sie ist spezifischer als `.bg-swatch{background:var(--swatch)}`.
+- **Geltungsbereich:** Das Verhalten ist identisch mit der Originaldatei und tritt auf allen Geräten auf. Es wurde nicht verändert, weil das Originaldesign zu bewahren ist.
+
 ## Lauf 23 – Fingertest auf dem iPad (2026-12-03)
 **Verfahren:**
 - Der Auftraggeber tippt auf dem iPad 8 (iPadOS 18.6.2) mit dem Finger eine vorgegebene Folge, und zwar in der normal geöffneten Trainerseite.
