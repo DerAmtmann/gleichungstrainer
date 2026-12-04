@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 |
 | Anlass | Fünf Änderungswünsche und Anmerkungen des Auftraggebers zum Layout (Nachricht vom 2026-12-04) |
 | Grundlage | Version 1.1.0 (Markierung `v1.1.0`) |
-| Status | Kandidat, **Abnahme durch den Auftraggeber steht aus** |
+| Status | **Abgenommen als 1.2.0 am 2026-12-04**, siehe `02_Abnahme_1.2.0.md` |
 
 ## Die fünf Punkte
 
