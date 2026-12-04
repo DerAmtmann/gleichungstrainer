@@ -21,5 +21,11 @@
 2. **Bildschirmleser** (VoiceOver, TalkBack) sind weiterhin ungeprüft.
 3. Die Einschränkungen der früheren Abnahmen gelten fort, soweit Nachträge sie nicht aufgehoben haben.
 
+## Nachtrag 2026-12-04: reales iPad
+- **Lauf 31:** Version 1.2.1 in echtem Safari auf dem iPad 8, **19/19 bestanden**. Darin enthalten sind die Prüfpunkte zu 1.2.0 (Feldname, Fokusrahmen, 𝕃, Belohnung im Bild, kein „gelöst“) und zu 1.2.1 (−7 = 1x, „: 1“, −7 = x gelöst).
+- **Lauf 32:** Bildschirmleser-Grundlage (VoiceOver) auf demselben iPad, **15/15 bestanden**. Die gesprochene Ausgabe und die VoiceOver-Gesten selbst sind nicht prüfbar.
+- Einzelheiten stehen in `13_Phase-5/01_Reale_Geraete.md`.
+- Weiterhin offen: iPhone und Android-Telefon mit 1.2.1 sowie TalkBack.
+
 ## Nach der Abnahme
 Änderungen erscheinen nur noch als neue Version, mit Änderungsprotokoll (`12_Phase-13/04_Versionsuebersicht.md`) und voller Regression.

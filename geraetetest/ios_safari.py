@@ -51,6 +51,7 @@ def pruefe(name, ok, info=''):
 
 
 async def main():
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     # Bei mehreren angeschlossenen Geräten wählt GERAET (z. B. „iPad“ oder „iPhone“) die Geräteklasse.
     gesucht = os.environ.get('GERAET')
     lockdown = None
@@ -168,6 +169,46 @@ async def main():
                 z = await jsj("trainerTest.zustand()")
                 pruefe(f'G09.{lvl} Level {lvl} erzeugt Aufgabe', z['level'] == lvl and bool(z['latex']), z['latex'])
                 await bild(f'05-level-{lvl}', '#mathKeypad' if lvl == 5 else None)
+
+            # Version 1.2.0: Feldname, Platz für den Fokusrahmen in allen Leveln, 𝕃, Belohnung im Bild, kein „gelöst“
+            name = await jsj("[document.getElementById('nextEq').getAttribute('aria-label'), document.getElementById('nextEq').placeholder]")
+            pruefe('G11 Gleichungsfeld heißt „umgeformte Gleichung“ (Name und Platzhalter)', name[0] == 'umgeformte Gleichung' and '{umgeformte Gleichung}' in (name[1] or ''), repr(name))
+            abstaende = []
+            for lvl in range(1, 6):
+                await js(f"document.querySelector('button.lvl[data-level=\"{lvl}\"]').click();return 1")
+                await asyncio.sleep(0.6)
+                abstaende.append(await jsj("(()=>{const f=document.getElementById('operation'),z=f.closest('.historyline').getBoundingClientRect(),a=f.getBoundingClientRect();return Math.min(a.top-z.top,z.right-a.right,z.bottom-a.bottom,a.left-z.left)})()"))
+            pruefe('G12 Platz für den Fokusrahmen rundum (≥ 4 px), Level 1–5', all(a >= 4 for a in abstaende), f'kleinster Abstand je Level {abstaende}')
+            for aufgabe, ops, aussage, taste, code in [('3x+5=3x+7', ['minus', '3', 'x'], ['5', 'gleich', '7'], 'Leere Menge', 'P05'),
+                                                     ('2x+1=2x+1', ['minus', '2', 'x'], ['1', 'gleich', '1'], 'Reelle Zahlen', 'P06')]:
+                await js(f"trainerTest.setzeAufgabe('{aufgabe}','x');window.scrollTo(0,0);return 1")
+                await asyncio.sleep(0.5)
+                tasten = ''.join(f"__h.taste('{t}');" for t in ops)
+                tasten2 = ''.join(f"__h.taste('{t}');" for t in aussage)
+                await js(f"__h.feld('operation');{tasten}__h.feld('nextEq');{tasten2}document.getElementById('check').click();return 1")
+                await asyncio.sleep(1)
+                L = await jsj("(document.querySelector('.mengen-L math-field')||{}).value||null")
+                await js(f"__h.feld('menge');__h.taste('{taste}');document.getElementById('check').click();return 1")
+                await warte_auf("__h.sichtbar('#successReward')", 5)
+                await asyncio.sleep(0.6)
+                z = await jsj("trainerTest.zustand()")
+                imBild = await jsj("(()=>{const r=document.querySelector('#successReward .reward-figure').getBoundingClientRect();return r.bottom>0&&r.top<innerHeight})()")
+                geloestText = await jsj("document.getElementById('task').innerText.includes('gelöst')")
+                pruefe(f'G13 {code}: 𝕃 als \\mathbb{{L}}, Belohnung im Bild, kein „gelöst“', L == '\\mathbb{L}=' and z['feedback'] == code and z['belohnungen'] == 1 and imBild and not geloestText,
+                       f"L {L!r}, Code {z['feedback']}, Belohnungen {z['belohnungen']}, im Bild {imBild}, „gelöst“ {geloestText}")
+                await bild(f'06-{code}', '#successReward')
+            # Version 1.2.1: −7=1x, Umformung :1, −7=x ist gelöst
+            await js("trainerTest.setzeAufgabe('-7-6x=-5x','x');window.scrollTo(0,0);return 1")
+            await asyncio.sleep(0.5)
+            await js("__h.feld('operation');__h.taste('plus');__h.taste('6');__h.taste('x');__h.feld('nextEq');__h.taste('minus');__h.taste('7');__h.taste('gleich');__h.taste('1');__h.taste('x');document.getElementById('check').click();return 1")
+            await asyncio.sleep(1)
+            z1 = await jsj("trainerTest.zustand()")
+            await js("__h.feld('operation');__h.taste('geteilt');__h.taste('1');__h.feld('nextEq');__h.taste('minus');__h.taste('7');__h.taste('gleich');__h.taste('x');document.getElementById('check').click();return 1")
+            await warte_auf("__h.sichtbar('#successReward')", 5)
+            z2 = await jsj("trainerTest.zustand()")
+            pruefe('G14 −7=1x, Umformung :1, −7=x wird als Lösung bestätigt (1.2.1)', z1['feedback'] == 'L01' and z2['feedback'] == 'P03' and z2['belohnungen'] == 1,
+                   f"nach +6x {z1['feedback']}, nach :1 {z2['feedback']}, Belohnungen {z2['belohnungen']}")
+            await bild('07-faktor-1', '#successReward')
 
             fehler = await jsj("window.__fehler")
             pruefe('G10 keine Seiten- oder Konsolenfehler', not fehler, '; '.join(fehler)[:300])

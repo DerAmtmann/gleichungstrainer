@@ -15,6 +15,8 @@ Stand: 2026-12-03. Geprüft wurde die abgenommene Version 1.0.0, Online-Fassung 
 | 21 | iPhone 13 mini (iPhone14,4) | iOS 27.2.1, Safari 27.2, 375 × 664 CSS-Pixel | **14/14 bestanden** | `berichte/lauf-21-iphone13mini/` |
 | 22 | iPad 8. Generation (iPad11,6) | iPadOS 18.6.2, Safari 18.6, 1080 × 740 CSS-Pixel | **14/14 bestanden** | `berichte/lauf-22-ipad8/` |
 | 26/27 | Samsung Galaxy S10 (SM-G973F) | Android 12, Chrome 158, 411 × 722 CSS-Pixel | **146 bestanden**, 2 fehlgeschlagen: der bekannte Laborbefund F07/F08 bei 0 ms, kein Trainerbefund; Trainer 32/32 | `berichte/lauf-27-android-s10/` |
+| 31 | iPad 8. Generation (iPad11,6), **Version 1.2.1** | iPadOS 18.6.2, Safari 18.6, 1080 × 740 CSS-Pixel | **19/19 bestanden** (G01–G14, inklusive der Prüfpunkte zu 1.2.0 und 1.2.1) | `berichte/lauf-31-ipad-1.2.1/` |
+| 32 | iPad 8. Generation (iPad11,6), **Version 1.2.1** | iPadOS 18.6.2, Safari 18.6 – Bedienungshilfen (VoiceOver-Grundlage) | **15/15 bestanden** (B01–B15) | `berichte/lauf-32-ipad-voiceover/` |
 | – | Samsung Galaxy A04s | – | **nicht prüfbar**: Das Gerät wird per Google Family Link beaufsichtigt, der Entwicklermodus ist deshalb gesperrt („Aktion nicht zulässig“). Die Sperre wurde bewusst nicht umgangen. | – |
 
 ### Prüfpunkte (`geraetetest/ios_safari.py`)
@@ -28,6 +30,11 @@ Stand: 2026-12-03. Geprüft wurde die abgenommene Version 1.0.0, Online-Fassung 
 8. **G08:** Die Bruchtaste fügt einen Bruch mit Platzhalter ein.
 9. **G09.1–5:** Alle fünf Level erzeugen Aufgaben.
 10. **G10:** Es treten keine Seiten- oder Konsolenfehler auf, gemessen ab dem Laden der Seite.
+11. Ab Lauf 31 (Version 1.2.x) zusätzlich:
+    - **G11:** Das Gleichungsfeld heißt „umgeformte Gleichung“ (Name und Platzhalter).
+    - **G12:** Das Umformungsfeld hat in allen fünf Leveln rundum mindestens 4 px Platz für den Fokusrahmen. Gemessen wurden 5 px.
+    - **G13:** Bei ∅ und ℝ steht 𝕃 als `\mathbb{L}`, die Belohnung ist im Bild, und „gelöst“ steht nicht mehr da.
+    - **G14:** Der Weg −7 = 1x, „: 1“, −7 = x wird als Lösung bestätigt.
 
 Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik. Die Emoji-Figuren und die Rücktaste 🔙 erscheinen in Apples Emoji-Darstellung.
 
@@ -43,7 +50,38 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
 - Der Phase-4.2-Punkt „echter iOS-Tipp“ ließ sich mit diesem Verfahren nicht klären. Inzwischen ist er für iPadOS durch den Fingertest geklärt, siehe Lauf 23.
 - **Bildschirmfotos auf dem iPad:** iPadOS 18.6.2 liefert für das Fensterfoto der Fernautomation „InternalError“. Deshalb wurden Elementfotos der ganzen Seite aufgenommen. Die Prüfungen betrifft das nicht.
 - **Ablauf von Lauf 21:** Er lief mit dem Prüfprogramm vor den Ergänzungen „Geräteauswahl (GERAET)“ und „Ausweichfoto“. Die Prüfschritte sind unverändert.
-- **Bildschirmleser:** VoiceOver wurde nicht geprüft.
+- **Bildschirmleser:** Bis Lauf 31 wurde VoiceOver nicht geprüft. Zu Lauf 32 siehe unten.
+
+## Lauf 32 – Bildschirmleser auf dem iPad (2026-12-04, Version 1.2.1)
+**Verfahren** (`geraetetest/ios_bedienungshilfen.py`):
+- Über den Web-Inspektor von Safari wird für jedes Element abgefragt, was WebKit auf dem Gerät für die Bedienungshilfen berechnet: Rolle, vorgelesener Name, ausgeblendet, Live-Bereich. Der Protokollbefehl dafür ist `DOM.getAccessibilityPropertiesForNode`.
+- Genau diese Daten erhält VoiceOver. Die Reihenfolge ist die Dokumentreihenfolge, also die Reihenfolge beim Wischen nach rechts.
+- Geprüft werden sechs Zustände: Start, falscher Schritt, richtiger Schritt, gelöst, Lösungsmenge und Ergebnis der Lösungsmenge. Alle Bäume liegen als `baum-*.json` im Bericht.
+
+**Ergebnis 15/15:**
+- **Tasten und Felder:**
+  - Alle 27 Tasten sind Schalter mit deutschem Namen, etwa „Rücktaste“, „Klammer auf“ und „Leere Menge“ für ⚡.
+  - Kein Schalter ist unbenannt.
+  - Die Eingabefelder heißen „Äquivalenzumformung“, „umgeformte Gleichung“ und „Lösungsmenge“.
+- **Aufgabe und Verlauf:**
+  - Die Aufgabe wird gesprochen, z. B. „3 x plus 5 gleich 11“, ebenso der Verlauf („minus 5“, „3 x gleich 6“).
+  - Es gibt keine LaTeX-Reste in vorgelesenen Namen.
+  - 𝕃 wird nicht doppelt vorgelesen.
+- **Ansagen im Live-Bereich:**
+  - Rückmeldungen stehen in einem Live-Bereich (`status`, höflich) und werden ohne Fokuswechsel angesagt, auch die Fehlermeldung.
+  - Die Lösung wird als Satz plus Formel „x gleich 2“ angesagt.
+  - Die Belohnung ist ein einziges Bild mit dem Namen „Belohnung für die gelöste Aufgabe“, keine Folge einzelner Emoji.
+
+**Grenzen:**
+- **Was nicht geprüft ist:**
+  - Die tatsächliche Sprachausgabe von VoiceOver, also Aussprache und Zeitpunkt der Ansagen.
+  - Die VoiceOver-Gesten (Wischen, Doppeltippen).
+  - Beides lässt sich vom Rechner aus nicht auslösen.
+- **Bedienungshilfen-Prüfung von Apple:** Sie würde VoiceOver-Fokuswechsel nachbilden, verlangt aber den Entwicklermodus am Gerät und einen Tunnel mit Administratorrechten. Deshalb wurde sie nicht benutzt.
+- **Geprüfte Seite:**
+  - Web-Inspektor-Sitzungen sind auf ferngesteuerten Seiten gesperrt, gemessen am 2026-12-04.
+  - Geprüft wurde deshalb ein bereits offener Safari-Tab mit dem Trainer. Er wurde neu geladen und zeigte damit Version 1.2.1.
+  - Andere Tabs blieben unberührt.
 
 ## Lauf 23 – Fingertest auf dem iPad (2026-12-03)
 **Verfahren:**
@@ -151,4 +189,8 @@ Der erste Lauf deckte Annahmen der Testumgebung auf, die nur in Emulationen zutr
    ```powershell
    $env:GERAET = "iPad"   # oder "iPhone"; entfällt bei nur einem Gerät
    C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_safari.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-geraet
+   ```
+4. Bildschirmleser-Prüfung. Voraussetzung ist ein Safari-Tab, der den Trainer bereits zeigt.
+   ```powershell
+   C:\Users\ASB-NB\iOS-Werkzeuge\Scripts\python.exe -I geraetetest\ios_bedienungshilfen.py https://deramtmann.github.io/gleichungstrainer/ berichte\lauf-NN-voiceover
    ```
