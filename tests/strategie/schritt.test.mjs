@@ -147,6 +147,24 @@ describe('Termumformungen T (§15.2)', () => {
     assert.equal(c('3x+5=8', '+0x', '3x+5=8'), 'O04');
     assert.equal(c('3x+5=8', L`\cdot\frac{2}{2}`, '3x+5=8'), 'O04');
   });
+  test('O05 (1.2.1): ·1 bzw. :1 entfernt den Faktor 1 – Fehlerbericht des Auftraggebers', () => {
+    // −7−6x=−5x  | +6x  →  −7=1x (Hinweis L01)  | :1  →  −7=x muss gelöst sein, nicht O04
+    let w = starteLoesungsweg({ latex: '-7-6x=-5x', variable: 'x' });
+    const s1 = versucheSchritt(w, '+6x', '-7=1x');
+    assert.equal(s1.ergebnis.code, 'L01');
+    w = s1.weg;
+    for (const op of [L`\div1`, ':1', L`\cdot1`, L`\div\left(1\right)`]) {
+      for (const folge of ['-7=x', 'x=-7']) {
+        const s2 = versucheSchritt(w, op, folge);
+        assert.equal(s2.ergebnis.code, 'P03', `${op} ${folge}`);
+        assert.equal(s2.ergebnis.belohnung, true);
+      }
+    }
+    // weiterhin abgelehnt: falsche Folgegleichung nach :1, und +0 auch bei sichtbarer Änderung
+    assert.notEqual(versucheSchritt(w, ':1', '7=x').ergebnis.code, 'P03');
+    assert.equal(c('-7=1x', '+0', '-7=x'), 'O04');
+    assert.equal(c('2=1x+3', ':1', '2=x+3'), 'P01');
+  });
   test('K01 Klammerfehler: Faktor vergessen, Vorzeichen, Minus-/Plusklammer, negativer Faktor', () => {
     assert.equal(c('-3(2x-4)=18', 'T', '-6x+12=18'), 'P02');
     assert.equal(c('-3(2x-4)=18', 'T', '-6x-12=18'), 'K01');

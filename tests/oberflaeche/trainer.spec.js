@@ -239,6 +239,19 @@ test.describe('V – Änderungen 1.2.0', () => {
     await expect(page.locator('#successReward .reward-figure')).toBeInViewport();
     await expect(t.feedback()).toBeInViewport();
   });
+  test('V07 (1.2.1) −7=1x, Umformung :1, −7=x wird als Lösung bestätigt (Fehlerbericht des Auftraggebers)', async ({ trainer: t, page }) => {
+    await t.aufgabe('-7-6x=-5x');
+    await t.feld('operation'); await t.drücke('plus', '6', 'x');
+    await t.feld('nextEq'); await t.drücke('minus', '7', 'gleich', '1', 'x');
+    await t.prüfen();
+    expect((await t.zustand()).feedback).toBe('L01');
+    await t.drücke('geteilt', '1');
+    await t.feld('nextEq'); await t.drücke('minus', '7', 'gleich', 'x');
+    await t.prüfen();
+    const z = await t.zustand();
+    expect([z.feedback, z.weg]).toEqual(['P03', 'abgeschlossen']);
+    await expect(page.locator('#successReward .reward-figure')).toBeInViewport();
+  });
 });
 
 test.describe('L – responsive Darstellung', () => {

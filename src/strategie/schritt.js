@@ -59,12 +59,18 @@ export function pruefeSchritt({ vorher, operation, folge, variable }) {
   const sL = schluessel(neu.links.ast), sR = schluessel(neu.rechts.ast);
   const aL = schluessel(alt.links.ast), aR = schluessel(alt.rechts.ast);
   if (sL === aL && sR === aR) return { ok: false, code: 'O04', detail: 'unveraendert', feld: 'gleichung' };
-  if (istNeutral(op)) return { ok: false, code: 'O04', detail: 'neutrale_operation', feld: 'operation' };
-
   const N = werteGl(neu);
   const soll = op.art === 'termumformung' ? werteGl(alt) : wendeAn(werteGl(alt), op);
   const direkt = N.links.gleich(soll.links) && N.rechts.gleich(soll.rechts);
   const vertauscht = N.links.gleich(soll.rechts) && N.rechts.gleich(soll.links);
+
+  // Neutrale Operation: +0 bleibt immer O04. ·1 und ÷1 sind dagegen der übliche Schulschritt, um den
+  // Faktor 1 zu entfernen (−7=1x  | :1  →  −7=x). Ist die Folgegleichung sichtbar verändert und
+  // wertgleich, wird der Schritt angenommen (Fehlerbericht des Auftraggebers 2026-12-04, Version 1.2.1).
+  if (istNeutral(op)) {
+    const multiplikativ = op.art === 'multiplikation' || op.art === 'division';
+    if (!(multiplikativ && (direkt || vertauscht))) return { ok: false, code: 'O04', detail: 'neutrale_operation', feld: 'operation' };
+  }
 
   if (direkt || vertauscht) {
     return {
