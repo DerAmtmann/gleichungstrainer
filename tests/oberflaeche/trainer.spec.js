@@ -252,6 +252,22 @@ test.describe('V – Änderungen 1.2.0', () => {
     expect([z.feedback, z.weg]).toEqual(['P03', 'abgeschlossen']);
     await expect(page.locator('#successReward .reward-figure')).toBeInViewport();
   });
+  test('V08 (1.2.2) ausgewählter Hintergrund-Farbkreis zeigt seine Farbe und den Ring', async ({ trainer: t, page }) => {
+    const farben = async () => page.evaluate(() => [...document.querySelectorAll('.bg-swatch')].map((b) => {
+      const s = getComputedStyle(b);
+      const soll = document.createElement('div'); soll.style.color = b.dataset.bg; document.body.append(soll);
+      const erwartet = getComputedStyle(soll).color; soll.remove();
+      return { aktiv: b.classList.contains('active'), farbe: s.backgroundColor, erwartet, ring: s.outlineStyle };
+    }));
+    for (const nr of [0, 3]) {
+      await t.klick(page.locator('.bg-swatch').nth(nr));
+      const f = await farben();
+      for (const k of f) expect(k.farbe).toBe(k.erwartet);
+      expect(f.filter((k) => k.aktiv).length).toBe(1);
+      expect(f[nr].aktiv).toBe(true);
+      expect(f[nr].ring).not.toBe('none');
+    }
+  });
 });
 
 test.describe('L – responsive Darstellung', () => {

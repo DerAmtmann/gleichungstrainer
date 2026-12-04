@@ -124,7 +124,8 @@ Die Bildschirmfotos zeigen Design, Tastatur und Belohnung in der Original-Optik.
 ### Beobachtung (kein Gerätebefund): ausgewählter Farbkreis schwarz
 - **Befund:** Der ausgewählte Hintergrund-Farbkreis erscheint schwarz gefüllt mit Ring statt in seiner Farbe.
 - **Ursache:** Das Original-CSS enthält die allgemeine Regel `button.active{background:#171717}`. Sie ist spezifischer als `.bg-swatch{background:var(--swatch)}`.
-- **Geltungsbereich:** Das Verhalten ist identisch mit der Originaldatei und tritt auf allen Geräten auf. Es wurde nicht verändert, weil das Originaldesign zu bewahren ist.
+- **Geltungsbereich:** Das Verhalten ist identisch mit der Originaldatei und tritt auf allen Geräten auf.
+- **Nachtrag:** Auf Entscheidung des Auftraggebers zeigt der Kreis ab Version 1.2.2 seine Farbe, siehe `17_Version-1.2.2/01_Aenderungen.md`.
 
 ## Lauf 23 – Fingertest auf dem iPad (2026-12-03)
 **Verfahren:**

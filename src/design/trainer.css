@@ -81,6 +81,10 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
       b) Bei „Bewegung reduzieren“ im System: Einblendung der Belohnung wie im Original (reward-pop),
          danach ruhig – kein endloses Schweben/Funkeln (WCAG 2.2.2). Ohne diese Einstellung unverändert. */
 .background-choice-hint,.keypad-title{color:#616161}
+/* 1.2.2: Der ausgewählte Hintergrund-Farbkreis zeigt seine Farbe (Wunsch des Auftraggebers 2026-12-04).
+   Im Original färbt die allgemeine Regel button.active{background:#171717} auch ihn schwarz, weil sie
+   spezifischer ist als .bg-swatch{background:var(--swatch)}. Markiert bleibt er durch den Ring (.bg-swatch.active). */
+.bg-swatch.active{background:var(--swatch);border-color:rgba(0,0,0,.18)}
 @media (prefers-reduced-motion: reduce){
   .reward-figure,.reward-star{animation:none}
 }
