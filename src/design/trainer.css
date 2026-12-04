@@ -49,6 +49,13 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 /* 1.2.0: „✓ gelöst“ entfällt auf Wunsch des Auftraggebers. Der Platz bleibt unsichtbar in denselben Maßen
    belegt (nur CSS, nicht im Text und nicht für Bildschirmleser), sonst wackelt die Seite in WebKit. */
 .loesungs-platzhalter::before{content:"✓ gelöst";visibility:hidden}
+/* 1.2.6: Der Platzhalter steht in der Textspalte (wie früher „✓ gelöst“ hinter dem Strich). In der 18 px
+   breiten Strichspalte brach er auf schmalen Bildschirmen zeichenweise um und machte die letzte Zeile
+   über 200 px hoch: großer Abstand über und unter der fertigen Gleichung (Meldung des Auftraggebers). */
+.loesungs-platzhalter{grid-column:2}
+/* 1.2.6: Häkchen auch nach der fertigen Gleichung, in derselben Form wie nach jedem angenommenen Schritt
+   (Original-CSS .historyline:not(:last-child) .history-equation:after) – Wunsch des Auftraggebers */
+.historyline.geloest .history-equation:after{content:"✓";color:#188344;font:700 20px Arial,sans-serif;margin-left:12px}
 
 /* 4. Neue Taste Wurzel und Mengen-Tasten (Tastaturvorgabe), Optik der Originaltasten */
 .key-root{white-space:nowrap;font-family:"Cambria Math","Times New Roman",serif}
@@ -87,6 +94,10 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
    Im Original färbt die allgemeine Regel button.active{background:#171717} auch ihn schwarz, weil sie
    spezifischer ist als .bg-swatch{background:var(--swatch)}. Markiert bleibt er durch den Ring (.bg-swatch.active). */
 .bg-swatch.active{background:var(--swatch);border-color:rgba(0,0,0,.18)}
+/* 1.2.6: Urheberrechtsvermerk und MathLive-Lizenzhinweis (Wunsch des Auftraggebers 2026-12-04),
+   klein und unauffällig unter dem Arbeitsblatt; Grau #616161 wie die Hinweistexte (WCAG AA) */
+.rechtehinweis{margin-top:18px;color:#616161;font-size:12px;line-height:1.45}
+.rechtehinweis p{margin:2px 0}
 @media (prefers-reduced-motion: reduce){
   .reward-figure,.reward-star{animation:none}
 }

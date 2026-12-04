@@ -52,6 +52,7 @@ function zeileHtml(i, schritt, letzte) {
     halter.className = 'usedop loesungs-platzhalter';
     halter.setAttribute('aria-hidden', 'true');
     rechts.append(halter);
+    line.classList.add('geloest'); // 1.2.6: Häkchen nach der fertigen Gleichung (trainer.css)
     line.append(ewrap, rechts);
     return line;
   }

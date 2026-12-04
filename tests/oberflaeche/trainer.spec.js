@@ -283,6 +283,47 @@ test.describe('V – Änderungen 1.2.0', () => {
       expect(f[nr].ring).not.toBe('none');
     }
   });
+
+  test('V10 (1.2.6) nach dem Lösen: letzte Zeile ohne Leerraum, Häkchen nach der fertigen Gleichung (Meldung des Auftraggebers)', async ({ trainer: t, page }) => {
+    test.setTimeout(90_000); // drei Bildschirmbreiten, je ein vollständiger Lösungsweg
+    for (const breite of [620, 390, 1280]) {
+      await page.setViewportSize({ width: breite, height: 900 });
+      await t.aufgabe('-18=-4x');
+      await t.feld('operation'); await t.drücke('geteilt', 'minus', '4');
+      await t.feld('nextEq'); await t.drücke('4', 'Komma', '5', 'gleich', 'x');
+      await t.prüfen();
+      expect((await t.zustand()).feedback).toBe('P03');
+      const m = await page.evaluate(() => {
+        const z = [...document.querySelectorAll('.historyline')];
+        const h = (e) => e.getBoundingClientRect().height;
+        const haken = (e) => getComputedStyle(e.querySelector('.history-equation'), '::after').content;
+        return { erste: h(z[0]), letzte: h(z[1]), geloest: z[1].classList.contains('geloest'), haken: [haken(z[0]), haken(z[1])],
+          abstand: document.getElementById('successReward').getBoundingClientRect().top - z[1].getBoundingClientRect().bottom };
+      });
+      // vorher bei 620 px: letzte Zeile 207 px (Platzhalter in der 18-px-Strichspalte zeichenweise umbrochen)
+      expect(m.letzte, `Breite ${breite}`).toBeLessThanOrEqual(m.erste + 2);
+      expect(m.abstand, `Breite ${breite}`).toBeLessThan(40);
+      expect(m.geloest).toBe(true);
+      expect(m.haken).toEqual(['"✓"', '"✓"']);
+    }
+  });
+
+  test('V09 (1.2.6) Urheberrechtsvermerk und MathLive-Hinweis; gebündelte Fassung verkleinert, ohne Kommentare', async ({ trainer: t, page, trainerPfad }) => {
+    const fuss = page.locator('footer.rechtehinweis');
+    await expect(fuss).toBeVisible();
+    await expect(fuss).toContainText('© 2026 Dennier Eigenverlag');
+    await expect(fuss).toContainText('Kopieren, Verändern und Weitergeben des Programmcodes nicht gestattet');
+    await expect(fuss).toContainText('MathLive © Arno Gourdol (MIT-Lizenz)');
+    expect(await fuss.evaluate((f) => getComputedStyle(f).color)).toBe('rgb(97, 97, 97)');
+    if (trainerPfad === '/trainer/') return;
+    const html = await (await page.request.get(trainerPfad)).text();
+    const skript = html.slice(html.indexOf('<script type="module">') + 22, html.lastIndexOf('</script>')).trim();
+    expect(skript.startsWith('/*! Gleichungstrainer © 2026 Dennier Eigenverlag.')).toBe(true);
+    expect(skript.split('\n').length).toBeLessThan(10);                        // verkleinert
+    expect(html).not.toMatch(/Phase 1[0-3]|Auftraggeber|Original §/);         // keine Entwicklungskommentare
+    expect(html).toContain('<!-- © 2026 Dennier Eigenverlag. Alle Rechte vorbehalten.');
+    expect((await page.request.get(`${trainerPfad}vendor/mathlive/0.107.1/LICENSE.txt`)).ok()).toBe(true);
+  });
 });
 
 test.describe('L – responsive Darstellung', () => {
