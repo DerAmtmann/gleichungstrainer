@@ -1,11 +1,11 @@
-# Version 1.3.0-rc.1: Arbeitsblatt mit 20 Gleichungen und Lösungen zum Ausdrucken
+# Version 1.3.0 (rc.1): Arbeitsblatt mit 20 Gleichungen und Lösungen zum Ausdrucken
 
 | | |
 |---|---|
 | Datum | 2026-12-05 |
 | Anlass | Wunsch des Auftraggebers: Viele Schülerinnen und Schüler rechnen lieber auf Papier und vergleichen danach mit vorhandenen Lösungen. |
 | Grundlage | Version 1.2.6 (Markierung `v1.2.6`) |
-| Status | **Abnahme offen** |
+| Status | **abgenommen als 1.3.0** (2026-12-05), siehe `02_Abnahme_1.3.0.md` |
 
 ## Entscheidungen des Auftraggebers (2026-12-05)
 - **Technischer Weg A, Druckansicht im Browser.** Der Browser erzeugt die PDF-Datei selbst über „Drucken → Als PDF speichern“. Es kommt kein PDF-Programmpaket hinzu und kein Server.

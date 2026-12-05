@@ -1,6 +1,6 @@
 {
   "name": "gleichungstrainer-mathlive",
-  "version": "1.3.0-rc.1",
+  "version": "1.3.0",
   "private": true,
   "description": "Linearer Gleichungstrainer P78/B201 – Neuentwicklung mit MathLive (Eingabelabor, mathematischer Kern, Aufgabengenerator, Schrittprüfung, Lösungsabschluss, Trainer-Oberfläche, Belohnungen)",
   "type": "module",
