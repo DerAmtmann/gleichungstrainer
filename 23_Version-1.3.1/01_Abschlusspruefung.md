@@ -79,7 +79,7 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
 | Code-Durchsicht | erledigt (1.2.5 vollständig, 1.3.1 für alle Änderungen danach) |
 | Offener Befund `hatDezimal` | entschieden und umgesetzt |
 | Browser (Chromium, Edge, Chrome, Firefox, WebKit) | volle Regression ohne Trainerbefund |
-| Reales Gerät | iPad mit 1.3.1: 21/21; iPhone und Galaxy S10 zuletzt mit 1.2.1 |
+| Reales Gerät | 1.3.1-rc.4: iPad 24/24 (Lauf 49), iPhone 24/24 (Lauf 50); Galaxy S10 zuletzt mit 1.2.1 |
 | Echter Druckdialog, Bildschirmleser-Sprachausgabe | nicht automatisierbar, nicht geprüft |
 | Datenschutz im Trainer | keine Cookies, kein Tracking, keine Anfragen an fremde Server (jeder Oberflächentest prüft das); nur die Hintergrundfarbe in sessionStorage |
 | Repository privat | Schritt des Auftraggebers, offen |
@@ -130,3 +130,7 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
   - Fehlschläge und wackelige Tests sind ausschließlich die bekannten Laborbefunde F07/F08 (MathLive 0.111.4, `sim-android-pixel7`). Kein Trainerbefund.
 - **Echtes iPad, Lauf 49** (Online-Fassung, Commit 278e36d): **24/24 bestanden**, darunter G17 (Knopftext) und G18 (Reihenfolge bei ∅ und ℝ).
   - Bildschirmfotos `berichte/lauf-49-ipad-1.3.1-rc4/`: `06-P05.png`/`06-P06.png` zeigen 𝕃-Zeile, Satz, Belohnung, „Schritt prüfen“; `05-level-5.png` zeigt das „=“ mittig.
+- **Echtes iPhone, Lauf 50** (iPhone14,4, iOS 27.2.1, Safari, Online-Fassung Commit 278e36d, Bildschirm 375 × 664 CSS-Pixel): **24/24 bestanden**, gleicher Gerätetest wie beim iPad (G01–G18).
+  - Bildschirmfotos `berichte/lauf-50-iphone-1.3.1-rc4/`. `06-P05.png`: 𝕃-Zeile, Satz, Belohnung, „Schritt prüfen“; das „=“ in „3x + 5 = 3x + 7“ und „5 = 7“ steht mittig. `05-level-5.png` zeigt die Tastatur, nicht die lange Gleichung.
+  - Grenzen wie beim iPad: keine echten Fingertipps, kein echter Druckdialog; Bildschirmleser nicht geprüft. Galaxy S10 stand nicht zur Verfügung (zuletzt 1.2.1).
+- **Beobachtung (Simulation, kein Gerätebefund):** Bei 375 px ist eine lange Level-5-Aufgabe (z. B. 5(−2x−7)+7x+18 = −3+7(−3x−6)−5(−5x−9)−8x) breiter als ihre Zelle. Sie bricht nach dem „=“ um; Zeilenenden werden angeschnitten und lassen sich in der Zelle waagerecht scrollen, wie im Original vorgesehen (`trainer.css`, Abschnitt 8). Mit und ohne die Korrektur aus rc.4 identisch, also nicht neu. Nicht geändert.
