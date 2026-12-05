@@ -1,4 +1,4 @@
-# Version 1.3.1: Abschlussprüfung vor der Veröffentlichung (rc.1 bis rc.3)
+# Version 1.3.1: Abschlussprüfung vor der Veröffentlichung (rc.1 bis rc.4)
 
 | | |
 |---|---|
@@ -108,3 +108,20 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
   - V03–V05 (P05, P06) prüfen jetzt die Lage der vier Elemente, die Sichtbarkeit des Satzes und die Rückkehr bei neuer Aufgabe; mit V06, V10, V13 in allen 9 Browserprojekten bestanden.
   - **Gegenprobe:** Ohne die Korrektur schlagen V03–V05 für P05 und P06 fehl.
   - Gerätetest: neu G18 in `geraetetest/ios_safari.py` (Reihenfolge auf dem echten iPad).
+
+## 8. Version 1.3.1-rc.4: Gleichheitszeichen mittig
+- **Meldung des Auftraggebers:** Das Gleichheitszeichen steht nicht mittig; rechts ist mehr Abstand als links. Zu prüfen in allen dargestellten Gleichungen und in den Eingabefeldern.
+- **Messung** im Bildschirmfoto (Tintenspalten links und rechts vom „=“, Chromium und WebKit, Schrift 12 / 18,4 / 30 px):
+
+| Darstellung | links | rechts | Befund |
+|---|---|---|---|
+| eine Formel (Eingabefelder, Lösungsangabe im Satz, Arbeitsblatt) | 7 px | 7 px | mittig; Abstand von MathLive, wächst mit der Schrift |
+| Aufgabe und Verlauf vorher (zwei Hälften) | 7 px | 14 px | **nicht mittig** |
+| Aufgabe und Verlauf jetzt | 7 px | 7–7,5 px | mittig (Abweichung zur einen Formel ≤ 0,5 px) |
+
+- **Ursache:** nicht MathLive oder LaTeX, sondern unsere Teilung der Gleichung in zwei Formeln (seit Phase 10, damit lange Gleichungen auf schmalen Bildschirmen nach dem „=“ umbrechen). Dabei stoßen die festen Innenränder beider Felder aneinander (zusammen rund 12 px, unabhängig von der Schriftgröße).
+- **Änderung** in `src/design/trainer.css`, Abschnitt 8: Die linke Hälfte gibt diese Ränder zurück und behält den mit der Schrift wachsenden Abstand: `margin-right:calc(0.29em - 12px)`. Bricht die Gleichung um, wirkt der Rand am Zeilenende und verschiebt nichts.
+- **Neuer Test V14:** Die geteilte Gleichung muss so breit gezeichnet sein wie dieselbe Gleichung als eine Formel an derselben Stelle (± 1,5 px), in Aufgabe und Verlauf, bei 1 280 und 390 px Breite.
+  - In allen 9 Browserprojekten bestanden.
+  - **Gegenprobe:** Ohne die Korrektur schlägt V14 fehl (geteilt 133 px, eine Formel 126 px).
+- **Volle Regression:** Lauf 48 wurde für diese Korrektur abgebrochen und neu gestartet (er lief noch mit rc.3); Ergebnis unten.

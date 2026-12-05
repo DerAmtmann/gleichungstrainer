@@ -400,6 +400,42 @@ test.describe('V – Änderungen 1.2.0', () => {
     }
   });
 
+  test('V14 (1.3.1) Gleichheitszeichen mittig: Gleichung in zwei Hälften so breit wie als eine Formel (Meldung des Auftraggebers)', async ({ trainer: t, page }) => {
+    // In einer Formel setzt MathLive links und rechts vom „=“ denselben Abstand. Die geteilte Gleichung (Aufgabe, Verlauf)
+    // muss daher genauso breit gezeichnet sein wie dieselbe Gleichung als eine Formel an derselben Stelle (gleiche Schrift).
+    // Gemessen wird die Tinte im Bildschirmfoto (keine MathLive-Interna). Vorher war die geteilte Fassung rund 7 px breiter.
+    const tintenbreite = async (loc) => page.evaluate(async (d) => {
+      const bmp = new Image(); bmp.src = 'data:image/png;base64,' + d; await bmp.decode();
+      const c = document.createElement('canvas'); c.width = bmp.width; c.height = bmp.height;
+      const g = c.getContext('2d'); g.drawImage(bmp, 0, 0); const px = g.getImageData(0, 0, c.width, c.height).data;
+      let l = -1, r = -1;
+      for (let x = 0; x < c.width; x++) for (let y = 0; y < c.height; y++) { const k = (y * c.width + x) * 4; if (px[k] + px[k + 1] + px[k + 2] < 450) { if (l < 0) l = x; r = x; break; } }
+      return (r - l + 1) / window.devicePixelRatio;
+    }, (await loc.screenshot()).toString('base64'));
+    const vergleiche = async (gleichung, wo) => {
+      // Vergleichsformel direkt hinter der Gleichung, in derselben Zeile und Schrift
+      await gleichung.evaluate((gl) => {
+        const m = document.createElement('math-field'); m.className = 'formel'; m.id = 'vergleichsformel'; m.readOnly = true;
+        m.value = gl.dataset.latex; gl.after(m);
+      });
+      const vergleich = page.locator('#vergleichsformel');
+      await expect.poll(() => vergleich.evaluate((m) => m.getBoundingClientRect().width)).toBeGreaterThan(20);
+      const [geteilt, eins] = [await tintenbreite(gleichung), await tintenbreite(vergleich)];
+      await vergleich.evaluate((m) => m.remove());
+      expect(Math.abs(geteilt - eins), `${wo}: geteilt ${geteilt} px, eine Formel ${eins} px`).toBeLessThanOrEqual(1.5);
+    };
+    for (const breite of [1280, 390]) {
+      await page.setViewportSize({ width: breite, height: 900 });
+      await t.aufgabe('3x+5=2x+7');
+      await vergleiche(page.locator('#task .gleichung'), `${breite}px Aufgabe`);
+      await t.feld('operation'); await t.drücke('minus', '2', 'x');
+      await t.feld('nextEq'); await t.drücke('x', 'plus', '5', 'gleich', '7');
+      await t.prüfen();
+      await vergleiche(page.locator('.historyline').nth(1).locator('.gleichung'), `${breite}px Verlauf`);
+    }
+    expect(t.fehler).toEqual([]);
+  });
+
   test('V09 (1.2.6) Urheberrechtsvermerk und MathLive-Hinweis; gebündelte Fassung verkleinert, ohne Kommentare', async ({ trainer: t, page, trainerPfad }) => {
     const fuss = page.locator('footer.rechtehinweis');
     await expect(fuss).toBeVisible();

@@ -82,6 +82,11 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 /* 1.3.0: Beide Hälften der Gleichung stehen auf derselben Grundlinie (vorher mittig ausgerichtete Kästen: die
    linke Seite stand bis 1,8 px tiefer, Meldung des Auftraggebers mit Bildschirmfoto). */
 .gleichung{display:inline-flex;flex-wrap:wrap;align-items:baseline;row-gap:2px;vertical-align:middle}
+/* 1.3.1: Gleichheitszeichen mittig (Meldung des Auftraggebers). In einer Formel setzt MathLive links und rechts
+   vom „=“ denselben Abstand (gemessen 7 px bei 18,4 px Schrift). In zwei Hälften stießen die festen Innenränder
+   beider Felder aneinander (zusammen rund 12 px), rechts standen dann 14 px. Die linke Hälfte gibt diesen Rand
+   zurück und behält den mit der Schrift wachsenden Formelabstand. Bricht die Gleichung um, ist das ohne Wirkung. */
+.gleichung>math-field.formel:first-child:not(:last-child){margin-right:calc(0.29em - 12px)}
 
 /* 9. Barrierefreiheit (Phase 13, Freigabe des Auftraggebers 2026-12-02):
       a) Kontrast nach WCAG AA (≥ 4,5 : 1) für zwei kleine graue Texte des Originals (#777 → #616161; geprüft auf allen sieben Hintergründen);
