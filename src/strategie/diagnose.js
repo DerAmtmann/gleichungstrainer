@@ -124,9 +124,9 @@ function enthaelt(k, pruef) {
     case 'vorzeichen': return enthaelt(k.operand, pruef);
     case 'summe': return k.glieder.some((g) => enthaelt(g.term, pruef));
     case 'produkt': return k.faktoren.some((f) => enthaelt(f.faktor, pruef));
-    // Ein Bruch gilt als Treffer, ohne Zähler und Nenner zu durchsuchen. Für hatDezimal heißt das:
-    // \frac{33}{100} zählt wie 0,33 (Z02/O02 statt D01/B01). Befund der Durchsicht zu 1.2.5, offen.
-    case 'bruch': return true;
+    // 1.3.1 (Entscheidung des Auftraggebers „Bruch ist kein Runden“): Zähler und Nenner werden durchsucht.
+    // Vorher galt jeder Bruch als Treffer; \frac{33}{100} zählte wie 0,33 (Z02/O02 statt D01/B01).
+    case 'bruch': return enthaelt(k.zaehler, pruef) || enthaelt(k.nenner, pruef);
     default: return false;
   }
 }

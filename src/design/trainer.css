@@ -86,8 +86,8 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 /* 9. Barrierefreiheit (Phase 13, Freigabe des Auftraggebers 2026-12-02):
       a) Kontrast nach WCAG AA (≥ 4,5 : 1) für zwei kleine graue Texte des Originals (#777 → #616161; geprüft auf allen sieben Hintergründen);
          der Platzhalter der Eingabefelder steht in src/baukasten/eingabe/mathfeld.js (#888 → #757575).
-      b) Bei „Bewegung reduzieren“ im System: Einblendung der Belohnung wie im Original (reward-pop),
-         danach ruhig – kein endloses Schweben/Funkeln (WCAG 2.2.2). Ohne diese Einstellung unverändert. */
+      b) Bei „Bewegung reduzieren“ im System: Belohnung höchstens 5 s bewegt, danach ruhig – kein endloses
+         Schweben/Funkeln (WCAG 2.2.2; Regel am Ende dieses Abschnitts, seit 1.2.6). Ohne diese Einstellung unverändert. */
 .background-choice-hint,.keypad-title{color:#616161}
 /* 1.2.2: Der ausgewählte Hintergrund-Farbkreis zeigt seine Farbe (Wunsch des Auftraggebers 2026-12-04).
    Im Original färbt die allgemeine Regel button.active{background:#171717} auch ihn schwarz, weil sie
@@ -107,8 +107,8 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 
 /* 10. Arbeitsblatt zum Ausdrucken (1.3.0, Wunsch des Auftraggebers 2026-12-05)
       a) Der Knopf für das Arbeitsblatt steht allein in einer Zeile über „Level 1 … Level 5, Neue Aufgabe“
-         (Optik der Originalknöpfe; Entscheidung des Auftraggebers nach Ansicht, 2026-12-05). Der Umbruch ist ein leeres Element mit voller Breite. Damit er keine zweite
-         Zeilenlücke erzeugt, entsteht der Zeilenabstand aus dem unteren Außenabstand der Knöpfe statt aus gap;
+         (Optik der Originalknöpfe; Entscheidung des Auftraggebers nach Ansicht, 2026-12-05). Der Umbruch ist
+         ein leeres Element mit voller Breite. Damit er keine zweite Zeilenlücke erzeugt, entsteht der Zeilenabstand aus dem unteren Außenabstand der Knöpfe statt aus gap;
          Abstände zwischen den Zeilen, den Knöpfen und um die Leiste bleiben wie im Original (8 px, schmal 6 px).
       b) Druckbereich: am Bildschirm unsichtbar außerhalb des Bildes (dort setzt MathLive die Formeln vorab),
          beim Drucken über den Knopf allein auf einer A4-Seite: Aufgaben oben, Lösungen unten kopfüber.
@@ -127,7 +127,7 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
 .druck-aufgaben li,.druck-loesungen li{display:flex;align-items:center;gap:3mm}
 .druck-marke{flex:none;min-width:7mm}
 .druck-aufgaben .druck-marke{font-size:10pt} /* Marken (a) … (t) so groß wie der Arbeitsauftrag im Kopf (Wunsch des Auftraggebers) */
-/* Lösungen auf dem Kopf: nach der Drehung steht die gestrichelte Unterkante als Trennlinie oben */
+/* Lösungen kopfüber: nach der Drehung steht die gestrichelte Unterkante als Trennlinie oben */
 .druck-loesungen{transform:rotate(180deg);border-bottom:.3mm dashed #111;padding-bottom:1.5mm;margin-top:2mm}
 .druck-loesungen h2{font-size:10pt;margin:2mm 0 1.5mm}
 .druck-loesungen ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm 3mm;font-size:9.5pt}

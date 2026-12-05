@@ -147,6 +147,17 @@ describe('Termumformungen T (§15.2)', () => {
     assert.equal(c('3x+5=8', '+0x', '3x+5=8'), 'O04');
     assert.equal(c('3x+5=8', L`\cdot\frac{2}{2}`, '3x+5=8'), 'O04');
   });
+  test('O06 (1.3.1): Ein Bruch gilt nicht als gerundete Zahl (Entscheidung des Auftraggebers „Bruch ist kein Runden“)', () => {
+    // Beispiele aus dem Befund der Durchsicht zu 1.2.5; vorher Z02 bzw. O02
+    assert.equal(c(L`3x=1`, L`\div3`, L`x=\frac{33}{100}`), 'D01');
+    assert.equal(c(L`x+\frac{1}{3}=2`, 'T', L`x+\frac{33}{100}=2`), 'B01');
+    // echte Kommazahlen bleiben „gerundet“ wie bisher
+    assert.equal(c(L`3x=1`, L`\div3`, L`x=0{,}33`), 'P04');
+    assert.equal(c(L`x+\frac{1}{3}=2`, 'T', L`x+0{,}33=2`), 'O02');
+    // Kommazahl im Bruch zählt weiterhin als Dezimalzahl
+    assert.equal(c(L`x+\frac{1}{3}=2`, 'T', L`x+\frac{0{,}33}{1}=2`), 'O02');
+  });
+
   test('O05 (1.2.1): ·1 bzw. :1 entfernt den Faktor 1 – Fehlerbericht des Auftraggebers', () => {
     // −7−6x=−5x  | +6x  →  −7=1x (Hinweis L01)  | :1  →  −7=x muss gelöst sein, nicht O04
     let w = starteLoesungsweg({ latex: '-7-6x=-5x', variable: 'x' });

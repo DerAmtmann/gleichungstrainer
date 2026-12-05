@@ -32,7 +32,7 @@ export function gleichungZuLatex(gl, variable, o = {}) {
 }
 
 /** Gerundeter Wert mit genau zwei Nachkommastellen als LaTeX, z. B. 0{,}30 (Rundungsregel §8.1) */
-export function zweiStellen(r) {
+function zweiStellen(r) {
   const [ganz, nach = ''] = zahlZuLatex(Rational.von(r).gerundet(2), { dezimal: true }).split('{,}');
   return `${ganz}{,}${nach.padEnd(2, '0')}`;
 }

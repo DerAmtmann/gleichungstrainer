@@ -210,6 +210,37 @@ async def main():
                    f"nach +6x {z1['feedback']}, nach :1 {z2['feedback']}, Belohnungen {z2['belohnungen']}")
             await bild('07-faktor-1', '#successReward')
 
+            # Version 1.2.6: Lösung als Bruch und Dezimalzahl
+            await js("trainerTest.setzeAufgabe('2x=9','x');window.scrollTo(0,0);return 1")
+            await asyncio.sleep(0.5)
+            await js("__h.feld('operation');__h.taste('geteilt');__h.taste('2');__h.feld('nextEq');__h.taste('x');__h.taste('gleich');__h.taste('4');__h.taste('Komma');__h.taste('5');document.getElementById('check').click();return 1")
+            await warte_auf("!!document.querySelector('#feedback math-field')", 5)
+            loesung = await jsj("document.querySelector('#feedback math-field')?.value")
+            pruefe('G15 Lösungsangabe als Bruch und Dezimalzahl (1.2.6)', loesung == 'x=\\frac{9}{2}=4{,}5', repr(loesung))
+
+            # Version 1.3.0: Arbeitsblatt-Knopf allein über der Levelzeile; Druckansicht mit 20 Aufgaben und Lösungen.
+            # Der echte Druckdialog lässt sich fernbedient nicht bedienen → window.print wird nur gezählt.
+            await js("window.scrollTo(0,0);window.__drucke=0;window.print=()=>{window.__drucke++};return 1")
+            lage = await jsj("(()=>{const a=document.getElementById('arbeitsblatt').getBoundingClientRect(),l=document.querySelector('.lvl').getBoundingClientRect();"
+                             "const nachbarn=[...document.querySelectorAll('.toolbar button')].filter(b=>b.id!=='arbeitsblatt'&&Math.abs(b.getBoundingClientRect().top-a.top)<1).length;"
+                             "return {ueber:a.bottom<=l.top,links:Math.abs(a.left-l.left)<1,nachbarn}})()")
+            await js("document.getElementById('arbeitsblatt').click();return 1")
+            await warte_auf("window.__drucke===1", 8)
+            blatt = await jsj("(()=>{const b=document.getElementById('druckblatt');return {drucke:window.__drucke,"
+                              "marken:[...b.querySelectorAll('.druck-aufgaben .druck-marke')].map(m=>m.textContent).join(''),"
+                              "loesungen:b.querySelectorAll('.druck-loesungen li').length,"
+                              "breit:[...b.querySelectorAll('math-field')].every(f=>f.getBoundingClientRect().width>0),"
+                              "gedreht:getComputedStyle(b.querySelector('.druck-loesungen')).transform,titel:document.title,"
+                              "druckt:document.body.classList.contains('druckt')}})()")
+            await js("dispatchEvent(new Event('afterprint'));return 1")
+            danach = await jsj("({druckt:document.body.classList.contains('druckt'),titel:document.title})")
+            pruefe('G16 Arbeitsblatt: Knopf allein über Level 1, Klick baut 20 Aufgaben (a)–(t) mit Lösungen kopfüber, danach wieder Trainer (1.3.0)',
+                   lage['ueber'] and lage['links'] and lage['nachbarn'] == 0 and blatt['drucke'] == 1 and blatt['marken'] == ''.join(f'({c})' for c in 'abcdefghijklmnopqrst')
+                   and blatt['loesungen'] == 20 and blatt['breit'] and blatt['gedreht'].startswith('matrix(-1') and blatt['druckt'] and blatt['titel'].startswith('Lineare Gleichungen Level')
+                   and not danach['druckt'] and not danach['titel'].startswith('Lineare Gleichungen Level'),
+                   f"Lage {lage}, Blatt {dict(blatt, marken=blatt['marken'][:12] + '…')}, danach {danach}")
+            await bild('08-knopfleiste', '.toolbar')
+
             fehler = await jsj("window.__fehler")
             pruefe('G10 keine Seiten- oder Konsolenfehler', not fehler, '; '.join(fehler)[:300])
         finally:

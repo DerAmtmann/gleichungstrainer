@@ -24,5 +24,5 @@ Was ein weiterer Trainer wiederverwenden kann, liegt in `baukasten/` (siehe `bau
 - **Neue Aufgabenart oder Zahlenbereich:** `konfiguration.js`, dann `generator/`.
 - **Neue Fehlermeldung:** Code im Katalog (`03_Dokumentation/03_Fehlermeldungen.md`), Erkennung in `strategie/diagnose.js` oder `abschluss/`, Text in `rueckmeldung/texte.js`.
 - **Andere Tasten:** `tastatur/belegung.js`.
-- **Arbeitsblatt (Anzahl, Text, Logo):** `arbeitsblatt/arbeitsblatt.js` (Anzahl), `oberflaeche/druckblatt.js` (Kopf, Logo), `design/trainer.css` Abschnitt 10 (Seitenmaße).
+- **Arbeitsblatt (Anzahl, Kopf, Seitenmaße):** `arbeitsblatt/arbeitsblatt.js` (Anzahl), `oberflaeche/druckblatt.js` (Kopf und Text), `design/trainer.css` Abschnitt 10 (Seitenmaße).
 - **Aussehen:** `design/trainer.css`. `baukasten/layout/original.css` ist eine wörtliche Kopie des Originals und wird nie von Hand geändert.

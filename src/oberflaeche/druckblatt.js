@@ -1,7 +1,8 @@
 // Druckansicht des Arbeitsblatts (1.3.0, Weg A „Druckansicht im Browser“, Entscheidung des Auftraggebers
-// 2026-12-05): eine A4-Seite, oben die 20 Gleichungen (a) … (t) untereinander, unten die Lösungen auf dem
-// Kopf; ohne Logo, ohne Namens-/Datumszeile und ohne Trennstrich unter dem Kopf (Wunsch nach Ansicht). Der Browser erzeugt daraus über „Drucken → Als PDF speichern“ die PDF-Datei. Formeln setzt MathLive
-// (statischeFormel) wie im Trainer. Gestaltung: src/design/trainer.css, Abschnitt 10.
+// 2026-12-05): eine A4-Seite, oben die 20 Gleichungen (a) … (t) untereinander, unten die Lösungen kopfüber;
+// ohne Logo, Namens-/Datumszeile und Trennstrich unter dem Kopf (Wunsch nach Ansicht). Der Browser erzeugt
+// daraus über „Drucken → Als PDF speichern“ die PDF-Datei. Formeln setzt MathLive (statischeFormel) wie im
+// Trainer. Gestaltung: src/design/trainer.css, Abschnitt 10.
 import { statischeFormel } from '../baukasten/eingabe/mathfeld.js';
 
 const el = (tag, klasse, ...inhalt) => {
