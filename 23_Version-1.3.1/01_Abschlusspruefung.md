@@ -1,4 +1,4 @@
-# Version 1.3.1-rc.1: Abschlussprüfung vor der Veröffentlichung
+# Version 1.3.1: Abschlussprüfung vor der Veröffentlichung (rc.1, rc.2)
 
 | | |
 |---|---|
@@ -59,7 +59,7 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
 - **Beobachtung im Bildschirmfoto:**
   - In Safari auf dem iPad sind die Beschriftungen aller Knöpfe der Leiste blau (Systemfarbe von Safari), nicht schwarz.
   - Ursache ist das Original-CSS: `button{…}` setzt keine Textfarbe, das Original zeigt dasselbe.
-  - Eine Änderung (`color` erben) wäre eine begründete Abweichung vom Original und ist **nicht umgesetzt** – Entscheidung des Auftraggebers.
+  - Der Auftraggeber hat entschieden: „Knopftext schwarz“. Umgesetzt in 1.3.1-rc.2, siehe 6.
 
 ## 4. Volle Regression
 **Lauf 45**, `npm test`, lokal unter Windows, 2026-12-05, 37 Minuten. Bericht: `berichte/lauf-45-version-1.3.1/BERICHT.md`.
@@ -84,3 +84,17 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
 | Datenschutz im Trainer | keine Cookies, kein Tracking, keine Anfragen an fremde Server (jeder Oberflächentest prüft das); nur die Hintergrundfarbe in sessionStorage |
 | Repository privat | Schritt des Auftraggebers, offen |
 | Homepage: Inhalt von `dist/` hochladen, Impressum und Datenschutzerklärung der Homepage | Schritt des Auftraggebers; danach prüft der Agent die Online-Fassung von außen |
+
+## 6. Version 1.3.1-rc.2: Knopftext schwarz
+- **Entscheidung des Auftraggebers:** „Knopftext schwarz“ (Beobachtung aus 3).
+- **Änderung:** eine Regel in `src/design/trainer.css`, Abschnitt 9: `button{color:inherit}`. Begründete Abweichung vom Original; `original.css` bleibt unverändert (Designprüfung bestanden).
+- **Wirkung:**
+  - Alle Knöpfe und Tasten (Arbeitsblatt, Level, Neue Aufgabe, Tastatur) zeigen ihre Beschriftung in der Schriftfarbe der Seite, #171717.
+  - Vorher: Chromium/Firefox #000, WebKit 80 % Schwarz, Safari auf iPad/iPhone Systemblau.
+  - Der ausgewählte Level-Knopf und „Schritt prüfen“ bleiben weiß, weil ihre Regeln spezifischer sind.
+- **Neuer Test V13** (`tests/oberflaeche/trainer.spec.js`): in allen 9 Browserprojekten bestanden. **Gegenprobe:** Ohne die Regel schlägt V13 in Chromium und WebKit fehl.
+- **Gerätetest:** G17 in `geraetetest/ios_safari.py` prüft die Farbe in echtem Safari (Ergebnis siehe unten).- **Volle Regression Lauf 46** (`npm test`, lokal unter Windows, 2026-12-05, 38 Minuten, `berichte/lauf-46-version-1.3.1/BERICHT.md`):
+  - Node-Tests alle bestanden.
+  - 1 715 Browsertests bestanden, 5 fehlgeschlagen, 3 wackelig, 39 übersprungen.
+  - Fehlschläge und 2 der wackeligen Tests sind ausschließlich die bekannten Laborbefunde F07/F08 (MathLive 0.111.4, `sim-android-pixel7`).
+  - Wackelig im Trainer: E07 unter `gebuendelt-webkit`, Zeitüberschreitung nach 30 s beim Klicken, im zweiten Versuch bestanden. Das ist dieselbe bekannte Zeitüberschreitung des Playwright-WebKit unter Windows wie bei B02/BF03 (siehe 4).

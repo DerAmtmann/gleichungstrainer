@@ -341,6 +341,19 @@ test.describe('V – Änderungen 1.2.0', () => {
     await expect(taste.locator('.tasten-formel')).toHaveAttribute('aria-hidden', 'true');
   });
 
+  test('V13 (1.3.1) Knopf- und Tastentext in der Schriftfarbe der Seite, ausgewählte Knöpfe weiß', async ({ trainer: t, page }) => {
+    const farben = await page.evaluate(() => {
+      const f = (s) => [...document.querySelectorAll(s)].map((e) => getComputedStyle(e).color);
+      return { normal: f('#arbeitsblatt, #newTask, .lvl:not(.active), #mathKeypad .mathkey'), aktiv: f('.lvl.active'), pruefen: f('#check'), seite: getComputedStyle(document.body).color };
+    });
+    expect(farben.seite).toBe('rgb(23, 23, 23)');
+    expect(farben.normal.length).toBeGreaterThan(30);
+    expect([...new Set(farben.normal)]).toEqual(['rgb(23, 23, 23)']);
+    expect(farben.aktiv).toEqual(['rgb(255, 255, 255)']);
+    expect(farben.pruefen).toEqual(['rgb(255, 255, 255)']);
+    expect(t.fehler).toEqual([]);
+  });
+
   test('V12 (1.3.0) Gleichung in zwei Hälften: linke und rechte Seite auf derselben Grundlinie (Aufgabe und Verlauf)', async ({ trainer: t, page }) => {
     // Gemessen wird die Schrift im Bildschirmfoto (keine MathLive-Interna): Ziffern stehen auf der Grundlinie,
     // ihre Ober- und Unterkante muss links und rechts gleich hoch liegen. Vorher lag die linke Seite bis 1,8 px tiefer.

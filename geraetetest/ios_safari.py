@@ -241,6 +241,10 @@ async def main():
                    f"Lage {lage}, Blatt {dict(blatt, marken=blatt['marken'][:12] + '…')}, danach {danach}")
             await bild('08-knopfleiste', '.toolbar')
 
+            # Version 1.3.1: Knopftext schwarz (#171717) statt Safari-Systemblau
+            farben = await jsj("[...new Set([...document.querySelectorAll('#arbeitsblatt, #newTask, .lvl:not(.active), #mathKeypad .mathkey')].map(e=>getComputedStyle(e).color))]")
+            pruefe('G17 Knopf- und Tastentext schwarz (#171717), nicht Systemblau (1.3.1)', farben == ['rgb(23, 23, 23)'], repr(farben))
+
             fehler = await jsj("window.__fehler")
             pruefe('G10 keine Seiten- oder Konsolenfehler', not fehler, '; '.join(fehler)[:300])
         finally:
