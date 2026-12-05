@@ -53,9 +53,6 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
    breiten Strichspalte brach er auf schmalen Bildschirmen zeichenweise um und machte die letzte Zeile
    über 200 px hoch: großer Abstand über und unter der fertigen Gleichung (Meldung des Auftraggebers). */
 .loesungs-platzhalter{grid-column:2}
-/* 1.2.6: Häkchen auch nach der fertigen Gleichung, in derselben Form wie nach jedem angenommenen Schritt
-   (Original-CSS .historyline:not(:last-child) .history-equation:after) – Wunsch des Auftraggebers */
-.historyline.geloest .history-equation:after{content:"✓";color:#188344;font:700 20px Arial,sans-serif;margin-left:12px}
 
 /* 4. Neue Taste Wurzel und Mengen-Tasten (Tastaturvorgabe), Optik der Originaltasten */
 .key-root{white-space:nowrap;font-family:"Cambria Math","Times New Roman",serif}
@@ -98,6 +95,10 @@ math-field.formel:focus,math-field.formel:focus-within{outline:none}
    klein und unauffällig unter dem Arbeitsblatt; Grau #616161 wie die Hinweistexte (WCAG AA) */
 .rechtehinweis{margin-top:18px;color:#616161;font-size:12px;line-height:1.45}
 .rechtehinweis p{margin:2px 0}
+/* 1.2.6 (Entscheidung des Auftraggebers 2026-12-05): bei „Bewegung reduzieren“ nicht sofort ruhig, sondern
+   knapp 5 s Schweben und Funkeln wie im Original, danach Stillstand (WCAG 2.2.2 erlaubt Bewegung bis 5 s):
+   Figur 4 × 1,2 s = 4,8 s, Sterne 3 × 1,15 s + höchstens 0,62 s Verzögerung = 4,07 s. Vorher: animation:none. */
 @media (prefers-reduced-motion: reduce){
-  .reward-figure,.reward-star{animation:none}
+  .reward-figure{animation-iteration-count:4}
+  .reward-star{animation-iteration-count:3}
 }

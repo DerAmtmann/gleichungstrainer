@@ -18,7 +18,9 @@ function merkmale() {
     html: r.innerHTML,
     hidden: r.hidden,
     aria: r.getAttribute('aria-live'),
-    nachTask: r.previousElementSibling?.id,
+    // 1.2.6: Im Trainer steht nach dem Lösen einer Gleichung der Rückmeldesatz zwischen Verlauf und Belohnung
+    // (Wunsch des Auftraggebers); verglichen wird die Lage hinter dem Verlauf ohne diesen Satz.
+    nachTask: (r.previousElementSibling?.id === 'feedback' ? r.previousElementSibling.previousElementSibling : r.previousElementSibling)?.id,
     stile: el.map((e) => { const c = getComputedStyle(e); return [e.className, Object.fromEntries(eig.map((p) => [p, c[p]]))]; }),
     animationen: el.flatMap((e) => e.getAnimations().map((a) => `${e.className}:${a.animationName}`)).sort(),
   };
@@ -170,18 +172,22 @@ test.describe('B – Belohnungen (Original P78/B201)', () => {
 });
 
 test.describe('B – Belohnung bei „Bewegung reduzieren“ (Phase 13, Freigabe 2026-12-02)', () => {
-  test('B07 reduzierte Bewegung: Einblendung wie im Original, danach keine Dauerbewegung; ohne Einstellung unverändert', async ({ trainer: t, page }) => {
+  test('B07 reduzierte Bewegung: Animation des Originals höchstens 5 s, danach ruhig (1.2.6); ohne Einstellung unverändert', async ({ trainer: t, page }) => {
     const namen = () => page.evaluate(() => [...document.querySelectorAll('#successReward *')]
       .flatMap((e) => e.getAnimations().map((a) => a.animationName)).sort());
     // ohne Einstellung: alle sechs Animationen des Originals
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await loeseKurz(t, page);
     expect(await namen()).toEqual(['reward-float', 'reward-pop', 'reward-spark', 'reward-spark', 'reward-spark', 'reward-spark']);
-    // mit Einstellung: nur die Einblendung; Figur und Sterne sichtbar und ruhig
+    // mit Einstellung (1.2.6): dieselben Animationen, aber begrenzt – höchstens 5 s, danach ruhig
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await loeseKurz(t, page);
-    expect(await namen()).toEqual(['reward-pop']);
-    await page.waitForTimeout(700);                          // Einblendung (0,55 s) beendet, danach Ruhe
+    const dauer = await page.evaluate(() => [...document.querySelectorAll('#successReward *')].flatMap((e) => e.getAnimations()
+      .map((a) => [a.animationName, a.effect.getComputedTiming().endTime])));
+    expect(dauer.map(([n]) => n).sort()).toEqual(['reward-float', 'reward-pop', 'reward-spark', 'reward-spark', 'reward-spark', 'reward-spark']);
+    for (const [n, ende] of dauer) expect(ende, n).toBeLessThanOrEqual(5000);   // nicht mehr unendlich (vorher Infinity)
+    expect(dauer.find(([n]) => n === 'reward-float')[1]).toBeGreaterThan(4000);   // spürbar animiert (vorher 0)
+    await page.waitForTimeout(5200);                         // danach Ruhe
     const laufend = await page.evaluate(() => [...document.querySelectorAll('#successReward *')]
       .flatMap((e) => e.getAnimations().filter((a) => a.playState === 'running').map((a) => a.animationName)));
     expect(laufend).toEqual([]);

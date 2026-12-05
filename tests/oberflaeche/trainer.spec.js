@@ -284,7 +284,7 @@ test.describe('V – Änderungen 1.2.0', () => {
     }
   });
 
-  test('V10 (1.2.6) nach dem Lösen: letzte Zeile ohne Leerraum, Häkchen nach der fertigen Gleichung (Meldung des Auftraggebers)', async ({ trainer: t, page }) => {
+  test('V10 (1.2.6) nach dem Lösen: keine Leerräume, Satz direkt unter der Gleichung, Lösung als Bruch = Dezimalzahl (Meldungen des Auftraggebers)', async ({ trainer: t, page }) => {
     test.setTimeout(90_000); // drei Bildschirmbreiten, je ein vollständiger Lösungsweg
     for (const breite of [620, 390, 1280]) {
       await page.setViewportSize({ width: breite, height: 900 });
@@ -295,33 +295,66 @@ test.describe('V – Änderungen 1.2.0', () => {
       expect((await t.zustand()).feedback).toBe('P03');
       const m = await page.evaluate(() => {
         const z = [...document.querySelectorAll('.historyline')];
-        const h = (e) => e.getBoundingClientRect().height;
+        const r = (e) => e.getBoundingClientRect();
         const haken = (e) => getComputedStyle(e.querySelector('.history-equation'), '::after').content;
-        return { erste: h(z[0]), letzte: h(z[1]), geloest: z[1].classList.contains('geloest'), haken: [haken(z[0]), haken(z[1])],
-          abstand: document.getElementById('successReward').getBoundingClientRect().top - z[1].getBoundingClientRect().bottom };
+        const fb = document.getElementById('feedback');
+        return { erste: r(z[0]).height, letzte: r(z[1]).height, haken: [haken(z[0]), haken(z[1])],
+          reihenfolge: [fb.previousElementSibling.id, fb.nextElementSibling.id],
+          satzAbstand: r(fb).top - r(z[1]).bottom, belohnungAbstand: r(document.getElementById('successReward')).top - r(fb).bottom,
+          loesung: fb.querySelector('math-field').value };
       });
       // vorher bei 620 px: letzte Zeile 207 px (Platzhalter in der 18-px-Strichspalte zeichenweise umbrochen)
       expect(m.letzte, `Breite ${breite}`).toBeLessThanOrEqual(m.erste + 2);
-      expect(m.abstand, `Breite ${breite}`).toBeLessThan(40);
-      expect(m.geloest).toBe(true);
-      expect(m.haken).toEqual(['"✓"', '"✓"']);
+      expect(m.haken).toEqual(['"✓"', 'none']);                 // kein Häkchen nach der fertigen Gleichung
+      expect(m.reihenfolge).toEqual(['task', 'successReward']);  // Satz zwischen Gleichung und Belohnung
+      expect(m.satzAbstand, `Breite ${breite}`).toBeLessThan(40);
+      expect(m.belohnungAbstand, `Breite ${breite}`).toBeLessThan(40);
+      expect(m.loesung).toBe('x=\\frac{9}{2}=4{,}5');
     }
+    // Neue Aufgabe: Satz wieder über „Schritt prüfen“, wie im Original
+    await t.aufgabe('x+1=2');
+    expect(await page.evaluate(() => document.getElementById('feedback').nextElementSibling.id)).toBe('check');
+  });
+
+  test('V11 (1.2.6) Lösungsangabe: ganz ohne Zusatz, nicht abbrechend mit ≈ auf zwei Stellen; Nummernblock-Divisionszeichen ergibt ÷; ÷-Taste von MathLive gesetzt', async ({ trainer: t, page }) => {
+    test.setTimeout(60_000); // drei Lösungswege
+    const loesung = () => page.locator('#feedback math-field').evaluate((f) => f.value);
+    await t.aufgabe('2x=6');
+    await t.feld('operation'); await t.drücke('geteilt', '2');
+    await t.feld('nextEq'); await t.drücke('x', 'gleich', '3');
+    await t.prüfen();
+    expect(await loesung()).toBe('x=3');
+    await t.aufgabe('3x=1');
+    await t.feld('operation'); await t.drücke('geteilt', '3');
+    await t.feld('nextEq'); await t.drücke('x', 'gleich', '0', 'Komma', '3', '3');
+    await t.prüfen();
+    expect((await t.zustand()).feedback).toBe('P04');
+    expect(await loesung()).toBe('x=\\frac{1}{3}\\approx 0{,}33');
+    // Divisionszeichen des Nummernblocks im Umformungsfeld (vorher: Bruch)
+    await t.aufgabe('2x=6');
+    await t.feld('operation');
+    await page.keyboard.press('NumpadDivide'); await page.keyboard.type('2');
+    expect(await t.wert('operation')).toBe('\\div2');
+    // ÷-Taste: Formelbild von MathLive, Name bleibt „geteilt“
+    const taste = page.locator('#mathKeypad .mathkey[aria-label="geteilt"]');
+    expect(await taste.locator('math-field').evaluate((f) => f.value)).toBe('\\div');
+    await expect(taste.locator('.tasten-formel')).toHaveAttribute('aria-hidden', 'true');
   });
 
   test('V09 (1.2.6) Urheberrechtsvermerk und MathLive-Hinweis; gebündelte Fassung verkleinert, ohne Kommentare', async ({ trainer: t, page, trainerPfad }) => {
     const fuss = page.locator('footer.rechtehinweis');
     await expect(fuss).toBeVisible();
-    await expect(fuss).toContainText('© 2026 Dennier Eigenverlag');
+    await expect(fuss).toContainText('© 2026 mathe-abc.de');
     await expect(fuss).toContainText('Kopieren, Verändern und Weitergeben des Programmcodes nicht gestattet');
     await expect(fuss).toContainText('MathLive © Arno Gourdol (MIT-Lizenz)');
     expect(await fuss.evaluate((f) => getComputedStyle(f).color)).toBe('rgb(97, 97, 97)');
     if (trainerPfad === '/trainer/') return;
     const html = await (await page.request.get(trainerPfad)).text();
     const skript = html.slice(html.indexOf('<script type="module">') + 22, html.lastIndexOf('</script>')).trim();
-    expect(skript.startsWith('/*! Gleichungstrainer © 2026 Dennier Eigenverlag.')).toBe(true);
+    expect(skript.startsWith('/*! Gleichungstrainer © 2026 mathe-abc.de.')).toBe(true);
     expect(skript.split('\n').length).toBeLessThan(10);                        // verkleinert
     expect(html).not.toMatch(/Phase 1[0-3]|Auftraggeber|Original §/);         // keine Entwicklungskommentare
-    expect(html).toContain('<!-- © 2026 Dennier Eigenverlag. Alle Rechte vorbehalten.');
+    expect(html).toContain('<!-- © 2026 mathe-abc.de. Alle Rechte vorbehalten.');
     expect((await page.request.get(`${trainerPfad}vendor/mathlive/0.107.1/LICENSE.txt`)).ok()).toBe(true);
   });
 });

@@ -52,7 +52,6 @@ function zeileHtml(i, schritt, letzte) {
     halter.className = 'usedop loesungs-platzhalter';
     halter.setAttribute('aria-hidden', 'true');
     rechts.append(halter);
-    line.classList.add('geloest'); // 1.2.6: Häkchen nach der fertigen Gleichung (trainer.css)
     line.append(ewrap, rechts);
     return line;
   }
@@ -83,17 +82,33 @@ function zeigeVerlauf() {
 }
 
 // ---------------------------------------------------------------- Rückmeldung
+/** Gerundeter Wert mit genau zwei Nachkommastellen als LaTeX, z. B. 0{,}30 (Rundungsregel §8.1) */
+function zweiStellen(r) {
+  const [ganz, nach = ''] = zahlZuLatex(r, { dezimal: true }).split('{,}');
+  return `${ganz}{,}${nach.padEnd(2, '0')}`;
+}
+
 function rueckmeldung(ergebnis) {
   const fb = $('feedback');
+  // 1.2.6: Nach dem Lösen einer Gleichung steht der Satz direkt unter der fertigen Gleichung, vor der
+  // Belohnung (Wunsch des Auftraggebers); sonst wie im Original über „Schritt prüfen“.
+  const obenAn = z.phase === 'geloest' && !z.weg.loesungsmenge;
+  if (obenAn) $('successReward').before(fb); else $('check').before(fb);
   if (!ergebnis) { fb.className = 'feedback'; fb.textContent = ''; delete fb.dataset.code; return; }
   fb.className = 'feedback ' + { erfolg: 'good', hinweis: 'hint', fehler: 'bad' }[art(ergebnis.code)];
   fb.replaceChildren(document.createTextNode(text(ergebnis.code)));
   fb.dataset.code = ergebnis.code;
   const v = z.weg.variable;
   if (ergebnis.code === 'P03' || ergebnis.code === 'P04') {
-    const loesung = ergebnis.code === 'P04'
-      ? `${v}\\approx ${zahlZuLatex(ergebnis.gerundet.wert, { dezimal: true })}`
-      : `${v}=${zahlZuLatex(ergebnis.abschluss.wert)}`;
+    // 1.2.6: Bruch und Dezimalzahl nebeneinander, damit Schüler ihre Form wiedererkennen
+    // (Wunsch des Auftraggebers: „z = −5/4 = −1,25“); nicht abbrechend: auf zwei Stellen gerundet mit ≈
+    const w = ergebnis.abschluss.wert;
+    let loesung = `${v}=${zahlZuLatex(w)}`;
+    if (!w.istGanz()) {
+      loesung += w.istEndlicheDezimalzahl()
+        ? `=${zahlZuLatex(w, { dezimal: true })}`
+        : `\\approx ${zweiStellen(ergebnis.gerundet?.wert ?? w.gerundet(2))}`;
+    }
     const span = document.createElement('span');
     span.className = 'solution-math';
     span.append(statischeFormel(loesung));
@@ -108,11 +123,12 @@ function belohnung(aufgabenNr) {
   // 1.2.0: Auf kleinen Bildschirmen steht die Seite nach dem Tippen auf „Schritt prüfen“ unten bei der
   // Tastatur, die Belohnung erscheint darüber außerhalb des Bildes (Meldung des Auftraggebers zu ∅/ℝ,
   // ebenso bei eindeutiger Lösung). Deshalb wird – nur falls nötig und so wenig wie möglich – so gerollt,
-  // dass Belohnung und Rückmeldesatz zu sehen sind; passt beides nicht, hat die Belohnung Vorrang.
+  // dass Belohnung und Rückmeldesatz zu sehen sind; passt beides nicht, hat das obere der beiden Vorrang.
   // Sofort statt sanft: sanftes Rollen brach in WebKit ab (Diagnose 2026-12-04).
   const rand = 8;
-  const oben = $('successReward').getBoundingClientRect().top;
-  const unten = $('feedback').getBoundingClientRect().bottom;
+  // 1.2.6: Der Satz steht je nach Lösungsart über oder unter der Belohnung → äußere Kanten beider Elemente
+  const [b, f] = [$('successReward').getBoundingClientRect(), $('feedback').getBoundingClientRect()];
+  const oben = Math.min(b.top, f.top), unten = Math.max(b.bottom, f.bottom);
   let weg = 0;
   if (unten > window.innerHeight - rand) weg = unten - window.innerHeight + rand;
   if (oben - weg < rand) weg = oben - rand;
@@ -191,12 +207,20 @@ async function start() {
   richteEingabefeldEin(mengeFeld);
   // 1.2.0: Lösungsmengen-Symbol mit Doppelstrich (\mathbb{L}) wie ℝ auf der Taste, gesetzt von MathLive
   document.querySelector('.mengen-L').replaceChildren(statischeFormel('\\mathbb{L}='));
-  // 1.2.4: Wurzeltaste mit echtem Wurzelzeichen, gesetzt von MathLive (vorher √ + □ mit Überstrich aus HTML).
-  // Den Namen für Hilfsmittel trägt weiterhin die Taste (aria-label „Wurzel“); die Formel ist nur Bild.
-  const wurzelBild = statischeFormel('\\sqrt{\\square}');
-  wurzelBild.setAttribute('aria-hidden', 'true');
-  wurzelBild.classList.add('tasten-formel');
-  document.querySelector('#mathKeypad .root-key')?.replaceChildren(wurzelBild);
+  // Tastenbeschriftungen, die MathLive setzt: 1.2.4 Wurzel (vorher √ + □ mit Überstrich aus HTML),
+  // 1.2.6 geteilt (das ÷ der Systemschrift hatte ungleiche Punktabstände). Den Namen für Hilfsmittel trägt
+  // weiterhin die Taste (aria-label); die Formel ist nur Bild.
+  for (const [taste, latex] of [['Wurzel', '\\sqrt{\\square}'], ['geteilt', '\\div']]) {
+    const bild = statischeFormel(latex);
+    bild.setAttribute('aria-hidden', 'true');
+    bild.classList.add('tasten-formel');
+    document.querySelector(`#mathKeypad [data-taste="${taste}"]`)?.replaceChildren(bild);
+  }
+  // 1.2.6: Im Umformungsfeld erzeugt das Divisionszeichen des Nummernblocks ÷ statt eines Bruchs
+  // (Meldung des Auftraggebers). Abgefangen wie Enter unten, eingefügt über die öffentliche Methode insert.
+  opFeld.addEventListener('keydown', (e) => {
+    if (e.code === 'NumpadDivide' && !e.ctrlKey && !e.altKey) { e.preventDefault(); e.stopPropagation(); opFeld.insert('\\div', { selectionMode: 'after' }); }
+  }, { capture: true });
   for (const f of [opFeld, glFeld, mengeFeld]) fokus.registriere(f);
   // Enter (Entwurf): im Operationsfeld weiter zur Gleichung, sonst „Schritt prüfen“
   const enter = (f, aktion) => f.addEventListener('keydown', (e) => {

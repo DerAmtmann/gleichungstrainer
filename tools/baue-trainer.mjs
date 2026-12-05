@@ -15,7 +15,7 @@ const arg = (n, d) => { const a = process.argv.find((x) => x.startsWith(`--${n}=
 const ZIEL = arg('ziel', 'dist');
 const ML = '0.107.1';
 /** 1.2.6: Urheberrechtsvermerk am Anfang des gebündelten Skripts (Wortlaut wie im Seitenfuß) */
-export const VERMERK = '/*! Gleichungstrainer © 2026 Dennier Eigenverlag. Alle Rechte vorbehalten. Nutzung im Unterricht und zum Üben erlaubt; '
+export const VERMERK = '/*! Gleichungstrainer © 2026 mathe-abc.de. Alle Rechte vorbehalten. Nutzung im Unterricht und zum Üben erlaubt; '
   + `Kopieren, Verändern und Weitergeben des Programmcodes nicht gestattet. Enthält MathLive ${ML} © Arno Gourdol (MIT-Lizenz, vendor/mathlive/${ML}/LICENSE.txt). */`;
 
 export async function baueTrainer(ziel = ZIEL) {
@@ -58,7 +58,7 @@ export async function baueTrainer(ziel = ZIEL) {
   if (rueck !== quelle) throw new Error('Gebündelte Seite weicht über die drei Einsetzungen hinaus von trainer/index.html ab');
   // 1.2.6: Entwicklungskommentare der Seite entfallen in der Nutzungsfassung, dafür der Vermerk
   html = html.replace(/<!--[\s\S]*?-->\n?/g, '')
-    .replace('<html lang="de">', () => `<html lang="de">\n<!-- © 2026 Dennier Eigenverlag. Alle Rechte vorbehalten. Gebündelt mit tools/baue-trainer.mjs. -->`);
+    .replace('<html lang="de">', () => `<html lang="de">\n<!-- © 2026 mathe-abc.de. Alle Rechte vorbehalten. Gebündelt mit tools/baue-trainer.mjs. -->`);
   writeFileSync(join(ziel, 'index.html'), html);
   const sha = createHash('sha256').update(html).digest('hex');
   console.log(`Trainer gebündelt: ${join(ziel, 'index.html')} (${(html.length / 1024).toFixed(0)} KB, SHA-256 ${sha.slice(0, 12)}…), MathLive ${ML} unter ${ziel}/vendor/`);
