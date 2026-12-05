@@ -124,4 +124,9 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
 - **Neuer Test V14:** Die geteilte Gleichung muss so breit gezeichnet sein wie dieselbe Gleichung als eine Formel an derselben Stelle (± 1,5 px), in Aufgabe und Verlauf, bei 1 280 und 390 px Breite.
   - In allen 9 Browserprojekten bestanden.
   - **Gegenprobe:** Ohne die Korrektur schlägt V14 fehl (geteilt 133 px, eine Formel 126 px).
-- **Volle Regression:** Lauf 48 wurde für diese Korrektur abgebrochen und neu gestartet (er lief noch mit rc.3); Ergebnis unten.
+- **Volle Regression Lauf 48** (rc.4, `npm test`, lokal unter Windows, 2026-12-05, 39 Minuten, `berichte/lauf-48-version-1.3.1/BERICHT.md`). Ein erster Lauf 48 mit rc.3 wurde für diese Korrektur abgebrochen und verworfen.
+  - Node-Tests alle bestanden.
+  - 1 725 Browsertests bestanden, 5 fehlgeschlagen, 2 wackelig, 39 übersprungen.
+  - Fehlschläge und wackelige Tests sind ausschließlich die bekannten Laborbefunde F07/F08 (MathLive 0.111.4, `sim-android-pixel7`). Kein Trainerbefund.
+- **Echtes iPad, Lauf 49** (Online-Fassung, Commit 278e36d): **24/24 bestanden**, darunter G17 (Knopftext) und G18 (Reihenfolge bei ∅ und ℝ).
+  - Bildschirmfotos `berichte/lauf-49-ipad-1.3.1-rc4/`: `06-P05.png`/`06-P06.png` zeigen 𝕃-Zeile, Satz, Belohnung, „Schritt prüfen“; `05-level-5.png` zeigt das „=“ mittig.

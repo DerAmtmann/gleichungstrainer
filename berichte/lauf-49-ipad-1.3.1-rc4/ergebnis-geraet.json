@@ -1,0 +1,132 @@
+{
+  "geraet": {
+    "ProductType": "iPad11,6",
+    "ProductVersion": "18.6.2",
+    "BuildVersion": "22G100",
+    "DeviceClass": "iPad"
+  },
+  "url": "https://deramtmann.github.io/gleichungstrainer/?v=278e36d",
+  "ergebnisse": [
+    {
+      "name": "G01 Trainer lädt in echtem Safari (MathLive bereit)",
+      "ok": true,
+      "info": ""
+    },
+    {
+      "name": "G02 kein waagrechtes Überlaufen der Seite",
+      "ok": true,
+      "info": "Überstand 0 px"
+    },
+    {
+      "name": "G03 alle 27 Tasten mindestens 40×40 CSS-Pixel",
+      "ok": true,
+      "info": "27 von 27"
+    },
+    {
+      "name": "G04 Tasteneingabe über MathLive (Operation, Gleichung)",
+      "ok": true,
+      "info": "Operation '-1', Gleichung 'x=1'"
+    },
+    {
+      "name": "G05 Aufgabe gelöst, Belohnung sichtbar",
+      "ok": true,
+      "info": "Phase geloest, Belohnungen 1"
+    },
+    {
+      "name": "G06 falscher Schritt wird erkannt und gemeldet",
+      "ok": true,
+      "info": "Code D01: Die Division wurde nicht korrekt durchgeführt. Überprüfe, durch welche Zahl du d"
+    },
+    {
+      "name": "G07 Rücktaste löscht ein Zeichen",
+      "ok": true,
+      "info": "x="
+    },
+    {
+      "name": "G08 Bruchtaste setzt Bruch mit Platzhalter",
+      "ok": true,
+      "info": "\\frac{1}{\\placeholder{}}"
+    },
+    {
+      "name": "G09.1 Level 1 erzeugt Aufgabe",
+      "ok": true,
+      "info": "17=10x-12"
+    },
+    {
+      "name": "G09.2 Level 2 erzeugt Aufgabe",
+      "ok": true,
+      "info": "-4y+1=-15-5y"
+    },
+    {
+      "name": "G09.3 Level 3 erzeugt Aufgabe",
+      "ok": true,
+      "info": "-x+3=14-8x-(3-5x)"
+    },
+    {
+      "name": "G09.4 Level 4 erzeugt Aufgabe",
+      "ok": true,
+      "info": "-8(-y-1)+6=7(2-2y)+20y"
+    },
+    {
+      "name": "G09.5 Level 5 erzeugt Aufgabe",
+      "ok": true,
+      "info": "-17-(-6+5y)+6y-7(1+y)=9+3(-9-2y)+12y"
+    },
+    {
+      "name": "G11 Gleichungsfeld heißt „umgeformte Gleichung“ (Name und Platzhalter)",
+      "ok": true,
+      "info": "['umgeformte Gleichung', '\\\\textcolor{#757575}{\\\\textrm{umgeformte Gleichung}}']"
+    },
+    {
+      "name": "G12 Platz für den Fokusrahmen rundum (≥ 4 px), Level 1–5",
+      "ok": true,
+      "info": "kleinster Abstand je Level [5, 5, 5, 5, 5]"
+    },
+    {
+      "name": "G13 P05: 𝕃 als \\mathbb{L}, Belohnung im Bild, kein „gelöst“",
+      "ok": true,
+      "info": "L '\\\\mathbb{L}=', Code P05, Belohnungen 1, im Bild True, „gelöst“ False"
+    },
+    {
+      "name": "G18 P05: Reihenfolge 𝕃-Zeile, Satz, Belohnung, „Schritt prüfen“ (1.3.1)",
+      "ok": true,
+      "info": "[True, True, True]"
+    },
+    {
+      "name": "G13 P06: 𝕃 als \\mathbb{L}, Belohnung im Bild, kein „gelöst“",
+      "ok": true,
+      "info": "L '\\\\mathbb{L}=', Code P06, Belohnungen 1, im Bild True, „gelöst“ False"
+    },
+    {
+      "name": "G18 P06: Reihenfolge 𝕃-Zeile, Satz, Belohnung, „Schritt prüfen“ (1.3.1)",
+      "ok": true,
+      "info": "[True, True, True]"
+    },
+    {
+      "name": "G14 −7=1x, Umformung :1, −7=x wird als Lösung bestätigt (1.2.1)",
+      "ok": true,
+      "info": "nach +6x L01, nach :1 P03, Belohnungen 1"
+    },
+    {
+      "name": "G15 Lösungsangabe als Bruch und Dezimalzahl (1.2.6)",
+      "ok": true,
+      "info": "'x=\\\\frac{9}{2}=4{,}5'"
+    },
+    {
+      "name": "G16 Arbeitsblatt: Knopf allein über Level 1, Klick baut 20 Aufgaben (a)–(t) mit Lösungen kopfüber, danach wieder Trainer (1.3.0)",
+      "ok": true,
+      "info": "Lage {'ueber': True, 'links': True, 'nachbarn': 0}, Blatt {'drucke': 1, 'marken': '(a)(b)(c)(d)…', 'loesungen': 20, 'breit': True, 'gedreht': 'matrix(-1, 0, 0, -1, 0, 0)', 'titel': 'Lineare Gleichungen Level 5 – mathe-abc.de', 'druckt': True}, danach {'druckt': False, 'titel': 'Lineare Gleichungen Schritt für Schritt lösen'}"
+    },
+    {
+      "name": "G17 Knopf- und Tastentext schwarz (#171717), nicht Systemblau (1.3.1)",
+      "ok": true,
+      "info": "['rgb(23, 23, 23)']"
+    },
+    {
+      "name": "G10 keine Seiten- oder Konsolenfehler",
+      "ok": true,
+      "info": ""
+    }
+  ],
+  "bildschirmfotos_fehlen": []
+}
