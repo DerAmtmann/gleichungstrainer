@@ -341,6 +341,39 @@ test.describe('V – Änderungen 1.2.0', () => {
     await expect(taste.locator('.tasten-formel')).toHaveAttribute('aria-hidden', 'true');
   });
 
+  test('V12 (1.3.0) Gleichung in zwei Hälften: linke und rechte Seite auf derselben Grundlinie (Aufgabe und Verlauf)', async ({ trainer: t, page }) => {
+    // Gemessen wird die Schrift im Bildschirmfoto (keine MathLive-Interna): Ziffern stehen auf der Grundlinie,
+    // ihre Ober- und Unterkante muss links und rechts gleich hoch liegen. Vorher lag die linke Seite bis 1,8 px tiefer.
+    const tinte = async (loc) => {
+      const [bild, bb] = [(await loc.screenshot()).toString('base64'), await loc.boundingBox()];
+      const [oben, unten, hoehe] = await page.evaluate(async (d) => {
+        const bmp = new Image(); bmp.src = 'data:image/png;base64,' + d; await bmp.decode();
+        const c = document.createElement('canvas'); c.width = bmp.width; c.height = bmp.height;
+        const g = c.getContext('2d'); g.drawImage(bmp, 0, 0);
+        const px = g.getImageData(0, 0, bmp.width, bmp.height).data; let o = -1, u = -1;
+        for (let y = 0; y < bmp.height; y++) for (let x = 0; x < bmp.width; x++) { const k = (y * bmp.width + x) * 4; if (px[k] + px[k + 1] + px[k + 2] < 300) { if (o < 0) o = y; u = y; } }
+        return [o, u, bmp.height];
+      }, bild);
+      const s = bb.height / hoehe; // Gerätepixel → CSS-Pixel
+      return [bb.y + oben * s, bb.y + (unten + 1) * s];
+    };
+    const vergleiche = async (zeile, wo) => {
+      const f = zeile.locator('.gleichung math-field');
+      const [l, r] = [await tinte(f.nth(0)), await tinte(f.nth(1))];
+      expect(Math.abs(l[0] - r[0]), `${wo}: Oberkante`).toBeLessThanOrEqual(0.6);
+      expect(Math.abs(l[1] - r[1]), `${wo}: Unterkante`).toBeLessThanOrEqual(0.6);
+    };
+    for (const breite of [1280, 390]) {
+      await page.setViewportSize({ width: breite, height: 900 });
+      await t.aufgabe('-8=-8z-1', 'z');                    // Beispiel aus dem Bildschirmfoto des Auftraggebers
+      await vergleiche(page.locator('#task'), `${breite}px Aufgabe`);
+      await t.feld('operation'); await t.drücke('plus', '1');
+      await t.feld('nextEq'); await t.drücke('minus', '7', 'gleich', 'minus', '8', 'z');
+      await t.prüfen();
+      await vergleiche(page.locator('.historyline').nth(1), `${breite}px Verlauf`);
+    }
+  });
+
   test('V09 (1.2.6) Urheberrechtsvermerk und MathLive-Hinweis; gebündelte Fassung verkleinert, ohne Kommentare', async ({ trainer: t, page, trainerPfad }) => {
     const fuss = page.locator('footer.rechtehinweis');
     await expect(fuss).toBeVisible();

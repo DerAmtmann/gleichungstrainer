@@ -31,6 +31,23 @@ export function gleichungZuLatex(gl, variable, o = {}) {
   return `${affinZuLatex(gl.links, variable, o)}=${affinZuLatex(gl.rechts, variable, o)}`;
 }
 
+/** Gerundeter Wert mit genau zwei Nachkommastellen als LaTeX, z. B. 0{,}30 (Rundungsregel §8.1) */
+export function zweiStellen(r) {
+  const [ganz, nach = ''] = zahlZuLatex(Rational.von(r).gerundet(2), { dezimal: true }).split('{,}');
+  return `${ganz}{,}${nach.padEnd(2, '0')}`;
+}
+
+/**
+ * Lösung zum Vorzeigen (1.2.6, Wunsch des Auftraggebers „z = −5/4 = −1,25“): ganze Zahl allein, sonst Bruch
+ * und Dezimalzahl; nicht abbrechend auf zwei Stellen gerundet mit ≈. Für Rückmeldung und Arbeitsblatt (1.3.0).
+ */
+export function loesungZuLatex(variable, w) {
+  w = Rational.von(w);
+  let s = `${variable}=${zahlZuLatex(w)}`;
+  if (!w.istGanz()) s += w.istEndlicheDezimalzahl() ? `=${zahlZuLatex(w, { dezimal: true })}` : `\\approx ${zweiStellen(w)}`;
+  return s;
+}
+
 /** Lösungsmenge als LaTeX nach Analyse-Ergebnis */
 export function loesungsmengeZuLatex(analyse, o = {}) {
   if (analyse.typ === 'unloesbar') return '\\varnothing';

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="BN01 Figuren = rewardFigures der Referenz (Reihenfolge und Zeichen)" time="0.001217" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN02 Markup = showReward der Referenz (aus dem Quelltext ausgewertet)" time="0.000333" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN03 Animationen und Maße stammen aus dem wörtlichen Original-CSS" time="0.000156" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN04 Auswahl wie im Original: floor(random·6), jede Figur erreichbar, Randwerte" time="0.000184" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN05 Gleichverteilung mit Math.random (60 000 Ziehungen, Chi-Quadrat, α = 0,001)" time="0.005603" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN06 zeige: sichtbar, Markup, Neustart der Einblendanimation" time="0.000238" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN07 höchstens eine Belohnung je Aufgabe, auch bei mehrfachem Auslösen" time="0.000156" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN08 zuruecksetzen/verberge wie hideReward: versteckt und leer; danach erneut belohnbar" time="0.000128" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN09 fehlende Kennung oder fehlender Bereich werden abgewiesen" time="0.000339" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
-	<testcase name="BN10 Modul ist unabhängig von Mathematik und MathLive (keine Importe)" time="0.002076" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN01 Figuren = rewardFigures der Referenz (Reihenfolge und Zeichen)" time="0.001078" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN02 Markup = showReward der Referenz (aus dem Quelltext ausgewertet)" time="0.000351" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN03 Animationen und Maße stammen aus dem wörtlichen Original-CSS" time="0.000163" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN04 Auswahl wie im Original: floor(random·6), jede Figur erreichbar, Randwerte" time="0.000245" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN05 Gleichverteilung mit Math.random (60 000 Ziehungen, Chi-Quadrat, α = 0,001)" time="0.004838" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN06 zeige: sichtbar, Markup, Neustart der Einblendanimation" time="0.000227" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN07 höchstens eine Belohnung je Aufgabe, auch bei mehrfachem Auslösen" time="0.000147" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN08 zuruecksetzen/verberge wie hideReward: versteckt und leer; danach erneut belohnbar" time="0.000127" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN09 fehlende Kennung oder fehlender Bereich werden abgewiesen" time="0.000287" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
+	<testcase name="BN10 Modul ist unabhängig von Mathematik und MathLive (keine Importe)" time="0.001712" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\belohnung\belohnungen.test.mjs"/>
 	<!-- tests 10 -->
 	<!-- suites 0 -->
 	<!-- pass 10 -->
@@ -17,5 +17,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 270.1977 -->
+	<!-- duration_ms 234.4163 -->
 </testsuites>

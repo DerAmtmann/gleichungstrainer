@@ -16,6 +16,7 @@ Die Module tragen die Nummern aus dem Originalmasterprompt (§5). Abhängigkeite
 | M8 Abschluss | `abschluss/abschluss.js` | Endform (gelöst, Hinweis B05/B06/L01/L02), Rundung, Lösungsmenge ∅/ℝ. | nein |
 | M9 Rückmeldung | `rueckmeldung/texte.js` | Schülertexte zu den Katalogcodes; die Prüfmodule liefern nur Codes. | nein |
 | M10 Belohnung | `baukasten/belohnung/belohnungen.js` | Belohnungsfiguren des Originals, höchstens einmal je Aufgabe. | ja |
+| Arbeitsblatt (1.3.0) | `arbeitsblatt/arbeitsblatt.js` + Druckansicht `oberflaeche/druckblatt.js` | 20 Gleichungen eines Levels (a) … (t) mit Lösungen aus M3/M4; Druckansicht einer A4-Seite, Lösungen kopfüber, PDF über den Druckdialog des Browsers. | nur die Druckansicht |
 
 Was ein weiterer Trainer wiederverwenden kann, liegt in `baukasten/` (siehe `baukasten/README.md`). Fachliche Teile wie Kern, Generator, Schrittprüfung und Texte schreibt jeder Trainer selbst. Als Vorlage dienen die Ordner hier.
 
@@ -23,4 +24,5 @@ Was ein weiterer Trainer wiederverwenden kann, liegt in `baukasten/` (siehe `bau
 - **Neue Aufgabenart oder Zahlenbereich:** `konfiguration.js`, dann `generator/`.
 - **Neue Fehlermeldung:** Code im Katalog (`03_Dokumentation/03_Fehlermeldungen.md`), Erkennung in `strategie/diagnose.js` oder `abschluss/`, Text in `rueckmeldung/texte.js`.
 - **Andere Tasten:** `tastatur/belegung.js`.
+- **Arbeitsblatt (Anzahl, Text, Logo):** `arbeitsblatt/arbeitsblatt.js` (Anzahl), `oberflaeche/druckblatt.js` (Kopf, Logo), `design/trainer.css` Abschnitt 10 (Seitenmaße).
 - **Aussehen:** `design/trainer.css`. `baukasten/layout/original.css` ist eine wörtliche Kopie des Originals und wird nie von Hand geändert.

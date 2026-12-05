@@ -7,7 +7,9 @@ import { ladeMathLive, richteEingabefeldEin, statischeFormel, statischeGleichung
 import { baueTastatur, Fokusverwalter } from '../baukasten/tastatur/tastatur.js';
 import { BELEGUNG_LINEAR } from '../tastatur/belegung.js';
 import { erstelleAblauf, verarbeite } from '../ablauf/ablauf.js';
-import { zahlZuLatex } from '../kern/index.js';
+import { loesungZuLatex } from '../kern/index.js';
+import { erstelleArbeitsblatt } from '../arbeitsblatt/arbeitsblatt.js';
+import { druckeArbeitsblatt } from './druckblatt.js';
 import { text, art } from '../rueckmeldung/texte.js';
 import { erstelleBelohnung } from '../baukasten/belohnung/belohnungen.js';
 
@@ -82,12 +84,6 @@ function zeigeVerlauf() {
 }
 
 // ---------------------------------------------------------------- Rückmeldung
-/** Gerundeter Wert mit genau zwei Nachkommastellen als LaTeX, z. B. 0{,}30 (Rundungsregel §8.1) */
-function zweiStellen(r) {
-  const [ganz, nach = ''] = zahlZuLatex(r, { dezimal: true }).split('{,}');
-  return `${ganz}{,}${nach.padEnd(2, '0')}`;
-}
-
 function rueckmeldung(ergebnis) {
   const fb = $('feedback');
   // 1.2.6: Nach dem Lösen einer Gleichung steht der Satz direkt unter der fertigen Gleichung, vor der
@@ -100,18 +96,11 @@ function rueckmeldung(ergebnis) {
   fb.dataset.code = ergebnis.code;
   const v = z.weg.variable;
   if (ergebnis.code === 'P03' || ergebnis.code === 'P04') {
-    // 1.2.6: Bruch und Dezimalzahl nebeneinander, damit Schüler ihre Form wiedererkennen
-    // (Wunsch des Auftraggebers: „z = −5/4 = −1,25“); nicht abbrechend: auf zwei Stellen gerundet mit ≈
-    const w = ergebnis.abschluss.wert;
-    let loesung = `${v}=${zahlZuLatex(w)}`;
-    if (!w.istGanz()) {
-      loesung += w.istEndlicheDezimalzahl()
-        ? `=${zahlZuLatex(w, { dezimal: true })}`
-        : `\\approx ${zweiStellen(ergebnis.gerundet?.wert ?? w.gerundet(2))}`;
-    }
+    // 1.2.6: Bruch und Dezimalzahl nebeneinander (Wunsch des Auftraggebers: „z = −5/4 = −1,25“);
+    // 1.3.0: Formatierung im Kern, gemeinsam mit dem Arbeitsblatt
     const span = document.createElement('span');
     span.className = 'solution-math';
-    span.append(statischeFormel(loesung));
+    span.append(statischeFormel(loesungZuLatex(v, ergebnis.abschluss.wert)));
     fb.append(document.createTextNode(' Lösung: '), span, document.createTextNode('.'));
   }
 }
@@ -189,6 +178,8 @@ async function start() {
     sende({ typ: 'level', level: Number(b.dataset.level) });
   }));
   $('newTask').addEventListener('click', () => neueAufgabe());
+  // 1.3.0: Arbeitsblatt mit 20 Gleichungen des gewählten Levels und Lösungen zum Drucken bzw. als PDF
+  $('arbeitsblatt').addEventListener('click', () => { if (bereit) druckeArbeitsblatt($('druckblatt'), erstelleArbeitsblatt(z.level)); });
   $('check').addEventListener('click', pruefe);
   baueTastatur($('mathKeypad'), { fokus, sonder: sondertaste, bereit: () => bereit }, BELEGUNG_LINEAR);
   try {
