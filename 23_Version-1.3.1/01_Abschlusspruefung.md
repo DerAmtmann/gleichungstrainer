@@ -1,4 +1,4 @@
-# Version 1.3.1: Abschlussprüfung vor der Veröffentlichung (rc.1, rc.2)
+# Version 1.3.1: Abschlussprüfung vor der Veröffentlichung (rc.1 bis rc.3)
 
 | | |
 |---|---|
@@ -99,3 +99,12 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
   - 1 715 Browsertests bestanden, 5 fehlgeschlagen, 3 wackelig, 39 übersprungen.
   - Fehlschläge und 2 der wackeligen Tests sind ausschließlich die bekannten Laborbefunde F07/F08 (MathLive 0.111.4, `sim-android-pixel7`).
   - Wackelig im Trainer: E07 unter `gebuendelt-webkit`, Zeitüberschreitung nach 30 s beim Klicken, im zweiten Versuch bestanden. Das ist dieselbe bekannte Zeitüberschreitung des Playwright-WebKit unter Windows wie bei B02/BF03 (siehe 4).
+
+## 7. Version 1.3.1-rc.3: Reihenfolge Satz und Belohnung bei ∅ und ℝ
+- **Meldung des Auftraggebers** (beim iPad-Lauf 47 beobachtet): Bei Gleichungen ohne Lösung oder mit allen reellen Zahlen als Lösung erschien erst die Belohnung, darunter der Abschlusssatz. Abgesprochen ist: erst der Satz, darunter die Belohnung.
+- **Ursache:** In 1.2.6 wurde der Satz nur bei eindeutiger Lösung vor die Belohnung gesetzt; bei ∅/ℝ blieb er über „Schritt prüfen“, die Belohnung aber unter der Aufgabe (Bildschirmfoto `berichte/lauf-47-ipad-1.3.1-rc2/06-P06.png`).
+- **Änderung** in `src/oberflaeche/trainer.js`, `rueckmeldung`: Bei ∅/ℝ rückt die Belohnung direkt unter den Satz. Reihenfolge jetzt: Lösungsweg, 𝕃-Zeile mit Eingabe, Satz, Belohnung, „Schritt prüfen“. Mit einer neuen Aufgabe kehrt der Belohnungsplatz unter die Aufgabe zurück. Bei eindeutiger Lösung ändert sich nichts.
+- **Tests:**
+  - V03–V05 (P05, P06) prüfen jetzt die Lage der vier Elemente, die Sichtbarkeit des Satzes und die Rückkehr bei neuer Aufgabe; mit V06, V10, V13 in allen 9 Browserprojekten bestanden.
+  - **Gegenprobe:** Ohne die Korrektur schlagen V03–V05 für P05 und P06 fehl.
+  - Gerätetest: neu G18 in `geraetetest/ios_safari.py` (Reihenfolge auf dem echten iPad).

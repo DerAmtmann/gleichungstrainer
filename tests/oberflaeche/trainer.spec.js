@@ -236,9 +236,22 @@ test.describe('V – Änderungen 1.2.0', () => {
       expect((await t.zustand()).feedback).toBe(code);
       await expect(page.locator('#successReward')).toBeVisible();
       await expect(page.locator('#successReward .reward-figure')).toBeInViewport();
+      await expect(t.feedback()).toBeInViewport();
       expect((await t.zustand()).belohnungen).toBe(1);
       await expect(page.locator('.historyline').last().locator('.opwrap')).toBeEmpty();
       await expect(page.locator('#task')).not.toContainText('gelöst');
+      // 1.3.1 (Meldung des Auftraggebers): erst 𝕃-Zeile, dann der Satz, darunter die Belohnung, dann „Schritt prüfen“
+      const lage = await page.evaluate(() => {
+        const r = (id) => document.getElementById(id).getBoundingClientRect();
+        return { menge: r('mengenZeile').bottom, satzOben: r('feedback').top, satzUnten: r('feedback').bottom,
+          belohnungOben: r('successReward').top, belohnungUnten: r('successReward').bottom, pruefen: r('check').top };
+      });
+      expect(lage.satzOben).toBeGreaterThanOrEqual(lage.menge);
+      expect(lage.belohnungOben).toBeGreaterThanOrEqual(lage.satzUnten);
+      expect(lage.pruefen).toBeGreaterThanOrEqual(lage.belohnungUnten);
+      // Neue Aufgabe: Belohnungsplatz wieder unter der Aufgabe, Satz über „Schritt prüfen“
+      await t.aufgabe('x+1=2');
+      expect(await page.evaluate(() => [document.getElementById('task').nextElementSibling.id, document.getElementById('feedback').nextElementSibling.id])).toEqual(['successReward', 'check']);
     });
   }
 

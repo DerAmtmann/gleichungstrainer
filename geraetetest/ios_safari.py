@@ -196,7 +196,10 @@ async def main():
                 geloestText = await jsj("document.getElementById('task').innerText.includes('gelöst')")
                 pruefe(f'G13 {code}: 𝕃 als \\mathbb{{L}}, Belohnung im Bild, kein „gelöst“', L == '\\mathbb{L}=' and z['feedback'] == code and z['belohnungen'] == 1 and imBild and not geloestText,
                        f"L {L!r}, Code {z['feedback']}, Belohnungen {z['belohnungen']}, im Bild {imBild}, „gelöst“ {geloestText}")
-                await bild(f'06-{code}', '#successReward')
+                # Version 1.3.1: erst 𝕃-Zeile, dann Satz, darunter Belohnung, dann „Schritt prüfen“
+                lage = await jsj("(()=>{const r=(i)=>document.getElementById(i).getBoundingClientRect();return [r('mengenZeile').bottom<=r('feedback').top+0.5, r('feedback').bottom<=r('successReward').top+0.5, r('successReward').bottom<=r('check').top+0.5]})()")
+                pruefe(f'G18 {code}: Reihenfolge 𝕃-Zeile, Satz, Belohnung, „Schritt prüfen“ (1.3.1)', lage == [True, True, True], repr(lage))
+                await bild(f'06-{code}', '#mengenZeile')
             # Version 1.2.1: −7=1x, Umformung :1, −7=x ist gelöst
             await js("trainerTest.setzeAufgabe('-7-6x=-5x','x');window.scrollTo(0,0);return 1")
             await asyncio.sleep(0.5)

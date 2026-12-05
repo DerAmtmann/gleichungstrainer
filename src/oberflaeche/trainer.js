@@ -88,8 +88,13 @@ function rueckmeldung(ergebnis) {
   const fb = $('feedback');
   // 1.2.6: Nach dem Lösen einer Gleichung steht der Satz direkt unter der fertigen Gleichung, vor der
   // Belohnung (Wunsch des Auftraggebers); sonst wie im Original über „Schritt prüfen“.
-  const obenAn = z.phase === 'geloest' && !z.weg.loesungsmenge;
+  // 1.3.1: Auch bei ∅/ℝ gilt „erst der Satz, darunter die Belohnung“ (Meldung des Auftraggebers). Der Satz
+  // bleibt dort unter der Lösungsmengen-Zeile über „Schritt prüfen“; die Belohnung rückt unter den Satz.
+  const mitMenge = z.phase === 'geloest' && z.weg.loesungsmenge;
+  const obenAn = z.phase === 'geloest' && !mitMenge;
+  if (!mitMenge) $('task').after($('successReward'));   // zuerst den Belohnungsplatz, dann den Satz setzen
   if (obenAn) $('successReward').before(fb); else $('check').before(fb);
+  if (mitMenge) fb.after($('successReward'));
   if (!ergebnis) { fb.className = 'feedback'; fb.textContent = ''; delete fb.dataset.code; return; }
   fb.className = 'feedback ' + { erfolg: 'good', hinweis: 'hint', fehler: 'bad' }[art(ergebnis.code)];
   fb.replaceChildren(document.createTextNode(text(ergebnis.code)));
