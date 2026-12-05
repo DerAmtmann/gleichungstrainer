@@ -5,7 +5,7 @@
 | Datum | 2026-12-04 (rc.1), 2026-12-05 (rc.2) |
 | Anlass | Frage des Auftraggebers, wie sich der Quelltext beim Hochladen auf eine eigene Homepage vor dem Kopieren schützen lässt. Er wählte: Code verkleinern und verschleiern, Urheberrechtsvermerk, MathLive-Lizenzhinweis. Außerdem soll das Repository privat werden. |
 | Grundlage | Version 1.2.5 (Markierung `v1.2.5`) |
-| Status | **Abnahme offen** |
+| Status | **abgenommen als 1.2.6** (2026-12-05), siehe `02_Abnahme_1.2.6.md` |
 | Entscheidungen des Auftraggebers | Urheber zunächst „Dennier Eigenverlag“, mit rc.2 geändert in „mathe-abc.de“. Erlaubt ist nur die Nutzung: „Nutzung im Unterricht und zum Üben erlaubt; Kopieren, Verändern und Weitergeben des Programmcodes nicht gestattet.“ |
 
 ## Grenzen des Schutzes (dem Auftraggeber so erklärt)
