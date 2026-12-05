@@ -93,7 +93,8 @@ Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`
   - Vorher: Chromium/Firefox #000, WebKit 80 % Schwarz, Safari auf iPad/iPhone Systemblau.
   - Der ausgewählte Level-Knopf und „Schritt prüfen“ bleiben weiß, weil ihre Regeln spezifischer sind.
 - **Neuer Test V13** (`tests/oberflaeche/trainer.spec.js`): in allen 9 Browserprojekten bestanden. **Gegenprobe:** Ohne die Regel schlägt V13 in Chromium und WebKit fehl.
-- **Gerätetest:** G17 in `geraetetest/ios_safari.py` prüft die Farbe in echtem Safari (Ergebnis siehe unten).- **Volle Regression Lauf 46** (`npm test`, lokal unter Windows, 2026-12-05, 38 Minuten, `berichte/lauf-46-version-1.3.1/BERICHT.md`):
+- **Gerätetest:** G17 in `geraetetest/ios_safari.py` prüft die Farbe in echtem Safari – **Lauf 47, echtes iPad, Online-Fassung (Commit fe14ab0): 22/22 bestanden**, G17 `rgb(23, 23, 23)`.
+  - Bildschirmfoto `berichte/lauf-47-ipad-1.3.1-rc2/08-knopfleiste.png`: Arbeitsblatt-, Level- und „Neue Aufgabe“-Knopf schwarz beschriftet, Level 5 (ausgewählt) weiß auf Schwarz.- **Volle Regression Lauf 46** (`npm test`, lokal unter Windows, 2026-12-05, 38 Minuten, `berichte/lauf-46-version-1.3.1/BERICHT.md`):
   - Node-Tests alle bestanden.
   - 1 715 Browsertests bestanden, 5 fehlgeschlagen, 3 wackelig, 39 übersprungen.
   - Fehlschläge und 2 der wackeligen Tests sind ausschließlich die bekannten Laborbefunde F07/F08 (MathLive 0.111.4, `sim-android-pixel7`).
