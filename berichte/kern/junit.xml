@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testsuite name="Zahlen" time="0.006957" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.918Z" hostname="ASB-NB-R011">
-		<testcase name="Z01 positive und negative ganze Zahlen, Null" time="0.002800" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="Z02 positive und negative Brüche, Lang- und Kurzform von MathLive" time="0.000963" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="Z03 gekürzte und ungekürzte Brüche: gleicher Wert, Struktur bleibt erhalten" time="0.000832" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="Z04 endliche Dezimalzahlen mit Dezimalkomma {,}, exakt" time="0.000495" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="Z05 unvollständige Dezimalzahlen (MathLive: Komma ohne Ziffer davor wird gewöhnliches ,)" time="0.000358" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Zahlen" time="0.006135" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.073Z" hostname="ASB-NB-R011">
+		<testcase name="Z01 positive und negative ganze Zahlen, Null" time="0.002261" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="Z02 positive und negative Brüche, Lang- und Kurzform von MathLive" time="0.000743" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="Z03 gekürzte und ungekürzte Brüche: gleicher Wert, Struktur bleibt erhalten" time="0.000846" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="Z04 endliche Dezimalzahlen mit Dezimalkomma {,}, exakt" time="0.000557" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="Z05 unvollständige Dezimalzahlen (MathLive: Komma ohne Ziffer davor wird gewöhnliches ,)" time="0.000489" classname="Zahlen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Lineare Terme und Struktur" time="0.005063" disabled="0" errors="0" tests="9" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.934Z" hostname="ASB-NB-R011">
-		<testcase name="T01 Koeffizienten und implizite Multiplikation" time="0.000533" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T02 Plusklammer und Minusklammer" time="0.000456" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T03 positive und negative Klammerfaktoren" time="0.000883" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T04 Summandenreihenfolge ist für den Wert gleichgültig" time="0.000496" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T05 Zusammenfassen gleichartiger Terme" time="0.000486" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T06 Division durch Zahlen (÷, :, /, \frac)" time="0.000409" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T07 verschachtelte und eckige Klammern als Schülerzwischenschritt (linear zulässig)" time="0.000490" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T08 AST bewahrt Vorzeichen, Summanden und Klammern" time="0.000474" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="T09 Leerraum- und Größenbefehle von MathLive werden ignoriert" time="0.000179" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Lineare Terme und Struktur" time="0.005290" disabled="0" errors="0" tests="9" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.085Z" hostname="ASB-NB-R011">
+		<testcase name="T01 Koeffizienten und implizite Multiplikation" time="0.000687" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T02 Plusklammer und Minusklammer" time="0.000572" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T03 positive und negative Klammerfaktoren" time="0.000737" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T04 Summandenreihenfolge ist für den Wert gleichgültig" time="0.000514" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T05 Zusammenfassen gleichartiger Terme" time="0.000470" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T06 Division durch Zahlen (÷, :, /, \frac)" time="0.000386" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T07 verschachtelte und eckige Klammern als Schülerzwischenschritt (linear zulässig)" time="0.000441" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T08 AST bewahrt Vorzeichen, Summanden und Klammern" time="0.000511" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="T09 Leerraum- und Größenbefehle von MathLive werden ignoriert" time="0.000244" classname="Lineare Terme und Struktur" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Drei Lösungstypen (Original §6)" time="0.001681" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.940Z" hostname="ASB-NB-R011">
-		<testcase name="L01 genau eine Lösung: ganzzahlig, Bruch, Dezimal, negativ, null" time="0.000734" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="L02 keine Lösung" time="0.000223" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="L03 allgemeingültig" time="0.000162" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="L04 Variablen y und z gleichwertig" time="0.000135" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="L05 variablenfreie Aussage erkennen" time="0.000190" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Drei Lösungstypen (Original §6)" time="0.002378" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.089Z" hostname="ASB-NB-R011">
+		<testcase name="L01 genau eine Lösung: ganzzahlig, Bruch, Dezimal, negativ, null" time="0.001066" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="L02 keine Lösung" time="0.000334" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="L03 allgemeingültig" time="0.000307" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="L04 Variablen y und z gleichwertig" time="0.000184" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="L05 variablenfreie Aussage erkennen" time="0.000189" classname="Drei Lösungstypen (Original §6)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Unzulässige Eingaben" time="0.005824" disabled="0" errors="0" tests="10" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.938Z" hostname="ASB-NB-R011">
-		<testcase name="F01 Division durch null (Term und Operation)" time="0.000559" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F02 Multiplikation mit null als Operation" time="0.000690" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F03 variable Nenner und Divisoren" time="0.000395" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F04 variabler Multiplikator" time="0.000216" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F05 falsche Variable – JEDES Vorkommen (Regression: alter Tokenizer prüfte nur das erste)" time="0.000284" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F06 nichtlineare Ausdrücke (Original §13)" time="0.000536" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F07 Gleichheitszeichen: keines, mehrere" time="0.000230" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F08 unvollständige Eingaben" time="0.000479" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F09 gemischte Zahl 2\frac12 wird nicht still als Produkt gelesen (gemischte Zahlen entfallen, Auftraggeber 2026-12-04)" time="0.000200" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="F10 technische Grenzen" time="0.001794" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Unzulässige Eingaben" time="0.005758" disabled="0" errors="0" tests="10" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.087Z" hostname="ASB-NB-R011">
+		<testcase name="F01 Division durch null (Term und Operation)" time="0.000718" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F02 Multiplikation mit null als Operation" time="0.000869" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F03 variable Nenner und Divisoren" time="0.000356" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F04 variabler Multiplikator" time="0.000160" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F05 falsche Variable – JEDES Vorkommen (Regression: alter Tokenizer prüfte nur das erste)" time="0.000249" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F06 nichtlineare Ausdrücke (Original §13)" time="0.000300" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F07 Gleichheitszeichen: keines, mehrere" time="0.000180" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F08 unvollständige Eingaben" time="0.000673" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F09 gemischte Zahl 2\frac12 wird nicht still als Produkt gelesen (gemischte Zahlen entfallen, Auftraggeber 2026-12-04)" time="0.000192" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="F10 technische Grenzen" time="0.001597" classname="Unzulässige Eingaben" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Umformungsoperationen" time="0.002414" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.943Z" hostname="ASB-NB-R011">
-		<testcase name="O01 Addition/Subtraktion: Vorzeichen gehört zum ganzen Term (Regression „−5x−6“)" time="0.000508" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="O02 Multiplikation und Division mit rationaler Zahl" time="0.000471" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="O03 Termumformung T (auch als \mathrm{T})" time="0.000208" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="O04 fehlende/ungültige Operation" time="0.000256" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="O05 Anwenden auf beide Seiten, exakt" time="0.000670" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Umformungsoperationen" time="0.002500" disabled="0" errors="0" tests="5" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.092Z" hostname="ASB-NB-R011">
+		<testcase name="O01 Addition/Subtraktion: Vorzeichen gehört zum ganzen Term (Regression „−5x−6“)" time="0.000543" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="O02 Multiplikation und Division mit rationaler Zahl" time="0.000478" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="O03 Termumformung T (auch als \mathrm{T})" time="0.000217" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="O04 fehlende/ungültige Operation" time="0.000279" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="O05 Anwenden auf beide Seiten, exakt" time="0.000687" classname="Umformungsoperationen" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" time="0.001468" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.945Z" hostname="ASB-NB-R011">
-		<testcase name="V01 falsche Operation trotz gleicher Lösungsmenge wird erkennbar (Original §15.1)" time="0.000382" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="V02 richtige Operation: Seiten wertgleich, auch bei Seitenwechsel" time="0.000224" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="V03 Termumformung erhält Seitenwerte (Regression: 3(x+2)=9 → 3x+6=9 akzeptieren)" time="0.000569" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="V04 Gleichungen in verschiedenen Variablen nicht vermischt" time="0.000099" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" time="0.002062" disabled="0" errors="0" tests="4" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.093Z" hostname="ASB-NB-R011">
+		<testcase name="V01 falsche Operation trotz gleicher Lösungsmenge wird erkennbar (Original §15.1)" time="0.000449" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="V02 richtige Operation: Seiten wertgleich, auch bei Seitenwechsel" time="0.000375" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="V03 Termumformung erhält Seitenwerte (Regression: 3(x+2)=9 → 3x+6=9 akzeptieren)" time="0.000908" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="V04 Gleichungen in verschiedenen Variablen nicht vermischt" time="0.000101" classname="Vergleich von Gleichungen (Grundlage der Schrittprüfung in Phase 8)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Lösungsmenge (Feld D)" time="0.001638" disabled="0" errors="0" tests="2" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.946Z" hostname="ASB-NB-R011">
-		<testcase name="M01 ∅ und ℝ in MathLive-Form und Varianten" time="0.000401" classname="Lösungsmenge (Feld D)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="M02 ungültige Symbole → L05" time="0.000978" classname="Lösungsmenge (Feld D)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Lösungsmenge (Feld D)" time="0.000671" disabled="0" errors="0" tests="2" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.095Z" hostname="ASB-NB-R011">
+		<testcase name="M01 ∅ und ℝ in MathLive-Form und Varianten" time="0.000283" classname="Lösungsmenge (Feld D)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="M02 ungültige Symbole → L05" time="0.000262" classname="Lösungsmenge (Feld D)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testsuite name="Ausgabe nach Schreibkonventionen (Original §14)" time="0.002393" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-05T09:53:07.947Z" hostname="ASB-NB-R011">
-		<testcase name="A01 Koeffizienten ±1, Nullsummanden, Brüche, Dezimalkomma" time="0.000704" classname="Ausgabe nach Schreibkonventionen (Original §14)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="A02 Lösungsmenge als LaTeX" time="0.000295" classname="Ausgabe nach Schreibkonventionen (Original §14)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
-		<testcase name="A03 Rundlauf: Ausgabe wird vom Parser wieder exakt gelesen" time="0.000567" classname="Ausgabe nach Schreibkonventionen (Original §14)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+	<testsuite name="Ausgabe nach Schreibkonventionen (Original §14)" time="0.001965" disabled="0" errors="0" tests="3" failures="0" skipped="0" timestamp="2026-12-05T12:27:18.098Z" hostname="ASB-NB-R011">
+		<testcase name="A01 Koeffizienten ±1, Nullsummanden, Brüche, Dezimalkomma" time="0.000567" classname="Ausgabe nach Schreibkonventionen (Original §14)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="A02 Lösungsmenge als LaTeX" time="0.000772" classname="Ausgabe nach Schreibkonventionen (Original §14)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
+		<testcase name="A03 Rundlauf: Ausgabe wird vom Parser wieder exakt gelesen" time="0.000415" classname="Ausgabe nach Schreibkonventionen (Original §14)" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\gleichung.test.mjs"/>
 	</testsuite>
-	<testcase name="R01 Kürzen und positiver Nenner" time="0.001631" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="R02 Grundrechenarten exakt (kein Gleitkomma)" time="0.000625" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="R03 Vergleich, Vorzeichen, Ganzzahligkeit" time="0.000254" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="R04 Einlesen von Ganzzahlen, Brüchen und Dezimalzahlen (Komma und Punkt)" time="0.000448" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="R05 Endliche Dezimalzahlen erkennen und schreiben" time="0.000429" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="R06 Rundung auf zwei Stellen, Halbwerte vom Nullpunkt weg (Regression −0,125 → −0,13)" time="0.001253" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="R07 Große Zahlen ohne Genauigkeitsverlust; JSON verlustfrei" time="0.000917" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
-	<testcase name="Z01 zufällige lineare Terme: Kernwert = unabhängige Referenz" time="0.251816" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
-	<testcase name="Z02 zufällige Gleichungen inkl. erzwungener Sonderfälle: Lösungstyp und Lösung unabhängig geprüft" time="0.358305" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
-	<testcase name="Z03 eingeschleuste unzulässige Bestandteile werden immer erkannt" time="0.042563" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
-	<testcase name="Z04 Rundlauf: formatierte Normalform wird exakt wieder gelesen" time="0.090497" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
+	<testcase name="R01 Kürzen und positiver Nenner" time="0.001176" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="R02 Grundrechenarten exakt (kein Gleitkomma)" time="0.000721" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="R03 Vergleich, Vorzeichen, Ganzzahligkeit" time="0.000258" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="R04 Einlesen von Ganzzahlen, Brüchen und Dezimalzahlen (Komma und Punkt)" time="0.000511" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="R05 Endliche Dezimalzahlen erkennen und schreiben" time="0.000450" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="R06 Rundung auf zwei Stellen, Halbwerte vom Nullpunkt weg (Regression −0,125 → −0,13)" time="0.000532" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="R07 Große Zahlen ohne Genauigkeitsverlust; JSON verlustfrei" time="0.000854" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\rational.test.mjs"/>
+	<testcase name="Z01 zufällige lineare Terme: Kernwert = unabhängige Referenz" time="0.203480" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
+	<testcase name="Z02 zufällige Gleichungen inkl. erzwungener Sonderfälle: Lösungstyp und Lösung unabhängig geprüft" time="0.288571" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
+	<testcase name="Z03 eingeschleuste unzulässige Bestandteile werden immer erkannt" time="0.037319" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
+	<testcase name="Z04 Rundlauf: formatierte Normalform wird exakt wieder gelesen" time="0.073347" classname="test" file="C:\Users\ASB-NB\Desktop\Gleichungstrainer Claude\tests\kern\zufall.test.mjs"/>
 	<!-- tests 54 -->
 	<!-- suites 8 -->
 	<!-- pass 54 -->
@@ -77,5 +77,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 1175.1998 -->
+	<!-- duration_ms 965.6272 -->
 </testsuites>

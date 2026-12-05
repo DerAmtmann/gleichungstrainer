@@ -1,0 +1,86 @@
+# Version 1.3.1-rc.1: Abschlussprüfung vor der Veröffentlichung
+
+| | |
+|---|---|
+| Datum | 2026-12-05 |
+| Anlass | Frage des Auftraggebers, ob der Trainer veröffentlichungsreif ist; Auftrag: „Ich nehme 1.3.0 ab und danach führe die Abschlussprüfung durch.“ |
+| Grundlage | Version 1.3.0 (Markierung `v1.3.0`) |
+| Status | **Abnahme offen** |
+
+## 1. Code-Durchsicht der Änderungen seit 1.2.5
+Durchgesehen wurde der vollständige Unterschied `v1.2.5` → `v1.3.0` in `src/`, `tools/` und `trainer/index.html`: 9 Dateien, rund 200 Zeilen.
+
+**Ergebnis:**
+- Kein Rechen- oder Ablauffehler.
+- Kein Zugriff auf MathLive-Interna; nur öffentliche Methoden (`insert`, `value`) und dokumentierte Ereignisse.
+- Die Module bleiben getrennt: Das Arbeitsblatt (Daten) kommt ohne DOM aus, die Druckansicht liegt in der Oberfläche, die Lösungsform im Kern.
+
+**Bereinigt, ohne Verhaltensänderung:**
+- Kommentar zur reduzierten Bewegung (`trainer.css`, Abschnitt 9b) auf den Stand von 1.2.6 gebracht. Vorher stand dort noch „danach ruhig“ ohne die 5 s.
+- Überlange Kommentarzeilen in `druckblatt.js` und `trainer.css`, Abschnitt 10, umbrochen; „auf dem Kopf“ → „kopfüber“ wie auf dem Blatt.
+- `src/README.md` nennt kein Logo mehr.
+- `zweiStellen` in `kern/format.js` wird nur in der Datei selbst genutzt und ist nicht mehr exportiert.
+
+**Offen gelassen** (nur auf echtem Gerät beurteilbar, siehe 3): Unter iOS wird `window.print()` nach zwei Bildwechseln aufgerufen, damit die Formeln gesetzt sind.
+
+## 2. Befund `hatDezimal` (offen seit 1.2.5) entschieden
+- **Entscheidung des Auftraggebers:** „Bruch ist kein Runden“.
+- **Änderung** in `strategie/diagnose.js`: Beim Suchen nach Dezimalzahlen werden Zähler und Nenner eines Bruchs durchsucht. Vorher galt jeder Bruch als Treffer.
+- **Wirkung:** Nur die Auswahl der Fehlermeldung ändert sich. Ob ein Schritt angenommen wird, bleibt gleich.
+
+| Schritt | vorher | jetzt |
+|---|---|---|
+| 3x = 1 \| : 3 → x = 33/100 | Z02 „mit exakten Werten weiterrechnen“ | D01 „Division nicht korrekt“ |
+| x + ⅓ = 2 \| T → x + 33/100 = 2 | O02 | B01 „Überprüfe deine Bruchrechnung“ |
+| 3x = 1 \| : 3 → x = 0,33 | P04 (gerundet, gelöst) | unverändert P04 |
+
+- **Neuer Test O06** (`tests/strategie/schritt.test.mjs`). Er prüft die Beispiele oben, dazu eine Kommazahl im Bruch, die weiterhin als Dezimalzahl zählt. **Gegenprobe:** Mit dem alten Verhalten schlägt O06 fehl (Z02 statt D01).
+
+## 3. Reales Gerät: iPad in echtem Safari
+- **Gerät:** iPad (iPad11,6, iPadOS 18.6.2), per USB, Fernautomation von Safari (`geraetetest/ios_safari.py`).
+- **Geprüft wurde die Online-Fassung** mit dem Stand dieser Version (Commit 9e50964).
+- **Lauf 44:** **21/21 bestanden**. Bericht und Bildschirmfotos liegen in `berichte/lauf-44-ipad-1.3.1/`.
+  - G01–G14 wie bisher: Laden, Tasten, Eingabe, Lösen, Fehlermeldung, Level 1–5, ∅/ℝ, Fokusrahmen, Faktor 1.
+  - **neu G15:** Die Lösung erscheint als Bruch und Dezimalzahl (x = 9/2 = 4,5).
+  - **neu G16, Arbeitsblatt:**
+    - Der Knopf steht allein über Level 1.
+    - Ein Klick baut 20 Aufgaben (a)–(t) und 20 Lösungen; die Formeln sind gesetzt, die Lösungen gedreht.
+    - Der Titel für den Dateinamen wird gesetzt.
+    - Danach ist die Seite wieder der Trainer.
+  - Es gab keine Seiten- oder Konsolenfehler.
+- **Grenzen:**
+  - Die Fernautomation stellt keine echten Fingertipps zu.
+  - Der echte Druckdialog wurde nicht bedient: `window.print` wird im Test nur gezählt. Ob iPadOS das Blatt beim echten Drucken bzw. Teilen als PDF einseitig ausgibt, ist damit **nicht geprüft**.
+- **Bildschirmleser-Prüfung (`ios_bedienungshilfen.py`):**
+  - Sie hing nach der Fernautomation ohne Ausgabe und wurde nach 400 s abgebrochen. **Nicht geprüft**, gewertet nur der Stand mit 1.2.1 (15/15).
+  - Wahrscheinliche Ursache: Das Skript braucht einen normalen Safari-Tab, Safari war aber noch im Automationsmodus. Das ist aus Phase 5 bekannt.
+  - Neu für Hilfsmittel ist nur ein gewöhnlicher Knopf mit sichtbarem Text. Den Druckbereich verbirgt `aria-hidden`.
+- **iPhone und Galaxy S10** standen nicht zur Verfügung. Zuletzt geprüft wurden sie mit 1.2.1.
+- **Beobachtung im Bildschirmfoto:**
+  - In Safari auf dem iPad sind die Beschriftungen aller Knöpfe der Leiste blau (Systemfarbe von Safari), nicht schwarz.
+  - Ursache ist das Original-CSS: `button{…}` setzt keine Textfarbe, das Original zeigt dasselbe.
+  - Eine Änderung (`color` erben) wäre eine begründete Abweichung vom Original und ist **nicht umgesetzt** – Entscheidung des Auftraggebers.
+
+## 4. Volle Regression
+**Lauf 45**, `npm test`, lokal unter Windows, 2026-12-05, 37 Minuten. Bericht: `berichte/lauf-45-version-1.3.1/BERICHT.md`.
+- Node-Tests alle bestanden, einschließlich O06, AW01–AW03 und der Designprüfung.
+- 1 706 Browsertests bestanden, 4 fehlgeschlagen, 4 wackelig, 39 übersprungen.
+- Die 4 Fehlschläge und 3 der wackeligen Tests sind ausschließlich die bekannten Laborbefunde F07/F08 (MathLive 0.111.4, `sim-android-pixel7`).
+- **Wackelig im Trainer: B02 unter WebKit**, Zeitüberschreitung nach 30 s beim Klicken, im zweiten Versuch bestanden.
+  - Nachprüfung je 8 × in `oberflaeche-webkit` und `gebuendelt-webkit` ohne Wiederholung: 2 von 16 fehlgeschlagen.
+  - Mit dem unveränderten Stand `v1.3.0`: 1 von 16.
+  - Es ist dieselbe bestehende Zeitüberschreitung des Playwright-WebKit unter Windows wie bei BF03 (seit 1.2.2 bekannt), keine Folge von 1.3.1.
+  - Auf dem echten iPad (Safari) bestand der gesamte Ablauf, siehe 3.
+
+## 5. Stand der Veröffentlichungsreife
+| Punkt | Stand |
+|---|---|
+| Fachlich (Kern, Generator, Schrittprüfung, Abschluss, alle 5 Level) | geprüft, keine offenen Befunde |
+| Code-Durchsicht | erledigt (1.2.5 vollständig, 1.3.1 für alle Änderungen danach) |
+| Offener Befund `hatDezimal` | entschieden und umgesetzt |
+| Browser (Chromium, Edge, Chrome, Firefox, WebKit) | volle Regression ohne Trainerbefund |
+| Reales Gerät | iPad mit 1.3.1: 21/21; iPhone und Galaxy S10 zuletzt mit 1.2.1 |
+| Echter Druckdialog, Bildschirmleser-Sprachausgabe | nicht automatisierbar, nicht geprüft |
+| Datenschutz im Trainer | keine Cookies, kein Tracking, keine Anfragen an fremde Server (jeder Oberflächentest prüft das); nur die Hintergrundfarbe in sessionStorage |
+| Repository privat | Schritt des Auftraggebers, offen |
+| Homepage: Inhalt von `dist/` hochladen, Impressum und Datenschutzerklärung der Homepage | Schritt des Auftraggebers; danach prüft der Agent die Online-Fassung von außen |
